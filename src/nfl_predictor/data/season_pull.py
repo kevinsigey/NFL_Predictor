@@ -16,6 +16,8 @@ from pathlib import Path
 import nfl_data_py as nfl
 import pandas as pd
 
+from .schedules import _import_schedules
+
 #: NGS is published per stat type, and `import_ngs_data` requires one.
 NGS_STAT_TYPES: tuple[str, ...] = ("passing", "rushing", "receiving")
 
@@ -264,4 +266,4 @@ def fill_positions(weekly: pd.DataFrame, rosters: pd.DataFrame) -> pd.DataFrame:
 
 
 def pull_schedules(seasons: list[int], cache_dir: Path) -> pd.DataFrame:
-    return _cached_pull("schedules", seasons, Path(cache_dir), nfl.import_schedules)
+    return _cached_pull("schedules", seasons, Path(cache_dir), _import_schedules)
