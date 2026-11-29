@@ -109,13 +109,12 @@ def test_pull_ngs_requests_every_stat_type(tmp_path, monkeypatch):
 
 
 def test_pull_schedules_writes_cache(tmp_path, monkeypatch):
-    import nfl_data_py as nfl
     from nfl_predictor.data import season_pull
 
     def fake(seasons):
         return pd.DataFrame([{"season": s, "week": 1, "total_line": 45.0} for s in seasons])
 
-    monkeypatch.setattr(nfl, "import_schedules", fake)
+    monkeypatch.setattr(season_pull, "_import_schedules", fake)
 
     df = season_pull.pull_schedules([2024], cache_dir=tmp_path)
 

@@ -21,12 +21,15 @@ KEEP_COLUMNS = [
 ]
 
 
-def _import_schedules(years: list[int]) -> pd.DataFrame:
-    """Thin wrapper around nfl_data_py so tests can monkeypatch just this
-    one function rather than the whole nfl_data_py import machinery."""
-    import nfl_data_py as nfl
+# nfl_data_py's import_schedules reads http://www.habitatring.com/games.csv, which has returned 404 since
+# 2026-11-28. nflverse publishes the same file as a release asset, so read it directly.
+GAMES_CSV_URL = "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
 
-    return nfl.import_schedules(years)
+
+def _import_schedules(years: list[int]) -> pd.DataFrame:
+    """The nflverse games file filtered to `years`; one function so tests can monkeypatch it."""
+    df = pd.read_csv(GAMES_CSV_URL)
+    return df[df["season"].isin(list(years))]
 
 
 def _season_cache_path(season: int) -> "Path":
