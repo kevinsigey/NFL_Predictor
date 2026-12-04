@@ -84,6 +84,30 @@ def test_record_and_reconcile_player_prop_predictions():
     assert n == 1
 
 
+def test_every_served_market_can_be_graded():
+    """A market served without a stat column here stopped all prop grading for
+    two months: `qb_rushing_yards` raised on its first row and the pass rolled back."""
+    from nfl_predictor.models import player_props
+
+    assert set(player_props.YARDAGE_TARGETS) | {"anytime_td", "passing_tds"} <= set(store._MARKET_TO_STAT_COLUMN)
+    for market, column in player_props.YARDAGE_TARGETS.items():
+        assert store._MARKET_TO_STAT_COLUMN[market] == column
+
+
+def test_an_unknown_market_is_reported_and_the_others_are_still_graded(caplog):
+    store.record_game_predictions([_future_game()])
+    base = {"game_id": "2025_01_BAL_KC", "player_id": "p1", "player_name": "QB", "predicted_value": 20.0}
+    store.record_player_prop_predictions(
+        [base | {"market": m} for m in ("a_new_market", "qb_rushing_yards", "rushing_yards")])
+    stats = pd.DataFrame([{"game_id": "2025_01_BAL_KC", "player_id": "p1", "rushing_yards": 31}])
+
+    assert store.reconcile_player_prop_predictions(stats) == 2
+    assert "a_new_market" in caplog.text
+    with contextlib.closing(store._connect()) as conn:
+        graded = dict(conn.execute("SELECT market, actual_value FROM player_prop_predictions WHERE resolved = 1"))
+    assert graded == {"qb_rushing_yards": 31.0, "rushing_yards": 31.0}
+
+
 def test_reconcile_player_prop_predictions_counts_duplicate_stats_once():
     store.record_game_predictions([_future_game()])
     prop = {"game_id": "2025_01_BAL_KC", "player_id": "p1", "player_name": "Runner",
