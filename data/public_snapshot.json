@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:45:59.300991+00:00",
+  "generated_at": "2026-12-04T20:57:00.321023+00:00",
   "season": 2026,
   "current_week": 13,
   "weeks": {
@@ -318070,8 +318070,8 @@
           "surface": "fieldturf",
           "temp": null,
           "wind": null,
-          "spread_line": -5.5,
-          "total_line": 54.5,
+          "spread_line": -6.5,
+          "total_line": 53.5,
           "stadium": "Mercedes-Benz Stadium",
           "market_home_win_probability": 0.305,
           "conditions": {
@@ -318101,11 +318101,11 @@
           "spread_line": 3.0,
           "total_line": 44.5,
           "stadium": "Soldier Field",
-          "market_home_win_probability": 0.605,
+          "market_home_win_probability": 0.602,
           "conditions": {
             "kind": "rain",
-            "temp_f": 48,
-            "wind_mph": 13,
+            "temp_f": 49,
+            "wind_mph": 8,
             "precip_pct": 98,
             "source": "open-meteo"
           }
@@ -318127,9 +318127,9 @@
           "temp": null,
           "wind": null,
           "spread_line": -7.0,
-          "total_line": 42.5,
+          "total_line": 41.5,
           "stadium": "Huntington Bank Field",
-          "market_home_win_probability": 0.245
+          "market_home_win_probability": 0.2426
         },
         {
           "game_id": "2026_13_GB_NO",
@@ -318150,7 +318150,7 @@
           "spread_line": -5.5,
           "total_line": 43.5,
           "stadium": "Caesars Superdome",
-          "market_home_win_probability": 0.275
+          "market_home_win_probability": 0.2822
         },
         {
           "game_id": "2026_13_SF_NYG",
@@ -318168,7 +318168,7 @@
           "surface": "fieldturf",
           "temp": null,
           "wind": null,
-          "spread_line": -6.5,
+          "spread_line": -7.0,
           "total_line": 46.5,
           "stadium": "MetLife Stadium",
           "market_home_win_probability": 0.275,
@@ -318202,8 +318202,8 @@
           "market_home_win_probability": 0.725,
           "conditions": {
             "kind": "clear",
-            "temp_f": 85,
-            "wind_mph": 10,
+            "temp_f": 83,
+            "wind_mph": 9,
             "precip_pct": 0,
             "source": "open-meteo"
           }
@@ -318246,7 +318246,7 @@
           "temp": null,
           "wind": null,
           "spread_line": -4.5,
-          "total_line": 38.5,
+          "total_line": 37.5,
           "stadium": "State Farm Stadium",
           "market_home_win_probability": 0.335
         },
@@ -318332,7 +318332,7 @@
           "spread_line": -2.5,
           "total_line": 37.5,
           "stadium": "Acrisure Stadium",
-          "market_home_win_probability": 0.445
+          "market_home_win_probability": 0.455
         },
         {
           "game_id": "2026_13_DAL_SEA",
@@ -318373,10 +318373,10 @@
         "2026_13_DET_ATL": {
           "home_win_prob": 0.2493748348520839,
           "away_win_prob": 0.7506251651479161,
-          "home_cover_prob": 0.39974702738188783,
-          "away_cover_prob": 0.6002529726181122,
-          "over_prob": 0.17170141526241545,
-          "under_prob": 0.8282985847375846,
+          "home_cover_prob": 0.429678912455427,
+          "away_cover_prob": 0.570321087544573,
+          "over_prob": 0.19321973569575346,
+          "under_prob": 0.8067802643042465,
           "predicted_margin": -8.806875286471596,
           "predicted_total": 42.8562126159668,
           "sigma": 13.019094300495805,
@@ -318401,8 +318401,8 @@
           "away_win_prob": 0.6721008618903801,
           "home_cover_prob": 0.5366311547941767,
           "away_cover_prob": 0.46336884520582333,
-          "over_prob": 0.5594990034735514,
-          "under_prob": 0.4405009965264486,
+          "over_prob": 0.5913697245433793,
+          "under_prob": 0.4086302754566207,
           "predicted_margin": -5.802893049698957,
           "predicted_total": 44.339717864990234,
           "sigma": 13.019094300495805,
@@ -318425,8 +318425,8 @@
         "2026_13_SF_NYG": {
           "home_win_prob": 0.3708731630181944,
           "away_win_prob": 0.6291268369818056,
-          "home_cover_prob": 0.5673868101667583,
-          "away_cover_prob": 0.4326131898332417,
+          "home_cover_prob": 0.582436334899442,
+          "away_cover_prob": 0.417563665100558,
           "over_prob": 0.5706019299769086,
           "under_prob": 0.4293980700230914,
           "predicted_margin": -4.2903336819486375,
@@ -318466,8 +318466,8 @@
           "away_win_prob": 0.626424462424586,
           "home_cover_prob": 0.5092737747527343,
           "away_cover_prob": 0.4907262252472657,
-          "over_prob": 0.683851655058808,
-          "under_prob": 0.31614834494119204,
+          "over_prob": 0.7122150727057158,
+          "under_prob": 0.2877849272942842,
           "predicted_margin": -4.197332095999348,
           "predicted_total": 44.380455017089844,
           "sigma": 13.019094300495805,
@@ -349873,14 +349873,14 @@
           "temp": null,
           "wind": null,
           "spread_line": -6.0,
-          "total_line": 39.5,
+          "total_line": 38.5,
           "stadium": "Gillette Stadium",
-          "market_home_win_probability": 0.2871,
+          "market_home_win_probability": 0.285,
           "conditions": {
             "kind": "cloudy",
-            "temp_f": 34,
-            "wind_mph": 2,
-            "precip_pct": 38,
+            "temp_f": 40,
+            "wind_mph": 3,
+            "precip_pct": 27,
             "source": "open-meteo"
           }
         },
@@ -349903,12 +349903,12 @@
           "spread_line": 1.5,
           "total_line": 43.5,
           "stadium": "M&T Bank Stadium",
-          "market_home_win_probability": 0.5556,
+          "market_home_win_probability": 0.5528,
           "conditions": {
             "kind": "partly",
-            "temp_f": 53,
-            "wind_mph": 11,
-            "precip_pct": 16,
+            "temp_f": 55,
+            "wind_mph": 9,
+            "precip_pct": 13,
             "source": "open-meteo"
           }
         },
@@ -349931,12 +349931,12 @@
           "spread_line": 6.5,
           "total_line": 44.5,
           "stadium": "Bank of America Stadium",
-          "market_home_win_probability": 0.72,
+          "market_home_win_probability": 0.7186,
           "conditions": {
             "kind": "cloudy",
-            "temp_f": 53,
-            "wind_mph": 7,
-            "precip_pct": 19,
+            "temp_f": 56,
+            "wind_mph": 4,
+            "precip_pct": 18,
             "source": "open-meteo"
           }
         },
@@ -349959,7 +349959,7 @@
           "spread_line": 1.5,
           "total_line": 40.5,
           "stadium": "Huntington Bank Field",
-          "market_home_win_probability": 0.5224
+          "market_home_win_probability": 0.5152
         },
         {
           "game_id": "2026_14_TEN_DET",
@@ -350008,7 +350008,7 @@
           "spread_line": -15.5,
           "total_line": 44.5,
           "stadium": "Hard Rock Stadium",
-          "market_home_win_probability": 0.0896,
+          "market_home_win_probability": 0.095,
           "conditions": {
             "kind": "dome",
             "temp_f": null,
@@ -350036,7 +350036,7 @@
           "spread_line": -3.5,
           "total_line": 42.5,
           "stadium": "MetLife Stadium",
-          "market_home_win_probability": 0.3858
+          "market_home_win_probability": 0.38
         },
         {
           "game_id": "2026_14_IND_PHI",
@@ -350057,7 +350057,7 @@
           "spread_line": 3.5,
           "total_line": 42.5,
           "stadium": "Lincoln Financial Field",
-          "market_home_win_probability": 0.6337
+          "market_home_win_probability": 0.6443
         },
         {
           "game_id": "2026_14_HOU_WAS",
@@ -350078,7 +350078,7 @@
           "spread_line": -2.5,
           "total_line": 46.5,
           "stadium": "Northwest Stadium",
-          "market_home_win_probability": 0.45
+          "market_home_win_probability": 0.455
         },
         {
           "game_id": "2026_14_KC_CIN",
@@ -350099,7 +350099,7 @@
           "spread_line": -1.5,
           "total_line": 48.5,
           "stadium": "Paycor Stadium",
-          "market_home_win_probability": 0.52
+          "market_home_win_probability": 0.5025
         },
         {
           "game_id": "2026_14_LAC_LV",
@@ -350120,7 +350120,7 @@
           "spread_line": 3.0,
           "total_line": 42.5,
           "stadium": "Allegiant Stadium",
-          "market_home_win_probability": 0.6269
+          "market_home_win_probability": 0.6318
         },
         {
           "game_id": "2026_14_NYG_SEA",
@@ -350141,7 +350141,7 @@
           "spread_line": 7.0,
           "total_line": 41.5,
           "stadium": "Lumen Field",
-          "market_home_win_probability": 0.745
+          "market_home_win_probability": 0.7387
         },
         {
           "game_id": "2026_14_LA_SF",
@@ -350162,7 +350162,7 @@
           "spread_line": 3.5,
           "total_line": 46.5,
           "stadium": "Levi's Stadium",
-          "market_home_win_probability": 0.6436
+          "market_home_win_probability": 0.6584
         },
         {
           "game_id": "2026_14_BUF_GB",
@@ -350183,7 +350183,7 @@
           "spread_line": -3.0,
           "total_line": 46.5,
           "stadium": "Lambeau Field",
-          "market_home_win_probability": 0.402
+          "market_home_win_probability": 0.4
         },
         {
           "game_id": "2026_14_PIT_JAX",
@@ -350204,7 +350204,7 @@
           "spread_line": 7.0,
           "total_line": 42.5,
           "stadium": "EverBank Stadium",
-          "market_home_win_probability": 0.7286
+          "market_home_win_probability": 0.7273
         }
       ],
       "predictions": {
@@ -350213,8 +350213,8 @@
           "away_win_prob": 0.5161772219877945,
           "home_cover_prob": 0.6628668999053052,
           "away_cover_prob": 0.33713310009469477,
-          "over_prob": 0.7432631194978643,
-          "under_prob": 0.2567368805021357,
+          "over_prob": 0.7687720844603878,
+          "under_prob": 0.2312279155396122,
           "predicted_margin": -0.5280727099962512,
           "predicted_total": 47.53038787841797,
           "sigma": 13.019094300495805,
@@ -386562,10 +386562,10 @@
           "stadium": "Lincoln Financial Field",
           "market_home_win_probability": null,
           "conditions": {
-            "kind": "cloudy",
+            "kind": "partly",
             "temp_f": 44,
-            "wind_mph": 6,
-            "precip_pct": 16,
+            "wind_mph": 9,
+            "precip_pct": 9,
             "source": "open-meteo"
           }
         },
