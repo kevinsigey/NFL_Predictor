@@ -2074,6 +2074,11 @@ _MARKET_TO_STAT_COLUMN = {
     # `tests/test_passing_td_record_absence.py` still pins the module's absence
     # and now also pins that the writer and the slot both exist.
     "passing_tds": "passing_tds",
+    # A QB's own rushing market, graded on his rushing yards. Missing from
+    # 2026-10-13, when it was first served, until 2026-12-04: the KeyError rolled
+    # back the whole pass, so no prop of any market was graded from week 6 on.
+    # `test_every_served_market_can_be_graded` now pins the two lists together.
+    "qb_rushing_yards": "rushing_yards",
 }
 
 
@@ -2112,6 +2117,7 @@ def reconcile_player_prop_predictions(player_stats_df: pd.DataFrame) -> int:
         merged = unresolved.merge(kickoff_times, on="game_id", how="left")
         merged = merged.merge(player_stats_df, on=["game_id", "player_id"], how="inner")
         resolved_count = 0
+        unknown: dict[str, int] = {}
         for _, row in merged.iterrows():
             # A FORWARD pick may be graded without a kickoff time; every other
             # prop row still fails closed without one.
@@ -2174,7 +2180,13 @@ def reconcile_player_prop_predictions(player_stats_df: pd.DataFrame) -> int:
                 # prefix is a storage detail -- the column behind
                 # `fwd_rushing_yards` is still `rushing_yards` -- so it is
                 # stripped here, at the one lookup that cares.
-                stat_col = _MARKET_TO_STAT_COLUMN[_strip_forward_prefix(row["market"])]
+                market = _strip_forward_prefix(row["market"])
+                if market not in _MARKET_TO_STAT_COLUMN:
+                    # Left unresolved, loudly: one unknown market must not cost
+                    # every other market its grades.
+                    unknown[market] = unknown.get(market, 0) + 1
+                    continue
+                stat_col = _MARKET_TO_STAT_COLUMN[market]
                 if stat_col not in row or pd.isna(row[stat_col]):
                     continue
                 actual = float(row[stat_col])
@@ -2195,6 +2207,8 @@ def reconcile_player_prop_predictions(player_stats_df: pd.DataFrame) -> int:
                  row["game_id"], row["player_id"], row["market"]),
             )
             resolved_count += cursor.rowcount
+        if unknown:
+            logger.error("player props not graded, no stat column for market: %s", unknown)
         return resolved_count
 
 
