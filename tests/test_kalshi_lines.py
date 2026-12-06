@@ -21,6 +21,14 @@ def test_normalize_keeps_the_real_threshold_and_prices_as_probabilities():
     assert row["result"] is None and row["status"] == "active"
 
 
+def test_a_spread_rung_is_game_level_with_the_margin_as_its_line():
+    m = {"ticker": "KXNFLSPREAD-26DEC06CINCLE-CLE8", "event_ticker": "KXNFLSPREAD-26DEC06CINCLE",
+         "title": "Cleveland wins by over 7.5 points?", "floor_strike": 7.5}
+    row = kl.normalize(m, "KXNFLSPREAD", "t")
+    assert (row["stat"], row["player"], row["line"]) == ("spread", None, 7.5)
+    assert row["title"] == "Cleveland wins by over 7.5 points?"
+
+
 def test_a_settled_market_carries_its_outcome():
     row = kl.normalize({**HURTS, "status": "settled", "result": "yes", "expiration_value": "331"}, "KXNFLPASSYDS", "t")
     assert row["result"] == "yes" and row["settlement_value"] == "331"
@@ -59,7 +67,7 @@ def test_collect_pages_through_cursors_and_asks_for_open_and_recently_settled():
     statuses = {(c["series_ticker"], c["status"]) for c in s.calls}
     assert ("KXNFLPASSYDS", "open") in statuses and ("KXNFLREC", "settled") in statuses
     assert any(c.get("cursor") == "p2" for c in s.calls)
-    assert len(rows) == 6 * 2 + 1                       # 6 series x (open, settled) + the extra page
+    assert len(rows) == 7 * 2 + 1                       # 7 series x (open, settled) + the extra page
     assert all(r["snapshot_ts"].startswith("2026-10-15") for r in rows)
 
 

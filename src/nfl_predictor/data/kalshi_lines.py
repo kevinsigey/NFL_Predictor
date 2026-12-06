@@ -23,6 +23,7 @@ BASE_URL = "https://api.elections.kalshi.com/trade-api/v2"
 SERIES = {
     "KXNFLGAME": "moneyline",
     "KXNFLTOTAL": "total",
+    "KXNFLSPREAD": "spread",
     "KXNFLPASSYDS": "passing_yards",
     "KXNFLRSHYDS": "rushing_yards",
     "KXNFLRECYDS": "receiving_yards",
@@ -45,11 +46,11 @@ def normalize(market: dict, series: str, snapshot_ts: str) -> dict:
     """One flat row per market rung. Pure; the unit of everything downstream."""
     title = market.get("title") or ""
     # Moneyline rungs are "Philadelphia wins" / "Dallas wins"; totals are
-    # "Full Game: over 69.5 points scored?". Neither has a player, so player
+    # "Full Game: over 69.5 points scored?"; spreads are "Cleveland wins by over 7.5 points?". None has a player, so player
     # stays None for both. The title is kept on the row so the hub can tell
     # which outcome a moneyline rung prices.
     player = title.split(":", 1)[0].strip() if ":" in title else None
-    if SERIES.get(series) in ("moneyline", "total"):
+    if SERIES.get(series) in ("moneyline", "total", "spread"):
         player = None
     return {
         "snapshot_ts": snapshot_ts,
