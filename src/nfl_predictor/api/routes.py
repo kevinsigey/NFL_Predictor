@@ -15,6 +15,7 @@ import pandas as pd
 import requests
 from fastapi import APIRouter, HTTPException, Response
 
+from .. import config
 from ..config import (
     CURRENT_SEASON,
     DATA_DIR,
@@ -35,7 +36,7 @@ from ..data.pbp_agg import load_pbp_agg, team_game_efficiency, qb_games
 from ..features import build as feature_build
 from ..features import player_usage
 from ..features import power_ratings
-from ..models import game_outcome, manifest, player_props, season_projection
+from ..models import game_outcome, manifest, margin_calibration, player_props, season_projection
 from ..odds import value_bets
 from ..tracking import prop_grading, store
 
@@ -275,6 +276,11 @@ def _predict_game_from_models(
         spread_line=spread_line, total_line=total_line,
         predicted_total=predicted_total, total_sigma=models["total_sigma"],
     )
+    if config.NFL_MARGIN_PMF or config.NFL_MONEYLINE_CALIBRATOR != "off":
+        result = margin_calibration.apply_to_prediction(
+            result, X, predicted_margin, spread_line, models,
+            config.NFL_MARGIN_PMF, config.NFL_MONEYLINE_CALIBRATOR,
+        )
     # Not part of the public API response shape, just handed straight to
     # whichever caller wants it (season_projection.py sums this across a
     # team's remaining games for a projected point differential) -- extra

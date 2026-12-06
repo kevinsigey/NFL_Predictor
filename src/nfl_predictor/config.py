@@ -15,6 +15,12 @@ FRONTEND_DIST_DIR = PROJECT_ROOT / "frontend" / "dist"
 
 PUBLIC_MODE = os.getenv("PUBLIC_MODE", "false").lower() == "true"
 
+# #116 candidates (docs/margin_calibration_116.md). Both OFF: served output is byte-identical with them off.
+# NFL_MARGIN_PMF=true: key-number margin PMF + game-specific sigma. NFL_MONEYLINE_CALIBRATOR: off|beta|venn_abers.
+# Either one needs fitted parameters in the loaded models; without them the raw prediction is served.
+NFL_MARGIN_PMF = os.getenv("NFL_MARGIN_PMF", "false").lower() == "true"
+NFL_MONEYLINE_CALIBRATOR = os.getenv("NFL_MONEYLINE_CALIBRATOR", "off").lower()
+
 SCHEDULES_CACHE_DIR = CACHE_DIR / "schedules"
 PLAYER_STATS_CACHE_DIR = CACHE_DIR / "player_stats"
 TEAM_STATS_CACHE_DIR = CACHE_DIR / "team_stats"
