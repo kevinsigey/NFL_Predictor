@@ -146,3 +146,10 @@ def test_listed_playoff_game_uses_its_own_date(live):  # final review: earliest 
     wc = {g["id"]: g["date"] for g in out["games"] if g["round"] == 1}
     assert wc["AFC-WC-2v7"] == "2025-01-12" and wc["AFC-WC-3v6"] == "2025-01-11"
     assert ("BUF", "DEN", "2025-01-12", (10, 10)) in live.calls
+
+
+def test_night_game_keeps_its_eastern_date(live):  # CodeRabbit #119: gameday is a UTC kickoff
+    # Sunday 2025-01-12 8:15 pm ET is stored as 2025-01-13 01:15 (UTC-naive).
+    out = live(schedule_2024(post=[(19, "BUF", "DEN", float("nan"), float("nan"), "2025-01-13 01:15:00")]))
+    assert next(g for g in out["games"] if g["id"] == "AFC-WC-2v7")["date"] == "2025-01-12"
+    assert ("BUF", "DEN", "2025-01-12", (10, 10)) in live.calls

@@ -1300,6 +1300,16 @@ def get_playoffs(season: int = CURRENT_SEASON):
     return _get_playoffs_live(season)
 
 
+def _et_day(gameday) -> str:
+    """ET calendar date of a schedule `gameday`. fetch_schedules stores the kickoff as UTC-naive, so an evening ET
+    game lands on the next UTC day; exactly midnight is its no-gametime fallback, already the ET date."""
+    t = pd.Timestamp(gameday)
+    if t == t.normalize():
+        # ponytail: a real 00:00 UTC kickoff (7 pm EST / 8 pm EDT) would read as that UTC date; no Dec-Feb NFL game kicks off then.
+        return t.strftime("%Y-%m-%d")
+    return t.tz_localize("UTC").tz_convert("America/New_York").strftime("%Y-%m-%d")
+
+
 #: Days from the last week-18 game to each round (Sat wild card, Sat divisional, Sun conference, Super Bowl two weeks
 #: on), used until nflverse lists that round's games; estimates only.
 DEFAULT_ROUND_OFFSETS = {1: 6, 2: 13, 3: 21, 4: 35}
@@ -1312,6 +1322,7 @@ def _get_playoffs_live(season: int, n_sims: int = 20_000) -> dict:
     from ..playoffs.simulate import ROUNDS, simulate_nfl
 
     schedule = schedules.fetch_schedules([season], force_refresh=(season == CURRENT_SEASON))
+    schedule = schedule.assign(day=schedule["gameday"].map(_et_day))
     reg = schedule[schedule["week"] <= 18]
     post = schedule[schedule["week"] >= 19]
     scored = reg["home_score"].notna() & reg["away_score"].notna()
@@ -1333,20 +1344,20 @@ def _get_playoffs_live(season: int, n_sims: int = 20_000) -> dict:
             models, home, away, history, gameday=day, blocks=blocks, aux=aux, starters=None, rest_days=rest,
         )["home_win_prob"])
 
-    remaining = [(g.home_team, g.away_team, predict(g.home_team, g.away_team, str(g.gameday)[:10])) for g in reg[~scored].itertuples()]
+    remaining = [(g.home_team, g.away_team, predict(g.home_team, g.away_team, g.day)) for g in reg[~scored].itertuples()]
 
     last_reg = {}
     for g in reg.itertuples():
         for t in (g.home_team, g.away_team):
-            last_reg[t] = max(last_reg.get(t, ""), str(g.gameday)[:10])
+            last_reg[t] = max(last_reg.get(t, ""), g.day)
     week18 = date.fromisoformat(max(last_reg.values()))
     dates = {r: (week18 + timedelta(days=d)).isoformat() for r, d in DEFAULT_ROUND_OFFSETS.items()}
-    for week, day in post.groupby("week")["gameday"].min().items():
+    for week, day in post.groupby("week")["day"].min().items():
         if 19 <= int(week) <= 22:
-            dates[int(week) - 18] = str(day)[:10]
+            dates[int(week) - 18] = day
     # A listed playoff game keeps its own day (wild-card weekend runs Sat-Mon): shown date, rest and Kalshi lookup.
-    game_day = {frozenset((g.home_team, g.away_team)): str(g.gameday)[:10] for g in post.itertuples()}
-    played_on = {(t, int(g.week) - 18): str(g.gameday)[:10] for g in post.itertuples() for t in (g.home_team, g.away_team)}
+    game_day = {frozenset((g.home_team, g.away_team)): g.day for g in post.itertuples()}
+    played_on = {(t, int(g.week) - 18): g.day for g in post.itertuples() for t in (g.home_team, g.away_team)}
 
     def day_of(a: str, b: str, rnd: int) -> str:
         return game_day.get(frozenset((a, b)), dates[rnd])
