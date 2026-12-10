@@ -367,3 +367,29 @@ def game_win_probability(home: str, away: str, kickoff_utc: str, lines_dir: Path
             if a is not None:
                 return round(1 - a, 4)
     return None
+
+
+#: Kalshi's Super Bowl champion series (checked live 2026-12-10: one market per team, e.g. KXSB-27-SF).
+CHAMPION_SERIES = "KXSB"
+
+
+def championship_prices(teams: list[str], session=None) -> dict[str, float]:
+    """{nflverse team: mid price of its open Super Bowl market}, for `teams` only. The team is the ticker's last
+    token (Kalshi codes mapped through TEAM_ALIAS). No quote, no bid, or a quote wider than MAX_SPREAD leaves the team
+    out (never 0). Any fetch failure returns {}: market prices are context, never a blocker."""
+    import logging
+
+    try:
+        markets = fetch_series(session or requests.Session(), CHAMPION_SERIES, "open")
+    except Exception as exc:  # noqa: BLE001 -- fail-open by design
+        logging.getLogger(__name__).info("Kalshi champion prices skipped: %s", exc)
+        return {}
+    wanted = set(teams)
+    out: dict[str, float] = {}
+    for m in markets:
+        code = (m.get("ticker") or "").rsplit("-", 1)[-1]
+        team = TEAM_ALIAS.get(code, code)
+        mid = _mid({"yes_bid": _dollars(m.get("yes_bid_dollars")), "yes_ask": _dollars(m.get("yes_ask_dollars"))})
+        if team in wanted and mid is not None:
+            out[team] = round(mid, 4)
+    return out

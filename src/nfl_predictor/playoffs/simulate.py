@@ -25,8 +25,9 @@ from .seeding import Game, seed_conferences
 
 ROUNDS = {"1": "Wild card", "2": "Divisional", "3": "Conference", "4": "Super Bowl"}
 
-#: p_win(a, b, site, round) -> P(a beats b); site is "a_home" or "neutral".
-PWin = Callable[[str, str, str, int], float]
+#: p_win(a, b, site, round, a_rested) -> P(a beats b); site is "a_home" or "neutral". `a_rested` is True only for
+#: the 1 seed in the divisional round (it skipped the wild-card round), so its rest runs from week 18.
+PWin = Callable[[str, str, str, int, bool], float]
 
 
 def simulate_nfl(
@@ -51,13 +52,13 @@ def simulate_nfl(
     modal: Counter = Counter()
     cache: dict[tuple, float] = {}
 
-    def play(a: str, b: str, site: str, rnd: int) -> str:
+    def play(a: str, b: str, site: str, rnd: int, a_rested: bool = False) -> str:
         reach[a][rnd] += 1
         reach[b][rnd] += 1
         real = fixed.get(frozenset((a, b)))
         if real is not None:
             return real
-        key = (a, b, site, rnd)
+        key = (a, b, site, rnd, a_rested)
         if key not in cache:
             cache[key] = float(p_win(*key))
         return a if rng.random() < cache[key] else b
@@ -73,7 +74,8 @@ def simulate_nfl(
                 seed_n[t][k + 1] += 1
             alive = [s[0]] + [play(s[h], s[a], "a_home", 1) for h, a in ((1, 6), (2, 5), (3, 4))]
             alive.sort(key=rank.get)
-            alive = [play(alive[0], alive[3], "a_home", 2), play(alive[1], alive[2], "a_home", 2)]
+            # alive[0] is always the 1 seed (bye), the only team in this round that didn't play the round before.
+            alive = [play(alive[0], alive[3], "a_home", 2, a_rested=True), play(alive[1], alive[2], "a_home", 2)]
             alive.sort(key=rank.get)
             champions[conf] = play(alive[0], alive[1], "a_home", 3)
         champ[play(champions["AFC"], champions["NFC"], "neutral", 4)] += 1

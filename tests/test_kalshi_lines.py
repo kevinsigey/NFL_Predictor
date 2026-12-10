@@ -184,3 +184,22 @@ def test_normalize_records_the_size_resting_at_each_sides_ask():
     row = kl.normalize(market, "KXTEST", "2026-11-18T00:00:00+00:00")
     assert (row["yes_ask_size"], row["no_ask_size"]) == (774.3, 1.0)
     assert kl.normalize({"title": "A B: 5+ receptions"}, "KXTEST", "t")["yes_ask_size"] is None
+
+
+def test_championship_prices_maps_teams(monkeypatch):
+    markets = [
+        {"ticker": "KXSB-27-KC", "yes_bid_dollars": "0.1900", "yes_ask_dollars": "0.2100"},
+        {"ticker": "KXSB-27-LAR", "yes_bid_dollars": "0.0900", "yes_ask_dollars": "0.1100"},  # Kalshi LAR -> nflverse LA
+        {"ticker": "KXSB-27-NYJ", "yes_bid_dollars": "0.0000", "yes_ask_dollars": "0.0100"},  # no bid: not a price
+        {"ticker": "KXSB-27-DEN", "yes_bid_dollars": "0.0500", "yes_ask_dollars": "0.2000"},  # too wide
+    ]
+    monkeypatch.setattr(kl, "fetch_series", lambda session, series, status: markets if series == "KXSB" else [])
+    assert kl.championship_prices(["KC", "LA", "NYJ", "DEN", "BUF"], session=object()) == {"KC": 0.2, "LA": 0.1}
+
+
+def test_championship_prices_fails_open(monkeypatch):
+    def boom(*a, **k):
+        raise RuntimeError("kalshi down")
+
+    monkeypatch.setattr(kl, "fetch_series", boom)
+    assert kl.championship_prices(["KC"], session=object()) == {}
