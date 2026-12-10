@@ -1301,13 +1301,9 @@ def get_playoffs(season: int = CURRENT_SEASON):
 
 
 def _et_day(gameday) -> str:
-    """ET calendar date of a schedule `gameday`. fetch_schedules stores the kickoff as UTC-naive, so an evening ET
-    game lands on the next UTC day; exactly midnight is its no-gametime fallback, already the ET date."""
-    t = pd.Timestamp(gameday)
-    if t == t.normalize():
-        # ponytail: a real 00:00 UTC kickoff (7 pm EST / 8 pm EDT) would read as that UTC date; no Dec-Feb NFL game kicks off then.
-        return t.strftime("%Y-%m-%d")
-    return t.tz_localize("UTC").tz_convert("America/New_York").strftime("%Y-%m-%d")
+    """ET calendar date of a schedule `gameday`. fetch_schedules stores every kickoff (and its date-only fallback, as
+    ET midnight) as a UTC-naive instant, so an evening ET game lands on the next UTC day."""
+    return pd.Timestamp(gameday).tz_localize("UTC").tz_convert("America/New_York").strftime("%Y-%m-%d")
 
 
 #: Days from the last week-18 game to each round (Sat wild card, Sat divisional, Sun conference, Super Bowl two weeks

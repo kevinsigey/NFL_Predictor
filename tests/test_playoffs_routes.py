@@ -64,11 +64,12 @@ def test_rest_override_reaches_the_model(monkeypatch):
 def schedule_2024(unplayed_last: int = 0, post: list[tuple] = ()) -> pd.DataFrame:
     d = pd.read_csv(FIX / "nfl_reg_2022_2024.csv")
     d = d[(d.season == 2024) & (d.week <= 18)].copy()
-    d["gameday"] = (pd.Timestamp("2024-09-05") + pd.to_timedelta((d.week - 1) * 7, unit="D")).dt.strftime("%Y-%m-%d")
+    # 18:00 UTC = 1-2 pm ET: same day in either zone, as fetch_schedules stores a daytime kickoff.
+    d["gameday"] = (pd.Timestamp("2024-09-05 18:00") + pd.to_timedelta((d.week - 1) * 7, unit="D")).dt.strftime("%Y-%m-%d %H:%M:%S")
     if unplayed_last:
         d.loc[d.index[-unplayed_last:], ["home_score", "away_score"]] = float("nan")
     rows = [{"season": 2024, "week": w, "home_team": h, "away_team": a, "home_score": hs, "away_score": as_,
-             "gameday": day} for w, h, a, hs, as_, day in post]
+             "gameday": day if " " in day else f"{day} 18:00:00"} for w, h, a, hs, as_, day in post]
     return pd.concat([d, pd.DataFrame(rows)], ignore_index=True)
 
 
@@ -153,3 +154,8 @@ def test_night_game_keeps_its_eastern_date(live):  # CodeRabbit #119: gameday is
     out = live(schedule_2024(post=[(19, "BUF", "DEN", float("nan"), float("nan"), "2025-01-13 01:15:00")]))
     assert next(g for g in out["games"] if g["id"] == "AFC-WC-2v7")["date"] == "2025-01-12"
     assert ("BUF", "DEN", "2025-01-12", (10, 10)) in live.calls
+
+
+def test_et_day_of_a_real_midnight_utc_kickoff():  # CodeRabbit #119: 8 pm EDT is stored as 00:00 UTC
+    assert routes._et_day("2025-09-06 00:00:00") == "2025-09-05"
+    assert routes._et_day("2025-01-13 01:15:00") == "2025-01-12"
