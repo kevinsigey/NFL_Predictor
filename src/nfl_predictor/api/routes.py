@@ -1300,8 +1300,9 @@ def get_playoffs(season: int = CURRENT_SEASON):
     return _get_playoffs_live(season)
 
 
-#: Playoff round dates (MM-DD in the year after the season) until nflverse lists the games; estimates only.
-DEFAULT_ROUND_DATES = {1: "01-09", 2: "01-16", 3: "01-24", 4: "02-07"}
+#: Days from the last week-18 game to each round (Sat wild card, Sat divisional, Sun conference, Super Bowl two weeks
+#: on), used until nflverse lists that round's games; estimates only.
+DEFAULT_ROUND_OFFSETS = {1: 6, 2: 13, 3: 21, 4: 35}
 
 
 def _get_playoffs_live(season: int, n_sims: int = 20_000) -> dict:
@@ -1334,25 +1335,33 @@ def _get_playoffs_live(season: int, n_sims: int = 20_000) -> dict:
 
     remaining = [(g.home_team, g.away_team, predict(g.home_team, g.away_team, str(g.gameday)[:10])) for g in reg[~scored].itertuples()]
 
-    dates = {r: f"{season + 1}-{md}" for r, md in DEFAULT_ROUND_DATES.items()}
-    for week, day in post.groupby("week")["gameday"].min().items():
-        if 19 <= int(week) <= 22:
-            dates[int(week) - 18] = str(day)[:10]
     last_reg = {}
     for g in reg.itertuples():
         for t in (g.home_team, g.away_team):
             last_reg[t] = max(last_reg.get(t, ""), str(g.gameday)[:10])
+    week18 = date.fromisoformat(max(last_reg.values()))
+    dates = {r: (week18 + timedelta(days=d)).isoformat() for r, d in DEFAULT_ROUND_OFFSETS.items()}
+    for week, day in post.groupby("week")["gameday"].min().items():
+        if 19 <= int(week) <= 22:
+            dates[int(week) - 18] = str(day)[:10]
+    # A listed playoff game keeps its own day (wild-card weekend runs Sat-Mon): shown date, rest and Kalshi lookup.
+    game_day = {frozenset((g.home_team, g.away_team)): str(g.gameday)[:10] for g in post.itertuples()}
+    played_on = {(t, int(g.week) - 18): str(g.gameday)[:10] for g in post.itertuples() for t in (g.home_team, g.away_team)}
 
-    def rest(team: str, rnd: int, rested: bool) -> int:
-        # From week 18 for the wild-card round and for the 1 seed coming off its bye; else from the previous round.
-        prev = last_reg[team] if rnd == 1 or rested else dates[rnd - 1]
-        return (date.fromisoformat(dates[rnd]) - date.fromisoformat(prev)).days
+    def day_of(a: str, b: str, rnd: int) -> str:
+        return game_day.get(frozenset((a, b)), dates[rnd])
+
+    def rest(team: str, rnd: int, rested: bool, day: str) -> int:
+        # From week 18 for the wild-card round and for the 1 seed coming off its bye; else from its previous game.
+        prev = last_reg[team] if rnd == 1 or rested else played_on.get((team, rnd - 1), dates[rnd - 1])
+        return (date.fromisoformat(day) - date.fromisoformat(prev)).days
 
     def raw(a: str, b: str, site: str, rnd: int, a_rested: bool) -> tuple[float, float | None]:
-        a_home = predict(a, b, dates[rnd], (rest(a, rnd, a_rested), rest(b, rnd, False)))
+        day = day_of(a, b, rnd)
+        a_home = predict(a, b, day, (rest(a, rnd, a_rested, day), rest(b, rnd, False, day)))
         if site != "neutral":
             return a_home, None
-        return a_home, 1 - predict(b, a, dates[rnd], (rest(b, rnd, False), rest(a, rnd, a_rested)))
+        return a_home, 1 - predict(b, a, day, (rest(b, rnd, False, day), rest(a, rnd, a_rested, day)))
 
     cache: dict[tuple, tuple] = {}
 
@@ -1380,11 +1389,11 @@ def _get_playoffs_live(season: int, n_sims: int = 20_000) -> dict:
         raw_a, raw_b = raw_cached(a, b, site, rnd, rested) if known else (None, None)
         winner = fixed.get(frozenset((a, b))) if known else None
         games.append({
-            "id": gid, "round": rnd, "half": half, "date": dates[rnd], "site": site, "bowl": None, "a": a, "b": b,
+            "id": gid, "round": rnd, "half": half, "date": day_of(a, b, rnd) if known else dates[rnd], "site": site, "bowl": None, "a": a, "b": b,
             "winner": winner, "p_a_raw_a_home": raw_a, "p_a_raw_b_home": raw_b,
             "p_a": p_win(a, b, site, rnd, rested) if known else None,
             # Noon ET on game day: before every playoff kickoff, so an in-game quote can never show.
-            "market_p_a": kalshi_lines.game_win_probability(a, b, f"{dates[rnd]}T12:00:00-05:00") if known else None,
+            "market_p_a": kalshi_lines.game_win_probability(a, b, f"{day_of(a, b, rnd)}T12:00:00-05:00") if known else None,
         })
         return winner
 

@@ -129,3 +129,20 @@ def test_postseason_rows_are_not_regular_season(live):  # Review Focus 1
     assert wc["winner"] == "DEN"
     den = next(t for t in out["teams"] if t["team"] == "DEN")
     assert den["reach"]["2"] == 1.0
+
+
+def test_default_dates_follow_week_18(live):  # final review: fixed Jan 9 fell before week 18
+    out = live(schedule_2024())  # synthetic week 18 is 2025-01-02, no week-19+ rows
+    dates = {g["round"]: g["date"] for g in out["games"]}
+    assert dates == {1: "2025-01-08", 2: "2025-01-15", 3: "2025-01-23", 4: "2025-02-06"}
+    wc = [rest for h, a, day, rest in live.calls if (h, a) == ("BUF", "DEN")]
+    assert wc and wc[0] == (6, 6)
+
+
+def test_listed_playoff_game_uses_its_own_date(live):  # final review: earliest day used for every game
+    nan = float("nan")
+    post = [(19, "BAL", "PIT", nan, nan, "2025-01-11"), (19, "BUF", "DEN", nan, nan, "2025-01-12")]
+    out = live(schedule_2024(post=post))
+    wc = {g["id"]: g["date"] for g in out["games"] if g["round"] == 1}
+    assert wc["AFC-WC-2v7"] == "2025-01-12" and wc["AFC-WC-3v6"] == "2025-01-11"
+    assert ("BUF", "DEN", "2025-01-12", (10, 10)) in live.calls
