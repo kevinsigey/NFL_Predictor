@@ -101,3 +101,17 @@ def test_fetch_schedules_date_only_fallback_is_eastern_midnight_in_utc(monkeypat
     monkeypatch.setattr(schedules, "_import_schedules", lambda years: raw)
     games = schedules.fetch_schedules([2025])
     assert games[games["game_id"] == "2025_01_PHI_GB"].iloc[0]["gameday"] == pd.Timestamp("2025-09-05 04:00:00")
+
+
+def test_fetch_schedules_ignores_pre_utc_fallback_cache(monkeypatch, tmp_path):
+    """A cache written before every gameday was a UTC instant (`{season}.parquet`) may hold date-only rows as naive
+    ET midnight, which readers would now shift a day back. Such files are never read: the season is refetched."""
+    monkeypatch.setattr(schedules, "SCHEDULES_CACHE_DIR", tmp_path)
+    stale = _raw_schedule_frame()[schedules.KEEP_COLUMNS].assign(gameday=pd.Timestamp("2025-09-05"))
+    stale.to_parquet(tmp_path / "2025.parquet")
+    calls = []
+    monkeypatch.setattr(schedules, "_import_schedules", lambda years: calls.append(list(years)) or _raw_schedule_frame())
+
+    schedules.fetch_schedules([2025])
+
+    assert calls == [[2025]]

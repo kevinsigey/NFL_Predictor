@@ -33,7 +33,9 @@ def _import_schedules(years: list[int]) -> pd.DataFrame:
 
 
 def _season_cache_path(season: int) -> "Path":
-    return SCHEDULES_CACHE_DIR / f"{season}.parquet"
+    # ".v2": since 2026-12-10 every gameday, date-only fallback included, is a UTC instant. Older `{season}.parquet`
+    # files may hold the fallback as naive ET midnight, which UTC->ET readers shift a day back, so they are never read.
+    return SCHEDULES_CACHE_DIR / f"{season}.v2.parquet"
 
 
 def fetch_schedules(seasons: list[int], force_refresh: bool = False) -> pd.DataFrame:
