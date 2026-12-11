@@ -256,8 +256,14 @@ def _predict_game_from_models(
     blocks: tuple[str, ...] = (), aux: feature_build.Aux | None = None,
     starters: dict[str, str | None] | None = None,
     game_schedule: dict | None = None,
+    rest_days: tuple[float | None, float | None] | None = None,
 ) -> dict:
     feature_row = feature_build.build_features_for_game(home, away, games_df, gameday=gameday, blocks=blocks, aux=aux, starters=starters, game_schedule=game_schedule)
+    # Playoff games pass rest measured from the team's previous playoff game (or week 18 / the bye); None keeps the
+    # history-based value.
+    for col, days in zip(("home_rest_days", "away_rest_days"), rest_days or ()):
+        if days is not None:
+            feature_row[col] = days
     feature_cols = models["feature_cols"]
     X = feature_row.reindex(feature_cols).fillna(0)
 
@@ -1278,6 +1284,154 @@ def _get_standings_live(season: int):
         return _predict_game_from_models(models, home, away, history, blocks=blocks, aux=aux, starters=None)
 
     return season_projection.project_standings(remaining, current_records, team_conferences, predict_fn)
+
+
+@router.get("/playoffs")
+def get_playoffs(season: int = CURRENT_SEASON):
+    if PUBLIC_MODE:
+        # Never live-compute here: the build runs the model a thousand times. The snapshot job owns it; None in the
+        # snapshot means the build failed with nothing to carry over.
+        snap = _public_snapshot()
+        if snap.get("season") == season and "playoffs" in snap:
+            if snap["playoffs"] is None:
+                raise HTTPException(status_code=404, detail=f"No playoff odds for {season}")
+            return snap["playoffs"]
+        raise HTTPException(status_code=503, detail="Playoff odds are still being built; try again after the next snapshot refresh")
+    return _get_playoffs_live(season)
+
+
+def _et_day(gameday) -> str:
+    """ET calendar date of a schedule `gameday`. fetch_schedules stores every kickoff (and its date-only fallback, as
+    ET midnight) as a UTC-naive instant, so an evening ET game lands on the next UTC day."""
+    return pd.Timestamp(gameday).tz_localize("UTC").tz_convert("America/New_York").strftime("%Y-%m-%d")
+
+
+#: Days from the last week-18 game to each round (Sat wild card, Sat divisional, Sun conference, Super Bowl two weeks
+#: on), used until nflverse lists that round's games; estimates only.
+DEFAULT_ROUND_OFFSETS = {1: 6, 2: 13, 3: 21, 4: 35}
+
+
+def _get_playoffs_live(season: int, n_sims: int = 20_000) -> dict:
+    """NFL seed, playoff, round and Super Bowl odds from the unchanged game model (display only; spec section 4 of
+    CFB_Predictor docs/superpowers/specs/2026-12-09-playoffs-predictor-design.md). Real playoff results come from the
+    nflverse schedule (weeks 19-22), so nothing is entered by hand."""
+    from ..playoffs.simulate import ROUNDS, simulate_nfl
+
+    schedule = schedules.fetch_schedules([season], force_refresh=(season == CURRENT_SEASON))
+    schedule = schedule.assign(day=schedule["gameday"].map(_et_day))
+    reg = schedule[schedule["week"] <= 18]
+    post = schedule[schedule["week"] >= 19]
+    scored = reg["home_score"].notna() & reg["away_score"].notna()
+
+    def result(g) -> int:
+        return 2 if g.home_score == g.away_score else int(g.home_score > g.away_score)
+
+    played = [(g.home_team, g.away_team, result(g)) for g in reg[scored].itertuples()]
+    in_season = set(reg["home_team"]) | set(reg["away_team"])
+    meta = {r.team: (r.conference, r.division) for r in teams_data.fetch_team_conferences().itertuples() if r.team in in_season}
+
+    models = _load_models_cached()
+    blocks = tuple(models.get("feature_blocks", []))
+    aux = _load_aux_cached(season) if blocks else None
+    history = _load_game_history(season)
+
+    def predict(home: str, away: str, day: str, rest=None) -> float:
+        return float(_predict_game_from_models(
+            models, home, away, history, gameday=day, blocks=blocks, aux=aux, starters=None, rest_days=rest,
+        )["home_win_prob"])
+
+    remaining = [(g.home_team, g.away_team, predict(g.home_team, g.away_team, g.day)) for g in reg[~scored].itertuples()]
+
+    last_reg = {}
+    for g in reg.itertuples():
+        for t in (g.home_team, g.away_team):
+            last_reg[t] = max(last_reg.get(t, ""), g.day)
+    week18 = date.fromisoformat(max(last_reg.values()))
+    dates = {r: (week18 + timedelta(days=d)).isoformat() for r, d in DEFAULT_ROUND_OFFSETS.items()}
+    for week, day in post.groupby("week")["day"].min().items():
+        if 19 <= int(week) <= 22:
+            dates[int(week) - 18] = day
+    # A listed playoff game keeps its own day (wild-card weekend runs Sat-Mon): shown date, rest and Kalshi lookup.
+    game_day = {frozenset((g.home_team, g.away_team)): g.day for g in post.itertuples()}
+    played_on = {(t, int(g.week) - 18): g.day for g in post.itertuples() for t in (g.home_team, g.away_team)}
+
+    def day_of(a: str, b: str, rnd: int) -> str:
+        return game_day.get(frozenset((a, b)), dates[rnd])
+
+    def rest(team: str, rnd: int, rested: bool, day: str) -> int:
+        # From week 18 for the wild-card round and for the 1 seed coming off its bye; else from its previous game.
+        prev = last_reg[team] if rnd == 1 or rested else played_on.get((team, rnd - 1), dates[rnd - 1])
+        return (date.fromisoformat(day) - date.fromisoformat(prev)).days
+
+    def raw(a: str, b: str, site: str, rnd: int, a_rested: bool) -> tuple[float, float | None]:
+        day = day_of(a, b, rnd)
+        a_home = predict(a, b, day, (rest(a, rnd, a_rested, day), rest(b, rnd, False, day)))
+        if site != "neutral":
+            return a_home, None
+        return a_home, 1 - predict(b, a, day, (rest(b, rnd, False, day), rest(a, rnd, a_rested, day)))
+
+    cache: dict[tuple, tuple] = {}
+
+    def raw_cached(a, b, site, rnd, a_rested):
+        key = (a, b, site, rnd, a_rested)
+        if key not in cache:
+            cache[key] = raw(*key)
+        return cache[key]
+
+    def p_win(a: str, b: str, site: str, rnd: int, a_rested: bool = False) -> float:
+        vals = [v for v in raw_cached(a, b, site, rnd, a_rested) if v is not None]
+        return sum(vals) / len(vals)  # neutral: both orientations averaged (spec section 2)
+
+    fixed = {
+        frozenset((g.home_team, g.away_team)): (g.home_team if g.home_score > g.away_score else g.away_team)
+        for g in post.itertuples() if pd.notna(g.home_score) and pd.notna(g.away_score)
+    }
+    sim = simulate_nfl(played, remaining, meta, p_win, fixed, n_sims=n_sims)
+    seeds = sim["modal"]
+
+    games: list[dict] = []
+
+    def game(gid: str, rnd: int, half: str | None, a: str | None, b: str | None, site: str = "a_home", rested: bool = False):
+        known = a is not None and b is not None
+        raw_a, raw_b = raw_cached(a, b, site, rnd, rested) if known else (None, None)
+        winner = fixed.get(frozenset((a, b))) if known else None
+        games.append({
+            "id": gid, "round": rnd, "half": half, "date": day_of(a, b, rnd) if known else dates[rnd], "site": site, "bowl": None, "a": a, "b": b,
+            "winner": winner, "p_a_raw_a_home": raw_a, "p_a_raw_b_home": raw_b,
+            "p_a": p_win(a, b, site, rnd, rested) if known else None,
+            # Noon ET on game day: before every playoff kickoff, so an in-game quote can never show.
+            "market_p_a": kalshi_lines.game_win_probability(a, b, f"{day_of(a, b, rnd)}T12:00:00-05:00") if known else None,
+        })
+        return winner
+
+    champions = {}
+    for conf in ("AFC", "NFC"):
+        s = seeds[conf]
+        rank = {t: i for i, t in enumerate(s)}
+        wc = [game(f"{conf}-WC-{h}v{a}", 1, conf, s[h - 1], s[a - 1]) for h, a in ((2, 7), (3, 6), (4, 5))]
+        if all(wc):
+            alive = sorted([s[0], *wc], key=rank.get)
+            div1, div2 = (alive[0], alive[3]), (alive[1], alive[2])
+        else:
+            div1, div2 = (s[0], None), (None, None)  # the 1 seed hosts whoever is lowest; not known yet
+        w1 = game(f"{conf}-DIV-1", 2, conf, *div1, rested=True)
+        w2 = game(f"{conf}-DIV-2", 2, conf, *div2)
+        pair = sorted([w1, w2], key=rank.get) if w1 and w2 else [None, None]
+        champions[conf] = game(f"{conf}-CONF", 3, conf, *pair)
+    game("SB", 4, None, champions["AFC"], champions["NFC"], site="neutral")
+
+    prices = kalshi_lines.championship_prices(sorted(meta))
+    modal_seed = {t: i + 1 for conf in ("AFC", "NFC") for i, t in enumerate(seeds[conf])}
+    teams = [
+        {"team": t, "conference": meta[t][0], "seed": modal_seed.get(t), **odds, "market_champion": prices.get(t)}
+        for t, odds in sim["teams"].items() if t in meta
+    ]
+    teams.sort(key=lambda r: (-r["champion"], -r["make_playoffs"], r["team"]))
+    return {
+        "sport": "nfl", "season": season, "source": "nflverse schedule", "rounds": ROUNDS, "n_sims": n_sims,
+        "field_set": not remaining, "modal": seeds, "teams": teams, "games": games,
+        "generated_at": datetime.now(timezone.utc).isoformat(), "model_version": models.get("model_version"),
+    }
 
 
 @router.get("/power-rankings")

@@ -585,6 +585,8 @@ def build_snapshot(previous: dict | None = None, *, previous_predates_models: bo
         carried = previous.get("season") == season and not previous_predates_models
         standings = previous.get("standings", []) if carried else []
 
+    playoffs = _build_playoffs(season, previous, previous_predates_models)
+
     print("Building power rankings...")
     try:
         power_rankings = routes._get_power_rankings_live(season)
@@ -612,10 +614,22 @@ def build_snapshot(previous: dict | None = None, *, previous_predates_models: bo
         "current_week": current_week,
         "weeks": weeks,
         "standings": standings,
+        "playoffs": playoffs,
         "power_rankings": power_rankings,
         "hub_teams": hub_teams,
         "hub_players": hub_players,
     }
+
+
+def _build_playoffs(season: int, previous: dict, previous_predates_models: bool) -> dict | None:
+    """Playoff odds (model output, so carried over only like `standings`: same season and no retrain since)."""
+    print("Building playoff odds...")
+    try:
+        return routes._get_playoffs_live(season)
+    except Exception as exc:
+        print(f"  ! skipped playoff odds: {exc}")
+        carried = previous.get("season") == season and not previous_predates_models
+        return previous.get("playoffs") if carried else None
 
 
 def sanitize_floats(value):

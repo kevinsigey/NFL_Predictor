@@ -33,7 +33,9 @@ def _import_schedules(years: list[int]) -> pd.DataFrame:
 
 
 def _season_cache_path(season: int) -> "Path":
-    return SCHEDULES_CACHE_DIR / f"{season}.parquet"
+    # ".v2": since 2026-12-10 every gameday, date-only fallback included, is a UTC instant. Older `{season}.parquet`
+    # files may hold the fallback as naive ET midnight, which UTC->ET readers shift a day back, so they are never read.
+    return SCHEDULES_CACHE_DIR / f"{season}.v2.parquet"
 
 
 def fetch_schedules(seasons: list[int], force_refresh: bool = False) -> pd.DataFrame:
@@ -70,9 +72,11 @@ def fetch_schedules(seasons: list[int], force_refresh: bool = False) -> pd.DataF
         )
         localized = combined.dt.tz_localize("America/New_York", ambiguous="NaT", nonexistent="NaT")
         fetched["gameday"] = localized.dt.tz_convert("UTC").dt.tz_localize(None)
-        # A row whose gametime failed to combine (rare -- malformed/missing
-        # gametime) still gets a usable date, just without a real kickoff time.
-        fetched["gameday"] = fetched["gameday"].fillna(pd.to_datetime(raw["gameday"]))
+        # A row whose gametime failed to combine (rare -- malformed gametime)
+        # still gets a usable date: ET midnight, stored as UTC like every other
+        # row, so readers can always convert UTC -> ET.
+        date_only = pd.to_datetime(raw["gameday"]).dt.tz_localize("America/New_York").dt.tz_convert("UTC").dt.tz_localize(None)
+        fetched["gameday"] = fetched["gameday"].fillna(date_only)
         for season in missing:
             season_df = fetched[fetched["season"] == season].reset_index(drop=True)
             season_df.to_parquet(_season_cache_path(season))
