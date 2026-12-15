@@ -551,10 +551,12 @@ class TestTheRosterGate:
         assert "reserve list" in by_id[MAHOMES]["source"]
         assert "practice squad" in by_id[BURROW]["source"]
 
-    def test_last_weeks_inactive_is_not_removed_but_this_weeks_is(self, monkeypatch, no_report):
-        self._with_roster(monkeypatch, _roster([(MAHOMES, "INA")], week=WEEK - 1))
-        rows, _ = _props_for(monkeypatch, [MAHOMES, CHASE])
-        assert [r["player_id"] for r in rows] == [MAHOMES, CHASE]
+    def test_only_this_weeks_roster_gates_not_an_older_one(self, monkeypatch, no_report):
+        # Review of #120: last week's IR / practice-squad row would remove a
+        # player activated since, when this week's roster is not out yet.
+        self._with_roster(monkeypatch, _roster([(MAHOMES, "INA"), (BURROW, "RES")], week=WEEK - 1))
+        rows, _ = _props_for(monkeypatch, [MAHOMES, BURROW, CHASE])
+        assert [r["player_id"] for r in rows] == [MAHOMES, BURROW, CHASE]
         self._with_roster(monkeypatch, _roster([(MAHOMES, "INA")], week=WEEK))
         rows, _ = _props_for(monkeypatch, [MAHOMES, CHASE])
         assert [r["player_id"] for r in rows] == [CHASE]
@@ -587,3 +589,12 @@ class TestTheRosterGate:
         assert [e["player_id"] for e in out_entries] == [MAHOMES, BURROW]
         assert out_entries[0]["source"] == routes.INJURY_SOURCE
         assert [e["player_id"] for e in routes._out_players_for(SEASON, WEEK)] == [MAHOMES]
+
+
+def test_a_player_with_any_playing_row_that_week_is_not_gated(monkeypatch, no_report):
+    from nfl_predictor.data import rosters
+
+    frame = pd.concat([_roster([(MAHOMES, "CUT")]), _roster([(MAHOMES, "ACT")])])
+    monkeypatch.setattr(rosters, "fetch_weekly_rosters", lambda season, max_age_seconds=None: frame)
+    rows, out_entries = _props_for(monkeypatch, [MAHOMES, CHASE])
+    assert [r["player_id"] for r in rows] == [MAHOMES, CHASE] and out_entries == []

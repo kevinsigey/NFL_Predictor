@@ -729,48 +729,45 @@ def _out_players_for(season: int, week: int) -> list[dict]:
 
 
 #: Weekly-roster statuses that mean the player is not playing this week, with the
-#: reason shown beside his name. `INA` (game-day inactive) counts only on the
-#: roster for the week asked about: last week's inactive may well play.
+#: reason shown beside his name. Read only from the roster FOR the week asked
+#: about: an older week's IR or practice-squad row would remove a player
+#: activated since. nflverse publishes the coming week's roster by Tuesday.
 ROSTER_GATING_STATUS = {
     "RES": "reserve list (IR, PUP, NFI or suspended)",
     "DEV": "practice squad",
     "CUT": "released",
+    "INA": "game-day inactive",
 }
-ROSTER_SAME_WEEK_STATUS = {"INA": "game-day inactive"}
 
 
 def _roster_gated_for(season: int, week: int) -> list[dict]:
-    """Players the latest weekly roster at or before `week` says are not playing.
+    """Players this week's roster says are not playing.
 
     Same contract as `_out_players_for`: never raises, and any absence (no
-    file, no week, an unreadable frame) gates nobody. A player missing from the
-    roster altogether is NOT gated: a late signing can be missing from a
-    snapshot, and a false removal is the worse error.
+    file, no row for this week, an unreadable frame) gates nobody. A player
+    missing from the roster, or with any non-gating row that week (a move
+    between teams), is NOT gated: a false removal is the worse error.
     """
     try:
         frame = rosters.fetch_weekly_rosters(
             season, max_age_seconds=INJURY_REPORT_MAX_AGE_SECONDS if season == CURRENT_SEASON else None
         )
-        frame = frame[frame["week"] <= week]
-        if frame.empty:
-            return []
-        latest = int(frame["week"].max())
-        statuses = dict(ROSTER_GATING_STATUS, **(ROSTER_SAME_WEEK_STATUS if latest == week else {}))
-        rows = frame[(frame["week"] == latest) & frame["status"].isin(statuses)]
+        this_week = frame[(frame["week"] == week) & frame["gsis_id"].notna()]
+        playing = set(this_week.loc[~this_week["status"].isin(ROSTER_GATING_STATUS), "gsis_id"])
+        rows = this_week[this_week["status"].isin(ROSTER_GATING_STATUS) & ~this_week["gsis_id"].isin(playing)]
         return [
             {
                 "player_id": str(row["gsis_id"]),
-                "player_name": row.get("full_name") or str(row["gsis_id"]),
+                "player_name": row["full_name"] if pd.notna(row.get("full_name")) else str(row["gsis_id"]),
                 "recent_team": row.get("team") or "",
                 # "Out" so every existing consumer (the picks panel filters on it)
                 # treats it as one; the reason travels in `source`.
                 "report_status": "Out",
                 "report_season": season,
-                "report_week": latest,
-                "source": f"nflverse weekly roster: {statuses[row['status']]}",
+                "report_week": week,
+                "source": f"nflverse weekly roster: {ROSTER_GATING_STATUS[row['status']]}",
             }
             for _, row in rows.iterrows()
-            if row.get("gsis_id")
         ]
     except Exception as roster_err:  # noqa: BLE001 - absence must gate nobody
         logger.warning("weekly roster unavailable for %s wk%s: %s", season, week, roster_err)
