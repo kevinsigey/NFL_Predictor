@@ -518,3 +518,83 @@ class _Val:
 
     def predict(self, X):
         return np.array([self._v])
+
+# --- the weekly-roster gate: players the injury report never lists ----------
+#
+# 2026 week 14 served 152 prop rows for players on reserve lists, the practice
+# squad or released, none of whom played: the weekly injury report only covers
+# the practice report, so the Out gate could not see them.
+
+
+def _roster(entries: list[tuple[str, str]], *, week: int = WEEK) -> pd.DataFrame:
+    from nfl_predictor.data import rosters
+
+    return pd.DataFrame(
+        [{"season": SEASON, "week": week, "team": _NAMES[g][2], "gsis_id": g, "full_name": _NAMES[g][0],
+          "position": _NAMES[g][1], "status": st} for g, st in entries],
+        columns=rosters.KEEP_COLUMNS,
+    )
+
+
+class TestTheRosterGate:
+    def _with_roster(self, monkeypatch, frame):
+        from nfl_predictor.data import rosters
+
+        monkeypatch.setattr(rosters, "fetch_weekly_rosters", lambda season, max_age_seconds=None: frame)
+
+    def test_reserve_practice_squad_and_released_are_removed_with_the_reason(self, monkeypatch, no_report):
+        self._with_roster(monkeypatch, _roster([(MAHOMES, "RES"), (BURROW, "DEV"), (CHASE, "ACT")]))
+        rows, out_entries = _props_for(monkeypatch, [MAHOMES, BURROW, CHASE])
+        assert [r["player_id"] for r in rows] == [CHASE]
+        by_id = {e["player_id"]: e for e in out_entries}
+        assert by_id[MAHOMES]["report_status"] == "Out"
+        assert "reserve list" in by_id[MAHOMES]["source"]
+        assert "practice squad" in by_id[BURROW]["source"]
+
+    def test_only_this_weeks_roster_gates_not_an_older_one(self, monkeypatch, no_report):
+        # Review of #120: last week's IR / practice-squad row would remove a
+        # player activated since, when this week's roster is not out yet.
+        self._with_roster(monkeypatch, _roster([(MAHOMES, "INA"), (BURROW, "RES")], week=WEEK - 1))
+        rows, _ = _props_for(monkeypatch, [MAHOMES, BURROW, CHASE])
+        assert [r["player_id"] for r in rows] == [MAHOMES, BURROW, CHASE]
+        self._with_roster(monkeypatch, _roster([(MAHOMES, "INA")], week=WEEK))
+        rows, _ = _props_for(monkeypatch, [MAHOMES, CHASE])
+        assert [r["player_id"] for r in rows] == [CHASE]
+
+    def test_the_latest_roster_week_decides_not_an_older_one(self, monkeypatch, no_report):
+        # On IR last week, activated this week: he plays.
+        frame = pd.concat([_roster([(MAHOMES, "RES")], week=WEEK - 1), _roster([(MAHOMES, "ACT")], week=WEEK)])
+        self._with_roster(monkeypatch, frame)
+        rows, _ = _props_for(monkeypatch, [MAHOMES, CHASE])
+        assert [r["player_id"] for r in rows] == [MAHOMES, CHASE]
+
+    def test_a_player_missing_from_the_roster_or_a_failed_fetch_removes_nobody(self, monkeypatch, no_report):
+        self._with_roster(monkeypatch, _roster([(CHASE, "ACT")]))
+        rows, out_entries = _props_for(monkeypatch, [MAHOMES, CHASE])
+        assert [r["player_id"] for r in rows] == [MAHOMES, CHASE] and out_entries == []
+
+        from nfl_predictor.data import rosters
+
+        def _boom(*a, **k):
+            raise OSError("404")
+
+        monkeypatch.setattr(rosters, "fetch_weekly_rosters", _boom)
+        rows, out_entries = _props_for(monkeypatch, [MAHOMES, CHASE])
+        assert [r["player_id"] for r in rows] == [MAHOMES, CHASE] and out_entries == []
+
+    def test_the_injury_reports_entry_wins_and_out_route_is_unchanged(self, monkeypatch, no_report):
+        monkeypatch.setattr(injuries, "fetch_injuries", lambda *a, **k: _out_report(MAHOMES))
+        self._with_roster(monkeypatch, _roster([(MAHOMES, "RES"), (BURROW, "RES")]))
+        _, out_entries = _props_for(monkeypatch, [MAHOMES, BURROW, CHASE])
+        assert [e["player_id"] for e in out_entries] == [MAHOMES, BURROW]
+        assert out_entries[0]["source"] == routes.INJURY_SOURCE
+        assert [e["player_id"] for e in routes._out_players_for(SEASON, WEEK)] == [MAHOMES]
+
+
+def test_a_player_with_any_playing_row_that_week_is_not_gated(monkeypatch, no_report):
+    from nfl_predictor.data import rosters
+
+    frame = pd.concat([_roster([(MAHOMES, "CUT")]), _roster([(MAHOMES, "ACT")])])
+    monkeypatch.setattr(rosters, "fetch_weekly_rosters", lambda season, max_age_seconds=None: frame)
+    rows, out_entries = _props_for(monkeypatch, [MAHOMES, CHASE])
+    assert [r["player_id"] for r in rows] == [MAHOMES, CHASE] and out_entries == []

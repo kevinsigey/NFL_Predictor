@@ -26,7 +26,7 @@ from ..config import (
     PUBLIC_SNAPSHOT_REFRESH_URL,
 )
 from ..data import kalshi_lines
-from ..data import depth_charts, injuries, player_stats, schedules, teams as teams_data
+from ..data import depth_charts, injuries, player_stats, rosters, schedules, teams as teams_data
 from ..data import team_efficiency as team_efficiency_mod
 from ..data import player_season as player_season_mod
 from ..data.forecast import forecast_for
@@ -242,6 +242,8 @@ def _expected_starters_for_week(season: int, week: int) -> dict[str, str | None]
             out_ids = {pid for pid, st in status_by_player.items() if _is_gating_status(st)}
     except Exception:
         logger.warning("injury report unavailable for season=%s week=%s; chart without outs", season, week)
+    # A QB on IR can still head a stale chart; the roster gate never raises.
+    out_ids |= {e["player_id"] for e in _roster_gated_for(season, week)}
     try:
         return qb_features.expected_starters(chart, out_ids=out_ids)
     except Exception:
@@ -726,6 +728,63 @@ def _out_players_for(season: int, week: int) -> list[dict]:
     return entries
 
 
+#: Weekly-roster statuses that mean the player is not playing this week, with the
+#: reason shown beside his name. Read only from the roster FOR the week asked
+#: about: an older week's IR or practice-squad row would remove a player
+#: activated since. nflverse publishes the coming week's roster by Tuesday.
+ROSTER_GATING_STATUS = {
+    "RES": "reserve list (IR, PUP, NFI or suspended)",
+    "DEV": "practice squad",
+    "CUT": "released",
+    "INA": "game-day inactive",
+}
+
+
+def _roster_gated_for(season: int, week: int) -> list[dict]:
+    """Players this week's roster says are not playing.
+
+    Same contract as `_out_players_for`: never raises, and any absence (no
+    file, no row for this week, an unreadable frame) gates nobody. A player
+    missing from the roster, or with any non-gating row that week (a move
+    between teams), is NOT gated: a false removal is the worse error.
+    """
+    try:
+        frame = rosters.fetch_weekly_rosters(
+            season, max_age_seconds=INJURY_REPORT_MAX_AGE_SECONDS if season == CURRENT_SEASON else None
+        )
+        this_week = frame[(frame["week"] == week) & frame["gsis_id"].notna()]
+        playing = set(this_week.loc[~this_week["status"].isin(ROSTER_GATING_STATUS), "gsis_id"])
+        rows = this_week[this_week["status"].isin(ROSTER_GATING_STATUS) & ~this_week["gsis_id"].isin(playing)]
+        return [
+            {
+                "player_id": str(row["gsis_id"]),
+                "player_name": row["full_name"] if pd.notna(row.get("full_name")) else str(row["gsis_id"]),
+                "recent_team": row.get("team") or "",
+                # "Out" so every existing consumer (the picks panel filters on it)
+                # treats it as one; the reason travels in `source`.
+                "report_status": "Out",
+                "report_season": season,
+                "report_week": week,
+                "source": f"nflverse weekly roster: {ROSTER_GATING_STATUS[row['status']]}",
+            }
+            for _, row in rows.iterrows()
+        ]
+    except Exception as roster_err:  # noqa: BLE001 - absence must gate nobody
+        logger.warning("weekly roster unavailable for %s wk%s: %s", season, week, roster_err)
+        return []
+
+
+def _not_playing_for(season: int, week: int) -> list[dict]:
+    """The props gate's list: the injury report's Out list first (the more
+    specific reason, and what a per-team cap downstream should keep), then the
+    roster gate's players it does not already name. Not `/out`: that stays the
+    injury report, since the roster list is league-wide and mostly practice squad."""
+    entries = {str(e["player_id"]): e for e in _out_players_for(season, week)}
+    for entry in _roster_gated_for(season, week):
+        entries.setdefault(str(entry["player_id"]), entry)
+    return list(entries.values())
+
+
 @router.get("/players/{season}/{week}/out")
 def get_out_players(season: int, week: int):
     """The players the official report lists Out for this week.
@@ -1112,7 +1171,7 @@ def _get_player_props_live(season: int, week: int, out_players: list | None = No
         # The availability gate, and it is LAST on purpose -- see the docstring.
         # Everything above measures what the pipeline produced; the gate removes
         # from that result without ever being able to turn it into an error.
-        gated = _out_players_for(season, week)
+        gated = _not_playing_for(season, week)
         if gated:
             ranked_ids = {str(row["player_id"]) for row in results}
             gated_ids = {str(entry["player_id"]) for entry in gated}

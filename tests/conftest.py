@@ -281,6 +281,13 @@ def _no_live_injury_feed(monkeypatch, request):
         injuries, "fetch_injuries",
         lambda seasons, force_refresh=False, max_age_seconds=None: pd.DataFrame(columns=injuries.KEEP_COLUMNS),
     )
+    # Same leak, same neutral default, for the weekly-roster gate beside it.
+    from nfl_predictor.data import rosters
+
+    monkeypatch.setattr(
+        rosters, "fetch_weekly_rosters",
+        lambda season, max_age_seconds=None: pd.DataFrame(columns=rosters.KEEP_COLUMNS),
+    )
 
 
 @pytest.fixture(scope="session", autouse=True)
