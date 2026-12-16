@@ -1067,6 +1067,8 @@ def _get_player_props_live(season: int, week: int, out_players: list | None = No
         latest_players = (
             player_history[
                 (player_history["season"] == season) &
+                # A past-week rebuild must not place a player by a later week's club.
+                (player_history["week"] < week if "week" in player_history.columns else True) &
                 (player_history["position"].isin(player_props.POSITION_MARKETS))
             ]
             .sort_values("week" if "week" in player_history.columns else "season", kind="stable")

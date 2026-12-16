@@ -25,7 +25,11 @@ def _history():
 
 
 def _run(monkeypatch, roster):
-    games = pd.DataFrame([{"home_team": "MIN", "away_team": "SF", "week": WEEK}])
+    return _run_week(monkeypatch, roster, WEEK)
+
+
+def _run_week(monkeypatch, roster, week):
+    games = pd.DataFrame([{"home_team": "MIN", "away_team": "SF", "week": week}])
     monkeypatch.setattr(routes, "_load_models_cached", lambda: {"player_models": object()})
     monkeypatch.setattr(routes, "_load_player_history", lambda season: _history())
     monkeypatch.setattr(routes.schedules, "fetch_upcoming_games", lambda season, week: games)
@@ -36,7 +40,7 @@ def _run(monkeypatch, roster):
     monkeypatch.setattr(routes.depth_charts, "flags_for_season_week", lambda *a, **k: {})
     monkeypatch.setattr(routes, "_out_players_for", lambda *a, **k: [], raising=False)
     monkeypatch.setattr(routes.rosters, "fetch_weekly_rosters", roster)
-    return {r["player_name"]: r["recent_team"] for r in routes._get_player_props_live(SEASON, WEEK)}
+    return {r["player_name"]: r["recent_team"] for r in routes._get_player_props_live(SEASON, week)}
 
 
 def _roster(week):
@@ -72,3 +76,11 @@ def test_a_player_released_in_an_earlier_week_is_not_projected_for_his_old_club(
             {"gsis_id": PURDY, "team": "SF", "week": WEEK, "status": "ACT", "full_name": "Brock Purdy"},
         ])
     assert _run(monkeypatch, fetch) == {"Brock Purdy": "SF"}
+
+
+def test_a_past_week_rebuild_ignores_later_weeks(monkeypatch):
+    # Projecting week 9 with no roster: Cousins' week-10+ MIN rows must not place him.
+    def boom(season, max_age_seconds=None):
+        raise OSError("down")
+    out = _run_week(monkeypatch, boom, 9)
+    assert "Kirk Cousins" not in out
