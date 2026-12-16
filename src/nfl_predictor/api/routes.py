@@ -764,20 +764,29 @@ def _current_teams(season: int, week: int) -> dict[str, str]:
 
 
 def _roster_gated_for(season: int, week: int) -> list[dict]:
-    """Players this week's roster says are not playing.
+    """Players the latest weekly roster at or before `week` says are not playing.
+
+    nflverse rebuilds the latest week's rows daily and only starts the next
+    week's partway through it (2026-12-16, a Wednesday, was still week 15), so
+    until then the latest week IS today's roster: reading only `week` gated
+    nobody and served 131 reserve / practice-squad players on week 16. INA is a
+    game-day status, so it gates only its own week.
 
     Same contract as `_out_players_for`: never raises, and any absence (no
-    file, no row for this week, an unreadable frame) gates nobody. A player
-    missing from the roster, or with any non-gating row that week (a move
-    between teams), is NOT gated: a false removal is the worse error.
+    file, no row, an unreadable frame) gates nobody. A player missing from the
+    roster, or with any non-gating row that week (a move between teams), is
+    NOT gated: a false removal is the worse error.
     """
     try:
         frame = rosters.fetch_weekly_rosters(
             season, max_age_seconds=INJURY_REPORT_MAX_AGE_SECONDS if season == CURRENT_SEASON else None
         )
-        this_week = frame[(frame["week"] == week) & frame["gsis_id"].notna()]
-        playing = set(this_week.loc[~this_week["status"].isin(ROSTER_GATING_STATUS), "gsis_id"])
-        rows = this_week[this_week["status"].isin(ROSTER_GATING_STATUS) & ~this_week["gsis_id"].isin(playing)]
+        frame = frame[(frame["week"] <= week) & frame["gsis_id"].notna()]
+        latest_week = frame["week"].max()
+        this_week = frame[frame["week"] == latest_week]
+        gating = [s for s in ROSTER_GATING_STATUS if latest_week == week or s != "INA"]
+        playing = set(this_week.loc[~this_week["status"].isin(gating), "gsis_id"])
+        rows = this_week[this_week["status"].isin(gating) & ~this_week["gsis_id"].isin(playing)]
         return [
             {
                 "player_id": str(row["gsis_id"]),
