@@ -729,9 +729,8 @@ def _out_players_for(season: int, week: int) -> list[dict]:
 
 
 #: Weekly-roster statuses that mean the player is not playing this week, with the
-#: reason shown beside his name. Read only from the roster FOR the week asked
-#: about: an older week's IR or practice-squad row would remove a player
-#: activated since. nflverse publishes the coming week's roster by Tuesday.
+#: reason shown beside his name. Read from the latest roster week at or before
+#: the week asked about (see `_roster_gated_for`); INA gates only its own week.
 ROSTER_GATING_STATUS = {
     "RES": "reserve list (IR, PUP, NFI or suspended)",
     "DEV": "practice squad",
