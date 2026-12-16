@@ -740,6 +740,29 @@ ROSTER_GATING_STATUS = {
 }
 
 
+def _current_teams(season: int, week: int) -> dict[str, str]:
+    """gsis_id -> club from the latest weekly roster published at or before `week`.
+
+    Measured 2026-12-16: 109 QB/RB/WR/TE changed clubs in 2026, and the props
+    route placed them by their first 2026 game. A player whose latest row is
+    CUT maps to "". Never raises: no roster means {} and every player keeps his
+    last played team.
+    """
+    try:
+        frame = rosters.fetch_weekly_rosters(
+            season, max_age_seconds=INJURY_REPORT_MAX_AGE_SECONDS if season == CURRENT_SEASON else None
+        )
+        frame = frame[(frame["week"] <= week) & frame["gsis_id"].notna() & frame["team"].notna()]
+        latest = frame.sort_values("week").drop_duplicates("gsis_id", keep="last")
+        # Released with no club since: "" matches no slate team, so he is not projected
+        # (positive evidence, unlike absence, which keeps the last played team).
+        team = latest["team"].astype(str).where(latest["status"] != "CUT", "")
+        return dict(zip(latest["gsis_id"].astype(str), team))
+    except Exception as roster_err:  # noqa: BLE001 - absence keeps the last played team
+        logger.warning("weekly roster unavailable for %s wk%s: %s", season, week, roster_err)
+        return {}
+
+
 def _roster_gated_for(season: int, week: int) -> list[dict]:
     """Players this week's roster says are not playing.
 
@@ -1037,15 +1060,24 @@ def _get_player_props_live(season: int, week: int, out_players: list | None = No
         #    The roster fallback below has always applied this filter; this
         #    branch not applying it was an inconsistency that only showed up
         #    once the stats source stopped being offensive-only.
+        #
+        #    The team is the one the player is on NOW, not his first 2026 row:
+        #    a traded player was served under his old club, and missed by his
+        #    new one until he played for it (see `_current_teams`).
         latest_players = (
             player_history[
                 (player_history["season"] == season) &
-                (player_history["recent_team"].isin(active_teams)) &
+                # A past-week rebuild must not place a player by a later week's club.
+                (player_history["week"] < week if "week" in player_history.columns else True) &
                 (player_history["position"].isin(player_props.POSITION_MARKETS))
             ]
+            .sort_values("week" if "week" in player_history.columns else "season", kind="stable")
             [["player_id", "player_name", "position", "recent_team"]]
-            .drop_duplicates("player_id")
+            .drop_duplicates("player_id", keep="last")
         )
+        now_team = latest_players["player_id"].map(_current_teams(season, week))
+        latest_players = latest_players.assign(recent_team=now_team.fillna(latest_players["recent_team"]))
+        latest_players = latest_players[latest_players["recent_team"].isin(active_teams)]
 
         # The season being predicted has no player stats of its own. This is a
         # real, currently-live condition: nflverse 404s player_stats_2026.parquet
