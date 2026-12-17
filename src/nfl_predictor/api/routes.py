@@ -790,10 +790,9 @@ def _espn_gated_for(season: int, week: int) -> list[dict]:
     starters, and had two players at clubs whose practice squads ESPN had them on."""
     entries = []
     for gsis, v in (_espn_now(season, week) or {}).items():
-        if not v.get("live"):  # today's injuries say nothing about a later week
-            break
         injury = str(v.get("injury", "")).strip()
-        if injury.lower() in ESPN_GATING_INJURY:
+        # Today's Out says nothing about a later week; IR and the practice squad do.
+        if injury.lower() in ESPN_GATING_INJURY and (v.get("live") or injury.lower() == "injured reserve"):
             reason = injury
         elif v.get("status") == "practice-squad":
             reason = "practice squad"
