@@ -53,9 +53,12 @@ def test_a_past_week_or_a_dead_espn_overlays_nothing(monkeypatch):
     assert routes._current_teams(2026, 16) == {} and routes._not_playing_for(2026, 16) == []
 
 
-def test_today_s_injuries_gate_only_the_live_week_but_clubs_apply_later(monkeypatch):
+def test_out_gates_only_the_live_week_but_ir_practice_squad_and_clubs_apply_later(monkeypatch):
     _espn(monkeypatch)
-    assert routes._not_playing_for(2026, 17) == []
+    monkeypatch.setitem(ESPN, "6", {"team": "NE", "injury": "Injured Reserve", "status": "active"})
+    monkeypatch.setitem(IDS, "g6", "6")
+    assert {e["player_id"] for e in routes._not_playing_for(2026, 17)} == {"g5", "g6"}
+    assert "g6" in {e["player_id"] for e in routes._not_playing_for(2026, 16)}
     assert routes._current_teams(2026, 17)["g1"] == "KC"
 
 
