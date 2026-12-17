@@ -19,6 +19,7 @@ def _espn(monkeypatch, now_week=16):
     games = pd.DataFrame({"week": [now_week - 1, now_week, now_week, now_week + 1],
                           "home_score": [20.0, 24.0, None, None]})
     monkeypatch.setattr(schedules, "fetch_schedules", lambda seasons, force_refresh=False: games)
+    routes._fresh_schedule.cache_clear()
     monkeypatch.setattr(rosters, "fetch_espn_ids", lambda season, max_age_seconds=None: IDS)
     monkeypatch.setattr(espn_rosters, "fetch_current", lambda max_age_seconds=1800: ESPN)
 

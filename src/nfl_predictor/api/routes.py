@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import json
 import logging
+import time
 import math
 import os
 from datetime import date, datetime, timedelta, timezone
@@ -743,6 +744,13 @@ ROSTER_GATING_STATUS = {
 ESPN_GATING_INJURY = {"out", "injured reserve", "suspension", "physically unable to perform"}
 
 
+@lru_cache(maxsize=2)
+def _fresh_schedule(season: int, half_hour: int) -> pd.DataFrame:
+    """The season's schedule refetched at most every half hour: the on-disk cache
+    is restored across CI runs, and a stale one would put the live week too early."""
+    return schedules.fetch_schedules([season], force_refresh=True)
+
+
 def _espn_now(season: int, week: int) -> dict[str, dict] | None:
     """gsis_id -> ESPN's {"team", "injury"} as of now; "team" is "" for a player
     ESPN has on no club's roster. Only for the current season's unfinished week or
@@ -758,7 +766,7 @@ def _espn_now(season: int, week: int) -> dict[str, dict] | None:
             return None
         # From the games, not `current_season_and_week`'s calendar count: a week
         # is live once every earlier week has finished (its first unplayed game).
-        games = schedules.fetch_schedules([season])
+        games = _fresh_schedule(season, int(time.time() // 1800))
         unplayed = games.loc[games["home_score"].isna(), "week"]
         if unplayed.empty or week < unplayed.min():
             return None
