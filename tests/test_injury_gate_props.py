@@ -551,15 +551,21 @@ class TestTheRosterGate:
         assert "reserve list" in by_id[MAHOMES]["source"]
         assert "practice squad" in by_id[BURROW]["source"]
 
-    def test_only_this_weeks_roster_gates_not_an_older_one(self, monkeypatch, no_report):
-        # Review of #120: last week's IR / practice-squad row would remove a
-        # player activated since, when this week's roster is not out yet.
-        self._with_roster(monkeypatch, _roster([(MAHOMES, "INA"), (BURROW, "RES")], week=WEEK - 1))
-        rows, _ = _props_for(monkeypatch, [MAHOMES, BURROW, CHASE])
-        assert [r["player_id"] for r in rows] == [MAHOMES, BURROW, CHASE]
+    def test_last_weeks_roster_gates_until_this_weeks_is_out_except_inactive(self, monkeypatch, no_report):
+        # nflverse keeps rebuilding the latest week daily, so before this week's
+        # rows exist it is today's roster. INA is game-day only and does not carry.
+        frame = pd.concat([_roster([(CHASE, "RES")], week=WEEK - 2), _roster([(MAHOMES, "INA"), (BURROW, "RES")], week=WEEK - 1)])
+        self._with_roster(monkeypatch, frame)
+        rows, out_entries = _props_for(monkeypatch, [MAHOMES, BURROW, CHASE])
+        assert [r["player_id"] for r in rows] == [MAHOMES, CHASE]
+        assert [e["player_id"] for e in out_entries] == [BURROW]
         self._with_roster(monkeypatch, _roster([(MAHOMES, "INA")], week=WEEK))
         rows, _ = _props_for(monkeypatch, [MAHOMES, CHASE])
         assert [r["player_id"] for r in rows] == [CHASE]
+        # A later week's roster never gates an earlier week (past-week rebuild).
+        self._with_roster(monkeypatch, _roster([(MAHOMES, "RES")], week=WEEK + 1))
+        rows, _ = _props_for(monkeypatch, [MAHOMES, CHASE])
+        assert [r["player_id"] for r in rows] == [MAHOMES, CHASE]
 
     def test_the_latest_roster_week_decides_not_an_older_one(self, monkeypatch, no_report):
         # On IR last week, activated this week: he plays.
