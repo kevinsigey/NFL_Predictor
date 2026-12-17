@@ -766,7 +766,14 @@ def _espn_now(season: int, week: int) -> dict[str, dict] | None:
     except Exception as espn_err:  # noqa: BLE001 - absence overlays nothing
         logger.warning("ESPN rosters unavailable for %s wk%s: %s", season, week, espn_err)
         return None
-    return {gsis: now.get(espn_id, {"team": "", "injury": ""}) for gsis, espn_id in ids.items()}
+    # A broken id map (or an id-format change) reads as "on no roster" for
+    # everyone; measured 2026-12-17, 2,580 of 3,063 nflverse ids (84%) were on ESPN.
+    found = sum(espn_id in now for espn_id in ids.values())
+    if found < 0.7 * len(ids):
+        logger.warning("ESPN matched only %s of %s nflverse ids; overlaying nothing", found, len(ids))
+        return None
+    live = week == int(unplayed.min())
+    return {gsis: {**now.get(espn_id, {"team": "", "injury": ""}), "live": live} for gsis, espn_id in ids.items()}
 
 
 def _espn_gated_for(season: int, week: int) -> list[dict]:
@@ -775,6 +782,8 @@ def _espn_gated_for(season: int, week: int) -> list[dict]:
     starters, and had two players at clubs whose practice squads ESPN had them on."""
     entries = []
     for gsis, v in (_espn_now(season, week) or {}).items():
+        if not v.get("live"):  # today's injuries say nothing about a later week
+            break
         injury = str(v.get("injury", "")).strip()
         if injury.lower() in ESPN_GATING_INJURY:
             reason = injury

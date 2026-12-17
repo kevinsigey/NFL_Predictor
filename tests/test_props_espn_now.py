@@ -50,3 +50,40 @@ def test_a_past_week_or_a_dead_espn_overlays_nothing(monkeypatch):
 
     monkeypatch.setattr(espn_rosters, "fetch_current", _boom)
     assert routes._current_teams(2026, 16) == {} and routes._not_playing_for(2026, 16) == []
+
+
+def test_today_s_injuries_gate_only_the_live_week_but_clubs_apply_later(monkeypatch):
+    _espn(monkeypatch)
+    assert routes._not_playing_for(2026, 17) == []
+    assert routes._current_teams(2026, 17)["g1"] == "KC"
+
+
+def test_a_mostly_unmatched_id_map_overlays_nothing(monkeypatch):
+    _espn(monkeypatch)
+    monkeypatch.setattr(rosters, "fetch_espn_ids",
+                        lambda season, max_age_seconds=None: {f"x{i}": f"9{i}" for i in range(10)} | IDS)
+    assert routes._current_teams(2026, 16) == {} and routes._not_playing_for(2026, 16) == []
+
+
+def test_a_club_with_an_empty_roster_fails_the_whole_fetch(monkeypatch, tmp_path):
+    import importlib
+
+    import pytest
+
+    real = importlib.reload(espn_rosters)  # undo conftest's stub of fetch_current
+    monkeypatch.setattr(real, "CACHE_PATH", tmp_path / "espn.json")
+    monkeypatch.setattr(real, "_last_failure", 0.0)
+    teams = {"sports": [{"leagues": [{"teams": [{"team": {"id": str(i), "abbreviation": f"T{i}"}} for i in range(32)]}]}]}
+    full = {"athletes": [{"items": [{"id": f"{n}"} for n in range(50)]}]}
+
+    def _get(url):
+        if url == real.TEAMS_URL:
+            return teams
+        return {"athletes": []} if url.endswith("/7/roster") else full
+
+    monkeypatch.setattr(real, "_get", _get)
+    with pytest.raises(ValueError, match="T7 has 0"):
+        real.fetch_current(max_age_seconds=0)
+    assert not (tmp_path / "espn.json").exists()
+    with pytest.raises(RuntimeError, match="failed recently"):
+        real.fetch_current(max_age_seconds=0)
