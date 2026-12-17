@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import json
 import logging
+import time
 import math
 import os
 from datetime import date, datetime, timedelta, timezone
@@ -26,7 +27,7 @@ from ..config import (
     PUBLIC_SNAPSHOT_REFRESH_URL,
 )
 from ..data import kalshi_lines
-from ..data import depth_charts, injuries, player_stats, rosters, schedules, teams as teams_data
+from ..data import depth_charts, espn_rosters, injuries, player_stats, rosters, schedules, teams as teams_data
 from ..data import team_efficiency as team_efficiency_mod
 from ..data import player_season as player_season_mod
 from ..data.forecast import forecast_for
@@ -243,7 +244,7 @@ def _expected_starters_for_week(season: int, week: int) -> dict[str, str | None]
     except Exception:
         logger.warning("injury report unavailable for season=%s week=%s; chart without outs", season, week)
     # A QB on IR can still head a stale chart; the roster gate never raises.
-    out_ids |= {e["player_id"] for e in _roster_gated_for(season, week)}
+    out_ids |= {e["player_id"] for e in _roster_gated_for(season, week) + _espn_gated_for(season, week)}
     try:
         return qb_features.expected_starters(chart, out_ids=out_ids)
     except Exception:
@@ -739,6 +740,77 @@ ROSTER_GATING_STATUS = {
 }
 
 
+#: ESPN injury statuses that mean the player does not play his next game.
+ESPN_GATING_INJURY = {"out", "injured reserve", "suspension", "physically unable to perform"}
+
+
+@lru_cache(maxsize=2)
+def _fresh_schedule(season: int, half_hour: int) -> pd.DataFrame:
+    """The season's schedule refetched at most every half hour: the on-disk cache
+    is restored across CI runs, and a stale one would put the live week too early."""
+    return schedules.fetch_schedules([season], force_refresh=True)
+
+
+def _espn_now(season: int, week: int) -> dict[str, dict] | None:
+    """gsis_id -> ESPN's {"team", "injury"} as of now; "team" is "" for a player
+    ESPN has on no club's roster. Only for the current season's unfinished week or
+    a later one: ESPN knows today, not a finished week. None (overlay nothing) for
+    a finished week or when ESPN or the id map is unavailable -- the VPS gets 403
+    from ESPN.
+    """
+    if season != CURRENT_SEASON:
+        return None
+    try:
+        ids = rosters.fetch_espn_ids(season, max_age_seconds=INJURY_REPORT_MAX_AGE_SECONDS)
+        if not ids:
+            return None
+        # From the games, not `current_season_and_week`'s calendar count: a week
+        # is live once every earlier week has finished (its first unplayed game).
+        games = _fresh_schedule(season, int(time.time() // 1800))
+        unplayed = games.loc[games["home_score"].isna(), "week"]
+        if unplayed.empty or week < unplayed.min():
+            return None
+        now = espn_rosters.fetch_current()
+    except Exception as espn_err:  # noqa: BLE001 - absence overlays nothing
+        logger.warning("ESPN rosters unavailable for %s wk%s: %s", season, week, espn_err)
+        return None
+    # A broken id map (or an id-format change) reads as "on no roster" for
+    # everyone; measured 2026-12-17, 2,580 of 3,063 nflverse ids (84%) were on ESPN.
+    found = sum(espn_id in now for espn_id in ids.values())
+    if found < 0.7 * len(ids):
+        logger.warning("ESPN matched only %s of %s nflverse ids; overlaying nothing", found, len(ids))
+        return None
+    live = week == int(unplayed.min())
+    return {gsis: {**now.get(espn_id, {"team": "", "injury": ""}), "live": live} for gsis, espn_id in ids.items()}
+
+
+def _espn_gated_for(season: int, week: int) -> list[dict]:
+    """Players ESPN lists Out, on IR, PUP, suspended or on the practice squad
+    right now. On week 15's Thursday nflverse had no report rows for five Out
+    starters, and had two players at clubs whose practice squads ESPN had them on."""
+    entries = []
+    for gsis, v in (_espn_now(season, week) or {}).items():
+        if not v.get("live"):  # today's injuries say nothing about a later week
+            break
+        injury = str(v.get("injury", "")).strip()
+        if injury.lower() in ESPN_GATING_INJURY:
+            reason = injury
+        elif v.get("status") == "practice-squad":
+            reason = "practice squad"
+        else:
+            continue
+        entries.append({
+            "player_id": gsis,
+            "player_name": v.get("name") or gsis,
+            "recent_team": v["team"],
+            "report_status": "Out",
+            "report_season": season,
+            "report_week": week,
+            "source": f"ESPN roster: {reason}",
+        })
+    return entries
+
+
 def _current_teams(season: int, week: int) -> dict[str, str]:
     """gsis_id -> club from the latest weekly roster published at or before `week`.
 
@@ -756,10 +828,13 @@ def _current_teams(season: int, week: int) -> dict[str, str]:
         # Released with no club since: "" matches no slate team, so he is not projected
         # (positive evidence, unlike absence, which keeps the last played team).
         team = latest["team"].astype(str).where(latest["status"] != "CUT", "")
-        return dict(zip(latest["gsis_id"].astype(str), team))
+        teams = dict(zip(latest["gsis_id"].astype(str), team))
     except Exception as roster_err:  # noqa: BLE001 - absence keeps the last played team
         logger.warning("weekly roster unavailable for %s wk%s: %s", season, week, roster_err)
-        return {}
+        teams = {}
+    # ESPN moves the day a transaction lands; nflverse's weekly file can be days behind.
+    teams.update({gsis: v["team"] for gsis, v in (_espn_now(season, week) or {}).items()})
+    return teams
 
 
 def _roster_gated_for(season: int, week: int) -> list[dict]:
@@ -811,7 +886,7 @@ def _not_playing_for(season: int, week: int) -> list[dict]:
     roster gate's players it does not already name. Not `/out`: that stays the
     injury report, since the roster list is league-wide and mostly practice squad."""
     entries = {str(e["player_id"]): e for e in _out_players_for(season, week)}
-    for entry in _roster_gated_for(season, week):
+    for entry in _espn_gated_for(season, week) + _roster_gated_for(season, week):
         entries.setdefault(str(entry["player_id"]), entry)
     return list(entries.values())
 

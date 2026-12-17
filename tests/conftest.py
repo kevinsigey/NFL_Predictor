@@ -288,6 +288,11 @@ def _no_live_injury_feed(monkeypatch, request):
         rosters, "fetch_weekly_rosters",
         lambda season, max_age_seconds=None: pd.DataFrame(columns=rosters.KEEP_COLUMNS),
     )
+    # And ESPN's current rosters: no id map means no overlay.
+    monkeypatch.setattr(rosters, "fetch_espn_ids", lambda season, max_age_seconds=None: {})
+    from nfl_predictor.data import espn_rosters
+
+    monkeypatch.setattr(espn_rosters, "fetch_current", lambda max_age_seconds=1800: {})
 
 
 @pytest.fixture(scope="session", autouse=True)

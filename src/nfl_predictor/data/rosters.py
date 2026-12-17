@@ -28,3 +28,16 @@ def fetch_weekly_rosters(season: int, max_age_seconds: float | None = None) -> p
         frame = pd.read_parquet(URL.format(season=season), columns=KEEP_COLUMNS)
         frame.to_parquet(path)
     return pd.read_parquet(path)
+
+
+ESPN_IDS_URL = "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_{season}.parquet"
+
+
+def fetch_espn_ids(season: int, max_age_seconds: float | None = None) -> dict[str, str]:
+    """gsis_id -> espn_id from nflverse's season roster (the weekly file's cache
+    predates the column)."""
+    path = ROSTERS_CACHE_DIR / f"espn_ids_{season}.parquet"
+    if not _cache_is_fresh(path, max_age_seconds):
+        pd.read_parquet(ESPN_IDS_URL.format(season=season), columns=["gsis_id", "espn_id"]).to_parquet(path)
+    frame = pd.read_parquet(path).dropna()
+    return dict(zip(frame["gsis_id"].astype(str), frame["espn_id"].astype(str).str.replace(r"\.0$", "", regex=True)))
