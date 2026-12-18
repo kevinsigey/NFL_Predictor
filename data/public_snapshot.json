@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:47:31.496437+00:00",
+  "generated_at": "2026-12-18T17:53:24.601020+00:00",
   "season": 2026,
   "current_week": 15,
   "weeks": {
@@ -370669,9 +370669,9 @@
           "stadium": "Lincoln Financial Field",
           "market_home_win_probability": 0.155,
           "conditions": {
-            "kind": "partly",
-            "temp_f": 35,
-            "wind_mph": 4,
+            "kind": "cloudy",
+            "temp_f": 36,
+            "wind_mph": 5,
             "precip_pct": 0,
             "source": "open-meteo"
           }
@@ -370698,9 +370698,9 @@
           "market_home_win_probability": 0.595,
           "conditions": {
             "kind": "cloudy",
-            "temp_f": 31,
-            "wind_mph": 9,
-            "precip_pct": 13,
+            "temp_f": 29,
+            "wind_mph": 8,
+            "precip_pct": 9,
             "source": "open-meteo"
           }
         },
@@ -370726,7 +370726,7 @@
           "market_home_win_probability": 0.3713,
           "conditions": {
             "kind": "clear",
-            "temp_f": 52,
+            "temp_f": 50,
             "wind_mph": 6,
             "precip_pct": 0,
             "source": "open-meteo"
@@ -370754,7 +370754,7 @@
           "market_home_win_probability": 0.885,
           "conditions": {
             "kind": "cloudy",
-            "temp_f": 39,
+            "temp_f": 37,
             "wind_mph": 13,
             "precip_pct": 14,
             "source": "open-meteo"
@@ -370776,8 +370776,8 @@
           "surface": "astroturf",
           "temp": null,
           "wind": null,
-          "spread_line": 3.0,
-          "total_line": 41.5,
+          "spread_line": 3.5,
+          "total_line": 40.5,
           "stadium": "Reliant Stadium",
           "market_home_win_probability": 0.61
         },
@@ -371068,10 +371068,10 @@
         "2026_15_JAX_HOU": {
           "home_win_prob": 0.47642024493522905,
           "away_win_prob": 0.523579755064771,
-          "home_cover_prob": 0.3860722611120503,
-          "away_cover_prob": 0.6139277388879497,
-          "over_prob": 0.6735280688026953,
-          "under_prob": 0.32647193119730467,
+          "home_cover_prob": 0.37146488861284876,
+          "away_cover_prob": 0.6285351113871512,
+          "over_prob": 0.7023068953969884,
+          "under_prob": 0.29769310460301157,
           "predicted_margin": -0.7699510205074589,
           "predicted_total": 47.026268005371094,
           "sigma": 13.019094300495805,
@@ -384071,76 +384071,6 @@
           }
         },
         {
-          "player_id": "00-0036825",
-          "player_name": "F.Franks",
-          "recent_team": "CAR",
-          "position": "TE",
-          "is_starter": false,
-          "depth_slot": 315,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 0.0,
-            "carries": 0.0,
-            "receptions": 0.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.0038121426478028297,
-          "receiving_yards": 15.937164306640625,
-          "receptions": 1.4632725066845784,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.4632725066845784,
-          "receptions_p_over": 0.4179235927614771,
-          "receptions_p_under": 0.5820764072385228,
-          "receptions_prob": 0.5820764072385228,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.4,
-                7.0,
-                10.4,
-                15.0,
-                22.4,
-                34.0,
-                49.3,
-                66.2,
-                69.1,
-                76.0,
-                84.2,
-                100.3
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.741,
-                "1.5": 0.418,
-                "2.5": 0.192,
-                "3.5": 0.075,
-                "4.5": 0.026,
-                "5.5": 0.008,
-                "6.5": 0.002,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0036842",
           "player_name": "K.Nwangwu",
           "recent_team": "NYJ",
@@ -384758,80 +384688,6 @@
                 "10.5": 0.002,
                 "11.5": 0.001
               }
-            }
-          }
-        },
-        {
-          "player_id": "00-0036971",
-          "player_name": "T.Lawrence",
-          "recent_team": "JAX",
-          "position": "QB",
-          "is_starter": true,
-          "depth_slot": 938,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 247.0,
-            "rushing_yards": 16.6,
-            "receiving_yards": 0.0,
-            "carries": 4.2,
-            "receptions": 0.0,
-            "qb_rushing_yards": 16.6
-          },
-          "anytime_td_prob": 0.16958531737327576,
-          "passing_yards": 234.87100219726562,
-          "qb_rushing_yards": 14.637203216552734,
-          "passing_td_line": 1.5,
-          "passing_td_line_source": "model_line",
-          "passing_td_side": "under",
-          "passing_td_mu": 1.3531931332300817,
-          "passing_td_over_prob": 0.39190243873536185,
-          "passing_td_under_prob": 0.6080975612646382,
-          "passing_td_prob": 0.6080975612646382,
-          "passing_td_distribution": "poisson",
-          "line_check": {
-            "yardage": {
-              "passing_yards": [
-                13.0,
-                42.9,
-                69.5,
-                89.0,
-                104.5,
-                140.2,
-                172.2,
-                187.3,
-                209.8,
-                231.8,
-                255.2,
-                276.9,
-                306.1,
-                336.5,
-                359.2,
-                368.0,
-                378.9,
-                397.1,
-                429.4
-              ],
-              "qb_rushing_yards": [
-                -2.8,
-                -2.0,
-                -2.0,
-                -0.9,
-                -0.6,
-                -0.0,
-                4.5,
-                7.2,
-                9.7,
-                14.6,
-                18.1,
-                23.8,
-                29.1,
-                40.3,
-                50.3,
-                53.9,
-                60.0,
-                64.7,
-                71.7
-              ]
             }
           }
         },
@@ -390276,51 +390132,6 @@
                 "10.5": 0.0,
                 "11.5": 0.0
               }
-            }
-          }
-        },
-        {
-          "player_id": "00-0039361",
-          "player_name": "B.Irving",
-          "recent_team": "TB",
-          "position": "RB",
-          "is_starter": true,
-          "depth_slot": 1895,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 0.0,
-            "rushing_yards": 88.4,
-            "receiving_yards": 23.2,
-            "carries": 20.0,
-            "receptions": 3.2,
-            "qb_rushing_yards": 88.4
-          },
-          "anytime_td_prob": 0.4711316227912903,
-          "rushing_yards": 73.92529296875,
-          "carries": 16.898075103759766,
-          "line_check": {
-            "yardage": {
-              "rushing_yards": [
-                4.7,
-                12.1,
-                15.2,
-                15.2,
-                17.0,
-                25.2,
-                37.8,
-                48.8,
-                60.9,
-                67.7,
-                79.0,
-                88.1,
-                103.0,
-                126.7,
-                146.9,
-                152.9,
-                162.0,
-                171.1,
-                189.8
-              ]
             }
           }
         },
@@ -398826,6 +398637,15 @@
           "source": "ESPN roster: practice squad"
         },
         {
+          "player_id": "00-0036825",
+          "player_name": "Feleipe Franks",
+          "recent_team": "CAR",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 15,
+          "source": "ESPN roster: Out"
+        },
+        {
           "player_id": "00-0036841",
           "player_name": "Austin Trammell",
           "recent_team": "JAX",
@@ -398851,6 +398671,15 @@
           "report_season": 2026,
           "report_week": 15,
           "source": "ESPN roster: Injured Reserve"
+        },
+        {
+          "player_id": "00-0036971",
+          "player_name": "Trevor Lawrence",
+          "recent_team": "JAX",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 15,
+          "source": "ESPN roster: Out"
         },
         {
           "player_id": "00-0036988",
@@ -399166,6 +398995,15 @@
           "report_season": 2026,
           "report_week": 15,
           "source": "ESPN roster: Injured Reserve"
+        },
+        {
+          "player_id": "00-0039361",
+          "player_name": "Bucky Irving",
+          "recent_team": "TB",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 15,
+          "source": "ESPN roster: Out"
         },
         {
           "player_id": "00-0039405",
@@ -400545,14 +400383,7 @@
           "spread_line": 4.5,
           "total_line": 40.5,
           "stadium": "Lumen Field",
-          "market_home_win_probability": 0.6617,
-          "conditions": {
-            "kind": "rain",
-            "temp_f": 36,
-            "wind_mph": 2,
-            "precip_pct": 53,
-            "source": "open-meteo"
-          }
+          "market_home_win_probability": 0.6617
         },
         {
           "game_id": "2026_16_CIN_IND",
@@ -432811,7 +432642,14 @@
           "spread_line": null,
           "total_line": null,
           "stadium": "Paycor Stadium",
-          "market_home_win_probability": null
+          "market_home_win_probability": null,
+          "conditions": {
+            "kind": "cloudy",
+            "temp_f": 40,
+            "wind_mph": 3,
+            "precip_pct": 24,
+            "source": "open-meteo"
+          }
         },
         {
           "game_id": "2026_17_NO_ATL",
@@ -497979,7 +497817,7 @@
           "4": 0.40845
         },
         "champion": 0.2237,
-        "market_champion": 0.155
+        "market_champion": 0.145
       },
       {
         "team": "DEN",
@@ -498025,7 +497863,7 @@
           "4": 0.1596
         },
         "champion": 0.0832,
-        "market_champion": 0.095
+        "market_champion": 0.105
       },
       {
         "team": "DET",
@@ -498869,7 +498707,7 @@
         "market_p_a": null
       }
     ],
-    "generated_at": "2026-12-18T09:47:28.452035+00:00",
+    "generated_at": "2026-12-18T17:53:22.292622+00:00",
     "model_version": "ridge@2026-10-23T19:56:11.641748+00:00"
   },
   "power_rankings": {
