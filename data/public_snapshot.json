@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:27:36.846948+00:00",
+  "generated_at": "2026-12-20T00:01:20.556397+00:00",
   "season": 2026,
   "current_week": 15,
   "weeks": {
@@ -370670,8 +370670,8 @@
           "market_home_win_probability": 0.155,
           "conditions": {
             "kind": "cloudy",
-            "temp_f": 38,
-            "wind_mph": 1,
+            "temp_f": 37,
+            "wind_mph": 4,
             "precip_pct": 0,
             "source": "open-meteo"
           }
@@ -370699,8 +370699,8 @@
           "conditions": {
             "kind": "cloudy",
             "temp_f": 31,
-            "wind_mph": 7,
-            "precip_pct": 7,
+            "wind_mph": 8,
+            "precip_pct": 4,
             "source": "open-meteo"
           }
         },
@@ -370749,14 +370749,14 @@
           "temp": null,
           "wind": null,
           "spread_line": 13.5,
-          "total_line": 42.5,
+          "total_line": 43.5,
           "stadium": "Lambeau Field",
           "market_home_win_probability": 0.885,
           "conditions": {
             "kind": "clear",
             "temp_f": 40,
             "wind_mph": 11,
-            "precip_pct": 31,
+            "precip_pct": 39,
             "source": "open-meteo"
           }
         },
@@ -370797,7 +370797,7 @@
           "surface": "fieldturf",
           "temp": null,
           "wind": null,
-          "spread_line": 3.0,
+          "spread_line": 2.5,
           "total_line": 41.5,
           "stadium": "MetLife Stadium",
           "market_home_win_probability": 0.585,
@@ -370910,7 +370910,7 @@
           "temp": null,
           "wind": null,
           "spread_line": -4.5,
-          "total_line": 43.5,
+          "total_line": 42.5,
           "stadium": "State Farm Stadium",
           "market_home_win_probability": 0.315
         },
@@ -371057,8 +371057,8 @@
           "away_win_prob": 0.22268331768767946,
           "home_cover_prob": 0.39212829392171733,
           "away_cover_prob": 0.6078717060782827,
-          "over_prob": 0.5714467037129335,
-          "under_prob": 0.4285532962870665,
+          "over_prob": 0.5393069469200992,
+          "under_prob": 0.4606930530799008,
           "predicted_margin": 9.935681379808095,
           "predicted_total": 44.71281814575195,
           "sigma": 13.019094300495805,
@@ -371081,8 +371081,8 @@
         "2026_15_CLE_NYG": {
           "home_win_prob": 0.4902849037038717,
           "away_win_prob": 0.5097150962961283,
-          "home_cover_prob": 0.39944445772366155,
-          "away_cover_prob": 0.6005555422763384,
+          "home_cover_prob": 0.41434570369712254,
+          "away_cover_prob": 0.5856542963028775,
           "over_prob": 0.4697797755814771,
           "under_prob": 0.5302202244185229,
           "predicted_margin": -0.3170740851470939,
@@ -371148,8 +371148,8 @@
           "away_win_prob": 0.5076207221972383,
           "home_cover_prob": 0.6279930998574043,
           "away_cover_prob": 0.37200690014259574,
-          "over_prob": 0.6555464782292979,
-          "under_prob": 0.3444535217707021,
+          "over_prob": 0.6849938130680006,
+          "under_prob": 0.31500618693199944,
           "predicted_margin": -0.24871000258504816,
           "predicted_total": 48.41993713378906,
           "sigma": 13.019094300495805,
@@ -381016,51 +381016,6 @@
           }
         },
         {
-          "player_id": "00-0034844",
-          "player_name": "S.Barkley",
-          "recent_team": "PHI",
-          "position": "RB",
-          "is_starter": true,
-          "depth_slot": 1637,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 0.0,
-            "rushing_yards": 49.4,
-            "receiving_yards": 3.2,
-            "carries": 11.6,
-            "receptions": 0.4,
-            "qb_rushing_yards": 49.4
-          },
-          "anytime_td_prob": 0.33769410848617554,
-          "rushing_yards": 47.1215705871582,
-          "carries": 10.775158882141113,
-          "line_check": {
-            "yardage": {
-              "rushing_yards": [
-                -0.8,
-                0.4,
-                1.0,
-                5.1,
-                6.9,
-                9.9,
-                17.6,
-                21.8,
-                30.3,
-                37.4,
-                50.1,
-                55.1,
-                71.4,
-                95.3,
-                112.4,
-                116.9,
-                122.8,
-                131.7,
-                147.7
-              ]
-            }
-          }
-        },
-        {
           "player_id": "00-0034855",
           "player_name": "B.Mayfield",
           "recent_team": "TB",
@@ -382019,51 +381974,6 @@
                 "10.5": 0.0,
                 "11.5": 0.0
               }
-            }
-          }
-        },
-        {
-          "player_id": "00-0036020",
-          "player_name": "S.Ahmed",
-          "recent_team": "CHI",
-          "position": "RB",
-          "is_starter": false,
-          "depth_slot": 376,
-          "recent_avg": {
-            "games": 4,
-            "passing_yards": 0.0,
-            "rushing_yards": 30.8,
-            "receiving_yards": 5.5,
-            "carries": 4.5,
-            "receptions": 0.8,
-            "qb_rushing_yards": 30.8
-          },
-          "anytime_td_prob": 0.17632520198822021,
-          "rushing_yards": 27.604867935180664,
-          "carries": 5.869560718536377,
-          "line_check": {
-            "yardage": {
-              "rushing_yards": [
-                -1.5,
-                -0.7,
-                0.0,
-                0.0,
-                1.1,
-                2.0,
-                3.3,
-                7.2,
-                13.1,
-                18.4,
-                23.8,
-                27.5,
-                36.9,
-                56.4,
-                70.3,
-                74.5,
-                80.3,
-                95.5,
-                116.1
-              ]
             }
           }
         },
@@ -393005,76 +392915,6 @@
           }
         },
         {
-          "player_id": "00-0040259",
-          "player_name": "G.Larvadain",
-          "recent_team": "BAL",
-          "position": "WR",
-          "is_starter": true,
-          "depth_slot": 162,
-          "recent_avg": {
-            "games": 2,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 0.0,
-            "carries": 0.0,
-            "receptions": 0.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.003985289484262466,
-          "receiving_yards": 16.25112533569336,
-          "receptions": 1.4281048046496845,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.4281048046496845,
-          "receptions_p_over": 0.4077703985810893,
-          "receptions_p_under": 0.5922296014189106,
-          "receptions_prob": 0.5922296014189106,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                6.1,
-                7.0,
-                10.6,
-                13.7,
-                23.1,
-                34.2,
-                44.5,
-                63.7,
-                66.1,
-                68.1,
-                84.2,
-                100.3
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.724,
-                "1.5": 0.408,
-                "2.5": 0.186,
-                "3.5": 0.073,
-                "4.5": 0.025,
-                "5.5": 0.008,
-                "6.5": 0.002,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0040298",
           "player_name": "A.Armstrong",
           "recent_team": "KC",
@@ -397794,15 +397634,6 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0033589",
-          "player_name": "David Moore",
-          "recent_team": "CAR",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 15,
-          "source": "ESPN roster: practice squad"
-        },
-        {
           "player_id": "00-0033891",
           "player_name": "Zay Jones",
           "recent_team": "ARI",
@@ -397875,6 +397706,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0034844",
+          "player_name": "Saquon Barkley",
+          "recent_team": "PHI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 15,
+          "source": "ESPN roster: Out"
+        },
+        {
           "player_id": "00-0035039",
           "player_name": "Stephen Carlson",
           "recent_team": "CHI",
@@ -397909,15 +397749,6 @@
           "report_season": 2026,
           "report_week": 15,
           "source": "ESPN roster: Injured Reserve"
-        },
-        {
-          "player_id": "00-0035406",
-          "player_name": "Lil'Jordan Humphrey",
-          "recent_team": "DEN",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 15,
-          "source": "ESPN roster: practice squad"
         },
         {
           "player_id": "00-0035544",
@@ -397992,15 +397823,6 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0035710",
-          "player_name": "Daniel Jones",
-          "recent_team": "ATL",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 15,
-          "source": "ESPN roster: practice squad"
-        },
-        {
           "player_id": "00-0035993",
           "player_name": "Tyler Huntley",
           "recent_team": "BAL",
@@ -398008,6 +397830,15 @@
           "report_season": 2026,
           "report_week": 15,
           "source": "ESPN roster: Injured Reserve"
+        },
+        {
+          "player_id": "00-0036020",
+          "player_name": "Salvon Ahmed",
+          "recent_team": "CHI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 15,
+          "source": "ESPN roster: Out"
         },
         {
           "player_id": "00-0036182",
@@ -398026,24 +397857,6 @@
           "report_season": 2026,
           "report_week": 15,
           "source": "ESPN roster: Injured Reserve"
-        },
-        {
-          "player_id": "00-0036331",
-          "player_name": "Devin Duvernay",
-          "recent_team": "BAL",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 15,
-          "source": "ESPN roster: practice squad"
-        },
-        {
-          "player_id": "00-0036345",
-          "player_name": "K.J. Osborn",
-          "recent_team": "TEN",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 15,
-          "source": "ESPN roster: practice squad"
         },
         {
           "player_id": "00-0036389",
@@ -398148,24 +397961,6 @@
           "player_id": "00-0037382",
           "player_name": "Brandon Johnson",
           "recent_team": "PIT",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 15,
-          "source": "ESPN roster: practice squad"
-        },
-        {
-          "player_id": "00-0037410",
-          "player_name": "Jashaun Corbin",
-          "recent_team": "DAL",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 15,
-          "source": "ESPN roster: practice squad"
-        },
-        {
-          "player_id": "00-0037487",
-          "player_name": "Deven Thompkins",
-          "recent_team": "LV",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 15,
@@ -398280,27 +398075,9 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0038740",
-          "player_name": "Jalen Moreno-Cropper",
-          "recent_team": "NO",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 15,
-          "source": "ESPN roster: practice squad"
-        },
-        {
           "player_id": "00-0038824",
           "player_name": "Ryan Miller",
           "recent_team": "NE",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 15,
-          "source": "ESPN roster: practice squad"
-        },
-        {
-          "player_id": "00-0038930",
-          "player_name": "Carlos Washington Jr.",
-          "recent_team": "MIA",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 15,
@@ -398397,15 +398174,6 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0039405",
-          "player_name": "Jawhar Jordan",
-          "recent_team": "HOU",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 15,
-          "source": "ESPN roster: practice squad"
-        },
-        {
           "player_id": "00-0039471",
           "player_name": "Frank Gore Jr.",
           "recent_team": "BUF",
@@ -398431,15 +398199,6 @@
           "report_season": 2026,
           "report_week": 15,
           "source": "ESPN roster: Injured Reserve"
-        },
-        {
-          "player_id": "00-0039652",
-          "player_name": "Jabari Small",
-          "recent_team": "DET",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 15,
-          "source": "ESPN roster: practice squad"
         },
         {
           "player_id": "00-0039703",
@@ -398703,15 +398462,6 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0041176",
-          "player_name": "Jaden Bradley",
-          "recent_team": "WAS",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 15,
-          "source": "ESPN roster: practice squad"
-        },
-        {
           "player_id": "00-0041277",
           "player_name": "Davon Booth",
           "recent_team": "IND",
@@ -398775,6 +398525,15 @@
           "source": "nflverse weekly roster: practice squad"
         },
         {
+          "player_id": "00-0033589",
+          "player_name": "David Moore",
+          "recent_team": "CAR",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 15,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
           "player_id": "00-0034272",
           "player_name": "Marquez Valdes-Scantling",
           "recent_team": "DAL",
@@ -398784,9 +398543,45 @@
           "source": "nflverse weekly roster: practice squad"
         },
         {
+          "player_id": "00-0035406",
+          "player_name": "Lil'Jordan Humphrey",
+          "recent_team": "DEN",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 15,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0035710",
+          "player_name": "Daniel Jones",
+          "recent_team": "ATL",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 15,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
           "player_id": "00-0036265",
           "player_name": "AJ Dillon",
           "recent_team": "PHI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 15,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0036331",
+          "player_name": "Devin Duvernay",
+          "recent_team": "BAL",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 15,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0036345",
+          "player_name": "K.J. Osborn",
+          "recent_team": "TEN",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 15,
@@ -398805,6 +398600,24 @@
           "player_id": "00-0037267",
           "player_name": "Jerome Ford",
           "recent_team": "ARI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 15,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0037410",
+          "player_name": "Jashaun Corbin",
+          "recent_team": "DAL",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 15,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0037487",
+          "player_name": "Deven Thompkins",
+          "recent_team": "LV",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 15,
@@ -398847,9 +398660,45 @@
           "source": "nflverse weekly roster: practice squad"
         },
         {
+          "player_id": "00-0038740",
+          "player_name": "Jalen Cropper",
+          "recent_team": "NO",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 15,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0038930",
+          "player_name": "Carlos Washington",
+          "recent_team": "MIA",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 15,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0039405",
+          "player_name": "Jawhar Jordan",
+          "recent_team": "HOU",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 15,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
           "player_id": "00-0039518",
           "player_name": "Treyton Welch",
           "recent_team": "NO",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 15,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0039652",
+          "player_name": "Jabari Small",
+          "recent_team": "DET",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 15,
@@ -398904,6 +398753,15 @@
           "player_id": "00-0040621",
           "player_name": "Montorie Foster Jr",
           "recent_team": "SEA",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 15,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0041176",
+          "player_name": "Jaden Bradley",
+          "recent_team": "WAS",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 15,
@@ -399708,10 +399566,17 @@
           "surface": "grass",
           "temp": null,
           "wind": null,
-          "spread_line": -6.5,
-          "total_line": 41.5,
+          "spread_line": null,
+          "total_line": null,
           "stadium": "Lincoln Financial Field",
-          "market_home_win_probability": 0.2786
+          "market_home_win_probability": 0.2786,
+          "conditions": {
+            "kind": "rain",
+            "temp_f": 59,
+            "wind_mph": 12,
+            "precip_pct": 69,
+            "source": "open-meteo"
+          }
         },
         {
           "game_id": "2026_16_GB_CHI",
@@ -399732,7 +399597,14 @@
           "spread_line": 4.5,
           "total_line": 49.5,
           "stadium": "Soldier Field",
-          "market_home_win_probability": 0.675
+          "market_home_win_probability": 0.675,
+          "conditions": {
+            "kind": "partly",
+            "temp_f": 35,
+            "wind_mph": 12,
+            "precip_pct": 2,
+            "source": "open-meteo"
+          }
         },
         {
           "game_id": "2026_16_BUF_DEN",
@@ -399751,9 +399623,16 @@
           "temp": null,
           "wind": null,
           "spread_line": -2.5,
-          "total_line": 48.5,
+          "total_line": 47.5,
           "stadium": "Empower Field at Mile High",
-          "market_home_win_probability": 0.408
+          "market_home_win_probability": 0.408,
+          "conditions": {
+            "kind": "partly",
+            "temp_f": 46,
+            "wind_mph": 5,
+            "precip_pct": 1,
+            "source": "open-meteo"
+          }
         },
         {
           "game_id": "2026_16_LA_SEA",
@@ -399771,10 +399650,17 @@
           "surface": "fieldturf",
           "temp": null,
           "wind": null,
-          "spread_line": 4.5,
-          "total_line": 41.5,
+          "spread_line": null,
+          "total_line": null,
           "stadium": "Lumen Field",
-          "market_home_win_probability": 0.6881
+          "market_home_win_probability": 0.6881,
+          "conditions": {
+            "kind": "cloudy",
+            "temp_f": 43,
+            "wind_mph": 4,
+            "precip_pct": 31,
+            "source": "open-meteo"
+          }
         },
         {
           "game_id": "2026_16_CIN_IND",
@@ -399891,7 +399777,7 @@
           "temp": null,
           "wind": null,
           "spread_line": -3.5,
-          "total_line": 41.5,
+          "total_line": 42.5,
           "stadium": "Hard Rock Stadium",
           "market_home_win_probability": 0.3518
         },
@@ -400047,10 +399933,8 @@
         "2026_16_HOU_PHI": {
           "home_win_prob": 0.40585610637542613,
           "away_win_prob": 0.5941438936245739,
-          "home_cover_prob": 0.6029726141310217,
-          "away_cover_prob": 0.39702738586897834,
-          "over_prob": 0.5311830169918469,
-          "under_prob": 0.4688169830081531,
+          "home_cover_prob": null,
+          "away_cover_prob": null,
           "predicted_margin": -3.1013793191407517,
           "predicted_total": 42.46157455444336,
           "sigma": 13.019094300495805,
@@ -400075,8 +399959,8 @@
           "away_win_prob": 0.5364859262616188,
           "home_cover_prob": 0.5400029379377911,
           "away_cover_prob": 0.4599970620622089,
-          "over_prob": 0.5135233723898199,
-          "under_prob": 0.48647662761018007,
+          "over_prob": 0.5458865275287565,
+          "under_prob": 0.45411347247124345,
           "predicted_margin": -1.1923475601534703,
           "predicted_total": 48.91666793823242,
           "sigma": 13.019094300495805,
@@ -400086,10 +399970,8 @@
         "2026_16_LA_SEA": {
           "home_win_prob": 0.6795984126952781,
           "away_win_prob": 0.3204015873047219,
-          "home_cover_prob": 0.548126743116885,
-          "away_cover_prob": 0.45187325688311497,
-          "over_prob": 0.6897127669573055,
-          "under_prob": 0.31028723304269445,
+          "home_cover_prob": null,
+          "away_cover_prob": null,
           "predicted_margin": 6.074398518388653,
           "predicted_total": 47.583717346191406,
           "sigma": 13.019094300495805,
@@ -400153,8 +400035,8 @@
           "away_win_prob": 0.5691620449628453,
           "home_cover_prob": 0.5376816232966696,
           "away_cover_prob": 0.4623183767033304,
-          "over_prob": 0.5668615752847261,
-          "under_prob": 0.43313842471527386,
+          "over_prob": 0.5346717247566855,
+          "under_prob": 0.46532827524331455,
           "predicted_margin": -2.26846257646085,
           "predicted_total": 43.56941223144531,
           "sigma": 13.019094300495805,
@@ -413777,76 +413659,6 @@
           }
         },
         {
-          "player_id": "00-0036825",
-          "player_name": "F.Franks",
-          "recent_team": "CAR",
-          "position": "TE",
-          "is_starter": false,
-          "depth_slot": 314,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 0.0,
-            "carries": 0.0,
-            "receptions": 0.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.0038121426478028297,
-          "receiving_yards": 15.937164306640625,
-          "receptions": 1.4632725066845784,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.4632725066845784,
-          "receptions_p_over": 0.4179235927614771,
-          "receptions_p_under": 0.5820764072385228,
-          "receptions_prob": 0.5820764072385228,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.4,
-                7.0,
-                10.4,
-                15.0,
-                22.4,
-                34.0,
-                49.3,
-                66.2,
-                69.1,
-                76.0,
-                84.2,
-                100.3
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.741,
-                "1.5": 0.418,
-                "2.5": 0.192,
-                "3.5": 0.075,
-                "4.5": 0.026,
-                "5.5": 0.008,
-                "6.5": 0.002,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0036842",
           "player_name": "K.Nwangwu",
           "recent_team": "NYJ",
@@ -423644,76 +423456,6 @@
           }
         },
         {
-          "player_id": "00-0040259",
-          "player_name": "G.Larvadain",
-          "recent_team": "BAL",
-          "position": "WR",
-          "is_starter": true,
-          "depth_slot": 162,
-          "recent_avg": {
-            "games": 2,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 0.0,
-            "carries": 0.0,
-            "receptions": 0.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.003985289484262466,
-          "receiving_yards": 16.25112533569336,
-          "receptions": 1.4281048046496845,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.4281048046496845,
-          "receptions_p_over": 0.4077703985810893,
-          "receptions_p_under": 0.5922296014189106,
-          "receptions_prob": 0.5922296014189106,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                6.1,
-                7.0,
-                10.6,
-                13.7,
-                23.1,
-                34.2,
-                44.5,
-                63.7,
-                66.1,
-                68.1,
-                84.2,
-                100.3
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.724,
-                "1.5": 0.408,
-                "2.5": 0.186,
-                "3.5": 0.073,
-                "4.5": 0.025,
-                "5.5": 0.008,
-                "6.5": 0.002,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0040298",
           "player_name": "A.Armstrong",
           "recent_team": "KC",
@@ -429750,15 +429492,6 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0033589",
-          "player_name": "David Moore",
-          "recent_team": "CAR",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 16,
-          "source": "ESPN roster: practice squad"
-        },
-        {
           "player_id": "00-0033891",
           "player_name": "Zay Jones",
           "recent_team": "ARI",
@@ -429867,15 +429600,6 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0035406",
-          "player_name": "Lil'Jordan Humphrey",
-          "recent_team": "DEN",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 16,
-          "source": "ESPN roster: practice squad"
-        },
-        {
           "player_id": "00-0035544",
           "player_name": "Tom Kennedy",
           "recent_team": "DET",
@@ -429948,15 +429672,6 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0035710",
-          "player_name": "Daniel Jones",
-          "recent_team": "ATL",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 16,
-          "source": "ESPN roster: practice squad"
-        },
-        {
           "player_id": "00-0035993",
           "player_name": "Tyler Huntley",
           "recent_team": "BAL",
@@ -429982,24 +429697,6 @@
           "report_season": 2026,
           "report_week": 16,
           "source": "ESPN roster: Injured Reserve"
-        },
-        {
-          "player_id": "00-0036331",
-          "player_name": "Devin Duvernay",
-          "recent_team": "BAL",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 16,
-          "source": "ESPN roster: practice squad"
-        },
-        {
-          "player_id": "00-0036345",
-          "player_name": "K.J. Osborn",
-          "recent_team": "TEN",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 16,
-          "source": "ESPN roster: practice squad"
         },
         {
           "player_id": "00-0036389",
@@ -430036,6 +429733,15 @@
           "report_season": 2026,
           "report_week": 16,
           "source": "ESPN roster: practice squad"
+        },
+        {
+          "player_id": "00-0036825",
+          "player_name": "Feleipe Franks",
+          "recent_team": "CAR",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "ESPN roster: Injured Reserve"
         },
         {
           "player_id": "00-0036841",
@@ -430113,24 +429819,6 @@
           "player_id": "00-0037382",
           "player_name": "Brandon Johnson",
           "recent_team": "PIT",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 16,
-          "source": "ESPN roster: practice squad"
-        },
-        {
-          "player_id": "00-0037410",
-          "player_name": "Jashaun Corbin",
-          "recent_team": "DAL",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 16,
-          "source": "ESPN roster: practice squad"
-        },
-        {
-          "player_id": "00-0037487",
-          "player_name": "Deven Thompkins",
-          "recent_team": "LV",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 16,
@@ -430254,9 +429942,9 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0038740",
-          "player_name": "Jalen Moreno-Cropper",
-          "recent_team": "NO",
+          "player_id": "00-0038794",
+          "player_name": "Jaleel McLaughlin",
+          "recent_team": "LAC",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 16,
@@ -430266,15 +429954,6 @@
           "player_id": "00-0038824",
           "player_name": "Ryan Miller",
           "recent_team": "NE",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 16,
-          "source": "ESPN roster: practice squad"
-        },
-        {
-          "player_id": "00-0038930",
-          "player_name": "Carlos Washington Jr.",
-          "recent_team": "MIA",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 16,
@@ -430371,15 +430050,6 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0039405",
-          "player_name": "Jawhar Jordan",
-          "recent_team": "HOU",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 16,
-          "source": "ESPN roster: practice squad"
-        },
-        {
           "player_id": "00-0039471",
           "player_name": "Frank Gore Jr.",
           "recent_team": "BUF",
@@ -430405,15 +430075,6 @@
           "report_season": 2026,
           "report_week": 16,
           "source": "ESPN roster: Injured Reserve"
-        },
-        {
-          "player_id": "00-0039652",
-          "player_name": "Jabari Small",
-          "recent_team": "DET",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 16,
-          "source": "ESPN roster: practice squad"
         },
         {
           "player_id": "00-0039703",
@@ -430695,15 +430356,6 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0041176",
-          "player_name": "Jaden Bradley",
-          "recent_team": "WAS",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 16,
-          "source": "ESPN roster: practice squad"
-        },
-        {
           "player_id": "00-0041277",
           "player_name": "Davon Booth",
           "recent_team": "IND",
@@ -430776,6 +430428,15 @@
           "source": "nflverse weekly roster: practice squad"
         },
         {
+          "player_id": "00-0033589",
+          "player_name": "David Moore",
+          "recent_team": "CAR",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
           "player_id": "00-0034272",
           "player_name": "Marquez Valdes-Scantling",
           "recent_team": "DAL",
@@ -430794,9 +430455,45 @@
           "source": "nflverse weekly roster: practice squad"
         },
         {
+          "player_id": "00-0035406",
+          "player_name": "Lil'Jordan Humphrey",
+          "recent_team": "DEN",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0035710",
+          "player_name": "Daniel Jones",
+          "recent_team": "ATL",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
           "player_id": "00-0036265",
           "player_name": "AJ Dillon",
           "recent_team": "PHI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0036331",
+          "player_name": "Devin Duvernay",
+          "recent_team": "BAL",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0036345",
+          "player_name": "K.J. Osborn",
+          "recent_team": "TEN",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 16,
@@ -430815,6 +430512,24 @@
           "player_id": "00-0037267",
           "player_name": "Jerome Ford",
           "recent_team": "ARI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0037410",
+          "player_name": "Jashaun Corbin",
+          "recent_team": "DAL",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0037487",
+          "player_name": "Deven Thompkins",
+          "recent_team": "LV",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 16,
@@ -430857,9 +430572,45 @@
           "source": "nflverse weekly roster: practice squad"
         },
         {
+          "player_id": "00-0038740",
+          "player_name": "Jalen Cropper",
+          "recent_team": "NO",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0038930",
+          "player_name": "Carlos Washington",
+          "recent_team": "MIA",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0039405",
+          "player_name": "Jawhar Jordan",
+          "recent_team": "HOU",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
           "player_id": "00-0039518",
           "player_name": "Treyton Welch",
           "recent_team": "NO",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0039652",
+          "player_name": "Jabari Small",
+          "recent_team": "DET",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 16,
@@ -430923,6 +430674,15 @@
           "player_id": "00-0040621",
           "player_name": "Montorie Foster Jr",
           "recent_team": "SEA",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0041176",
+          "player_name": "Jaden Bradley",
+          "recent_team": "WAS",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 16,
@@ -431782,9 +431542,9 @@
           "stadium": "Paycor Stadium",
           "market_home_win_probability": null,
           "conditions": {
-            "kind": "cloudy",
-            "temp_f": 36,
-            "wind_mph": 8,
+            "kind": "clear",
+            "temp_f": 38,
+            "wind_mph": 4,
             "precip_pct": 19,
             "source": "open-meteo"
           }
@@ -431838,9 +431598,9 @@
           "stadium": "Bank of America Stadium",
           "market_home_win_probability": null,
           "conditions": {
-            "kind": "cloudy",
-            "temp_f": 63,
-            "wind_mph": 9,
+            "kind": "clear",
+            "temp_f": 56,
+            "wind_mph": 2,
             "precip_pct": 32,
             "source": "open-meteo"
           }
@@ -445828,76 +445588,6 @@
           }
         },
         {
-          "player_id": "00-0036825",
-          "player_name": "F.Franks",
-          "recent_team": "CAR",
-          "position": "TE",
-          "is_starter": false,
-          "depth_slot": 314,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 0.0,
-            "carries": 0.0,
-            "receptions": 0.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.0038121426478028297,
-          "receiving_yards": 15.937164306640625,
-          "receptions": 1.4632725066845784,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.4632725066845784,
-          "receptions_p_over": 0.4179235927614771,
-          "receptions_p_under": 0.5820764072385228,
-          "receptions_prob": 0.5820764072385228,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.4,
-                7.0,
-                10.4,
-                15.0,
-                22.4,
-                34.0,
-                49.3,
-                66.2,
-                69.1,
-                76.0,
-                84.2,
-                100.3
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.741,
-                "1.5": 0.418,
-                "2.5": 0.192,
-                "3.5": 0.075,
-                "4.5": 0.026,
-                "5.5": 0.008,
-                "6.5": 0.002,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0036842",
           "player_name": "K.Nwangwu",
           "recent_team": "NYJ",
@@ -455695,76 +455385,6 @@
           }
         },
         {
-          "player_id": "00-0040259",
-          "player_name": "G.Larvadain",
-          "recent_team": "BAL",
-          "position": "WR",
-          "is_starter": true,
-          "depth_slot": 162,
-          "recent_avg": {
-            "games": 2,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 0.0,
-            "carries": 0.0,
-            "receptions": 0.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.003985289484262466,
-          "receiving_yards": 16.25112533569336,
-          "receptions": 1.4281048046496845,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.4281048046496845,
-          "receptions_p_over": 0.4077703985810893,
-          "receptions_p_under": 0.5922296014189106,
-          "receptions_prob": 0.5922296014189106,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                6.1,
-                7.0,
-                10.6,
-                13.7,
-                23.1,
-                34.2,
-                44.5,
-                63.7,
-                66.1,
-                68.1,
-                84.2,
-                100.3
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.724,
-                "1.5": 0.408,
-                "2.5": 0.186,
-                "3.5": 0.073,
-                "4.5": 0.025,
-                "5.5": 0.008,
-                "6.5": 0.002,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0040298",
           "player_name": "A.Armstrong",
           "recent_team": "KC",
@@ -461801,15 +461421,6 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0033589",
-          "player_name": "David Moore",
-          "recent_team": "CAR",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 17,
-          "source": "ESPN roster: practice squad"
-        },
-        {
           "player_id": "00-0033891",
           "player_name": "Zay Jones",
           "recent_team": "ARI",
@@ -461918,15 +461529,6 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0035406",
-          "player_name": "Lil'Jordan Humphrey",
-          "recent_team": "DEN",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 17,
-          "source": "ESPN roster: practice squad"
-        },
-        {
           "player_id": "00-0035544",
           "player_name": "Tom Kennedy",
           "recent_team": "DET",
@@ -461999,15 +461601,6 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0035710",
-          "player_name": "Daniel Jones",
-          "recent_team": "ATL",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 17,
-          "source": "ESPN roster: practice squad"
-        },
-        {
           "player_id": "00-0035993",
           "player_name": "Tyler Huntley",
           "recent_team": "BAL",
@@ -462033,24 +461626,6 @@
           "report_season": 2026,
           "report_week": 17,
           "source": "ESPN roster: Injured Reserve"
-        },
-        {
-          "player_id": "00-0036331",
-          "player_name": "Devin Duvernay",
-          "recent_team": "BAL",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 17,
-          "source": "ESPN roster: practice squad"
-        },
-        {
-          "player_id": "00-0036345",
-          "player_name": "K.J. Osborn",
-          "recent_team": "TEN",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 17,
-          "source": "ESPN roster: practice squad"
         },
         {
           "player_id": "00-0036389",
@@ -462087,6 +461662,15 @@
           "report_season": 2026,
           "report_week": 17,
           "source": "ESPN roster: practice squad"
+        },
+        {
+          "player_id": "00-0036825",
+          "player_name": "Feleipe Franks",
+          "recent_team": "CAR",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "ESPN roster: Injured Reserve"
         },
         {
           "player_id": "00-0036841",
@@ -462164,24 +461748,6 @@
           "player_id": "00-0037382",
           "player_name": "Brandon Johnson",
           "recent_team": "PIT",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 17,
-          "source": "ESPN roster: practice squad"
-        },
-        {
-          "player_id": "00-0037410",
-          "player_name": "Jashaun Corbin",
-          "recent_team": "DAL",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 17,
-          "source": "ESPN roster: practice squad"
-        },
-        {
-          "player_id": "00-0037487",
-          "player_name": "Deven Thompkins",
-          "recent_team": "LV",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 17,
@@ -462305,9 +461871,9 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0038740",
-          "player_name": "Jalen Moreno-Cropper",
-          "recent_team": "NO",
+          "player_id": "00-0038794",
+          "player_name": "Jaleel McLaughlin",
+          "recent_team": "LAC",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 17,
@@ -462317,15 +461883,6 @@
           "player_id": "00-0038824",
           "player_name": "Ryan Miller",
           "recent_team": "NE",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 17,
-          "source": "ESPN roster: practice squad"
-        },
-        {
-          "player_id": "00-0038930",
-          "player_name": "Carlos Washington Jr.",
-          "recent_team": "MIA",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 17,
@@ -462422,15 +461979,6 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0039405",
-          "player_name": "Jawhar Jordan",
-          "recent_team": "HOU",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 17,
-          "source": "ESPN roster: practice squad"
-        },
-        {
           "player_id": "00-0039471",
           "player_name": "Frank Gore Jr.",
           "recent_team": "BUF",
@@ -462456,15 +462004,6 @@
           "report_season": 2026,
           "report_week": 17,
           "source": "ESPN roster: Injured Reserve"
-        },
-        {
-          "player_id": "00-0039652",
-          "player_name": "Jabari Small",
-          "recent_team": "DET",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 17,
-          "source": "ESPN roster: practice squad"
         },
         {
           "player_id": "00-0039703",
@@ -462746,15 +462285,6 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0041176",
-          "player_name": "Jaden Bradley",
-          "recent_team": "WAS",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 17,
-          "source": "ESPN roster: practice squad"
-        },
-        {
           "player_id": "00-0041277",
           "player_name": "Davon Booth",
           "recent_team": "IND",
@@ -462827,6 +462357,15 @@
           "source": "nflverse weekly roster: practice squad"
         },
         {
+          "player_id": "00-0033589",
+          "player_name": "David Moore",
+          "recent_team": "CAR",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
           "player_id": "00-0034272",
           "player_name": "Marquez Valdes-Scantling",
           "recent_team": "DAL",
@@ -462845,9 +462384,45 @@
           "source": "nflverse weekly roster: practice squad"
         },
         {
+          "player_id": "00-0035406",
+          "player_name": "Lil'Jordan Humphrey",
+          "recent_team": "DEN",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0035710",
+          "player_name": "Daniel Jones",
+          "recent_team": "ATL",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
           "player_id": "00-0036265",
           "player_name": "AJ Dillon",
           "recent_team": "PHI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0036331",
+          "player_name": "Devin Duvernay",
+          "recent_team": "BAL",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0036345",
+          "player_name": "K.J. Osborn",
+          "recent_team": "TEN",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 17,
@@ -462866,6 +462441,24 @@
           "player_id": "00-0037267",
           "player_name": "Jerome Ford",
           "recent_team": "ARI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0037410",
+          "player_name": "Jashaun Corbin",
+          "recent_team": "DAL",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0037487",
+          "player_name": "Deven Thompkins",
+          "recent_team": "LV",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 17,
@@ -462908,9 +462501,45 @@
           "source": "nflverse weekly roster: practice squad"
         },
         {
+          "player_id": "00-0038740",
+          "player_name": "Jalen Cropper",
+          "recent_team": "NO",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0038930",
+          "player_name": "Carlos Washington",
+          "recent_team": "MIA",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0039405",
+          "player_name": "Jawhar Jordan",
+          "recent_team": "HOU",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
           "player_id": "00-0039518",
           "player_name": "Treyton Welch",
           "recent_team": "NO",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0039652",
+          "player_name": "Jabari Small",
+          "recent_team": "DET",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 17,
@@ -462974,6 +462603,15 @@
           "player_id": "00-0040621",
           "player_name": "Montorie Foster Jr",
           "recent_team": "SEA",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0041176",
+          "player_name": "Jaden Bradley",
+          "recent_team": "WAS",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 17,
@@ -477858,76 +477496,6 @@
           }
         },
         {
-          "player_id": "00-0036825",
-          "player_name": "F.Franks",
-          "recent_team": "CAR",
-          "position": "TE",
-          "is_starter": false,
-          "depth_slot": 314,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 0.0,
-            "carries": 0.0,
-            "receptions": 0.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.0038121426478028297,
-          "receiving_yards": 15.937164306640625,
-          "receptions": 1.4632725066845784,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.4632725066845784,
-          "receptions_p_over": 0.4179235927614771,
-          "receptions_p_under": 0.5820764072385228,
-          "receptions_prob": 0.5820764072385228,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.4,
-                7.0,
-                10.4,
-                15.0,
-                22.4,
-                34.0,
-                49.3,
-                66.2,
-                69.1,
-                76.0,
-                84.2,
-                100.3
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.741,
-                "1.5": 0.418,
-                "2.5": 0.192,
-                "3.5": 0.075,
-                "4.5": 0.026,
-                "5.5": 0.008,
-                "6.5": 0.002,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0036842",
           "player_name": "K.Nwangwu",
           "recent_team": "NYJ",
@@ -487725,76 +487293,6 @@
           }
         },
         {
-          "player_id": "00-0040259",
-          "player_name": "G.Larvadain",
-          "recent_team": "BAL",
-          "position": "WR",
-          "is_starter": true,
-          "depth_slot": 162,
-          "recent_avg": {
-            "games": 2,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 0.0,
-            "carries": 0.0,
-            "receptions": 0.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.003985289484262466,
-          "receiving_yards": 16.25112533569336,
-          "receptions": 1.4281048046496845,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.4281048046496845,
-          "receptions_p_over": 0.4077703985810893,
-          "receptions_p_under": 0.5922296014189106,
-          "receptions_prob": 0.5922296014189106,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                6.1,
-                7.0,
-                10.6,
-                13.7,
-                23.1,
-                34.2,
-                44.5,
-                63.7,
-                66.1,
-                68.1,
-                84.2,
-                100.3
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.724,
-                "1.5": 0.408,
-                "2.5": 0.186,
-                "3.5": 0.073,
-                "4.5": 0.025,
-                "5.5": 0.008,
-                "6.5": 0.002,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0040298",
           "player_name": "A.Armstrong",
           "recent_team": "KC",
@@ -493831,15 +493329,6 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0033589",
-          "player_name": "David Moore",
-          "recent_team": "CAR",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 18,
-          "source": "ESPN roster: practice squad"
-        },
-        {
           "player_id": "00-0033891",
           "player_name": "Zay Jones",
           "recent_team": "ARI",
@@ -493948,15 +493437,6 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0035406",
-          "player_name": "Lil'Jordan Humphrey",
-          "recent_team": "DEN",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 18,
-          "source": "ESPN roster: practice squad"
-        },
-        {
           "player_id": "00-0035544",
           "player_name": "Tom Kennedy",
           "recent_team": "DET",
@@ -494029,15 +493509,6 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0035710",
-          "player_name": "Daniel Jones",
-          "recent_team": "ATL",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 18,
-          "source": "ESPN roster: practice squad"
-        },
-        {
           "player_id": "00-0035993",
           "player_name": "Tyler Huntley",
           "recent_team": "BAL",
@@ -494063,24 +493534,6 @@
           "report_season": 2026,
           "report_week": 18,
           "source": "ESPN roster: Injured Reserve"
-        },
-        {
-          "player_id": "00-0036331",
-          "player_name": "Devin Duvernay",
-          "recent_team": "BAL",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 18,
-          "source": "ESPN roster: practice squad"
-        },
-        {
-          "player_id": "00-0036345",
-          "player_name": "K.J. Osborn",
-          "recent_team": "TEN",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 18,
-          "source": "ESPN roster: practice squad"
         },
         {
           "player_id": "00-0036389",
@@ -494117,6 +493570,15 @@
           "report_season": 2026,
           "report_week": 18,
           "source": "ESPN roster: practice squad"
+        },
+        {
+          "player_id": "00-0036825",
+          "player_name": "Feleipe Franks",
+          "recent_team": "CAR",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "ESPN roster: Injured Reserve"
         },
         {
           "player_id": "00-0036841",
@@ -494194,24 +493656,6 @@
           "player_id": "00-0037382",
           "player_name": "Brandon Johnson",
           "recent_team": "PIT",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 18,
-          "source": "ESPN roster: practice squad"
-        },
-        {
-          "player_id": "00-0037410",
-          "player_name": "Jashaun Corbin",
-          "recent_team": "DAL",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 18,
-          "source": "ESPN roster: practice squad"
-        },
-        {
-          "player_id": "00-0037487",
-          "player_name": "Deven Thompkins",
-          "recent_team": "LV",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 18,
@@ -494335,9 +493779,9 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0038740",
-          "player_name": "Jalen Moreno-Cropper",
-          "recent_team": "NO",
+          "player_id": "00-0038794",
+          "player_name": "Jaleel McLaughlin",
+          "recent_team": "LAC",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 18,
@@ -494347,15 +493791,6 @@
           "player_id": "00-0038824",
           "player_name": "Ryan Miller",
           "recent_team": "NE",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 18,
-          "source": "ESPN roster: practice squad"
-        },
-        {
-          "player_id": "00-0038930",
-          "player_name": "Carlos Washington Jr.",
-          "recent_team": "MIA",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 18,
@@ -494452,15 +493887,6 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0039405",
-          "player_name": "Jawhar Jordan",
-          "recent_team": "HOU",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 18,
-          "source": "ESPN roster: practice squad"
-        },
-        {
           "player_id": "00-0039471",
           "player_name": "Frank Gore Jr.",
           "recent_team": "BUF",
@@ -494486,15 +493912,6 @@
           "report_season": 2026,
           "report_week": 18,
           "source": "ESPN roster: Injured Reserve"
-        },
-        {
-          "player_id": "00-0039652",
-          "player_name": "Jabari Small",
-          "recent_team": "DET",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 18,
-          "source": "ESPN roster: practice squad"
         },
         {
           "player_id": "00-0039703",
@@ -494776,15 +494193,6 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0041176",
-          "player_name": "Jaden Bradley",
-          "recent_team": "WAS",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 18,
-          "source": "ESPN roster: practice squad"
-        },
-        {
           "player_id": "00-0041277",
           "player_name": "Davon Booth",
           "recent_team": "IND",
@@ -494857,6 +494265,15 @@
           "source": "nflverse weekly roster: practice squad"
         },
         {
+          "player_id": "00-0033589",
+          "player_name": "David Moore",
+          "recent_team": "CAR",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
           "player_id": "00-0034272",
           "player_name": "Marquez Valdes-Scantling",
           "recent_team": "DAL",
@@ -494875,9 +494292,45 @@
           "source": "nflverse weekly roster: practice squad"
         },
         {
+          "player_id": "00-0035406",
+          "player_name": "Lil'Jordan Humphrey",
+          "recent_team": "DEN",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0035710",
+          "player_name": "Daniel Jones",
+          "recent_team": "ATL",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
           "player_id": "00-0036265",
           "player_name": "AJ Dillon",
           "recent_team": "PHI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0036331",
+          "player_name": "Devin Duvernay",
+          "recent_team": "BAL",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0036345",
+          "player_name": "K.J. Osborn",
+          "recent_team": "TEN",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 18,
@@ -494896,6 +494349,24 @@
           "player_id": "00-0037267",
           "player_name": "Jerome Ford",
           "recent_team": "ARI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0037410",
+          "player_name": "Jashaun Corbin",
+          "recent_team": "DAL",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0037487",
+          "player_name": "Deven Thompkins",
+          "recent_team": "LV",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 18,
@@ -494938,9 +494409,45 @@
           "source": "nflverse weekly roster: practice squad"
         },
         {
+          "player_id": "00-0038740",
+          "player_name": "Jalen Cropper",
+          "recent_team": "NO",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0038930",
+          "player_name": "Carlos Washington",
+          "recent_team": "MIA",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0039405",
+          "player_name": "Jawhar Jordan",
+          "recent_team": "HOU",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
           "player_id": "00-0039518",
           "player_name": "Treyton Welch",
           "recent_team": "NO",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0039652",
+          "player_name": "Jabari Small",
+          "recent_team": "DET",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 18,
@@ -495004,6 +494511,15 @@
           "player_id": "00-0040621",
           "player_name": "Montorie Foster Jr",
           "recent_team": "SEA",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0041176",
+          "player_name": "Jaden Bradley",
+          "recent_team": "WAS",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 18,
@@ -496433,7 +495949,7 @@
           "4": 0.4316
         },
         "champion": 0.24555,
-        "market_champion": 0.305
+        "market_champion": 0.31
       },
       {
         "team": "BUF",
@@ -496456,7 +495972,7 @@
           "4": 0.40845
         },
         "champion": 0.2237,
-        "market_champion": 0.145
+        "market_champion": 0.15
       },
       {
         "team": "DEN",
@@ -496594,7 +496110,7 @@
           "4": 0.08175
         },
         "champion": 0.04625,
-        "market_champion": 0.055
+        "market_champion": 0.045
       },
       {
         "team": "KC",
@@ -496663,7 +496179,7 @@
           "4": 0.04955
         },
         "champion": 0.01835,
-        "market_champion": 0.015
+        "market_champion": null
       },
       {
         "team": "PIT",
@@ -497346,7 +496862,7 @@
         "market_p_a": null
       }
     ],
-    "generated_at": "2026-12-19T21:27:35.012625+00:00",
+    "generated_at": "2026-12-20T00:01:18.950988+00:00",
     "model_version": "ridge@2026-10-23T19:56:11.641748+00:00"
   },
   "power_rankings": {
