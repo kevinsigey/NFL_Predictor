@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:30:59.690872+00:00",
+  "generated_at": "2026-12-22T00:42:49.261945+00:00",
   "season": 2026,
   "current_week": 15,
   "weeks": {
@@ -370959,13 +370959,13 @@
           "temp": null,
           "wind": null,
           "spread_line": 10.5,
-          "total_line": 37.5,
+          "total_line": 36.5,
           "stadium": "GEHA Field at Arrowhead Stadium",
-          "market_home_win_probability": 0.8366,
+          "market_home_win_probability": 0.835,
           "conditions": {
-            "kind": "cloudy",
+            "kind": "clear",
             "temp_f": 56,
-            "wind_mph": 22,
+            "wind_mph": 20,
             "precip_pct": 0,
             "source": "open-meteo"
           }
@@ -371172,8 +371172,8 @@
           "away_win_prob": 0.3750995245807427,
           "home_cover_prob": 0.312728597001245,
           "away_cover_prob": 0.687271402998755,
-          "over_prob": 0.7754648779233986,
-          "under_prob": 0.22453512207660142,
+          "over_prob": 0.7990791798873318,
+          "under_prob": 0.2009208201126682,
           "predicted_margin": 4.144979044403595,
           "predicted_total": 46.80268478393555,
           "sigma": 13.019094300495805,
@@ -373079,16 +373079,9 @@
           "temp": null,
           "wind": null,
           "spread_line": -7.0,
-          "total_line": 37.5,
+          "total_line": 36.5,
           "stadium": "Lincoln Financial Field",
-          "market_home_win_probability": 0.235,
-          "conditions": {
-            "kind": "rain",
-            "temp_f": 61,
-            "wind_mph": 8,
-            "precip_pct": 86,
-            "source": "open-meteo"
-          }
+          "market_home_win_probability": 0.2475
         },
         {
           "game_id": "2026_16_GB_CHI",
@@ -373109,12 +373102,12 @@
           "spread_line": 3.5,
           "total_line": 49.5,
           "stadium": "Soldier Field",
-          "market_home_win_probability": 0.6617,
+          "market_home_win_probability": 0.655,
           "conditions": {
             "kind": "cloudy",
             "temp_f": 33,
             "wind_mph": 13,
-            "precip_pct": 2,
+            "precip_pct": 1,
             "source": "open-meteo"
           }
         },
@@ -373137,11 +373130,11 @@
           "spread_line": -3.0,
           "total_line": 52.5,
           "stadium": "Empower Field at Mile High",
-          "market_home_win_probability": 0.401,
+          "market_home_win_probability": 0.385,
           "conditions": {
-            "kind": "fog",
-            "temp_f": 38,
-            "wind_mph": 4,
+            "kind": "clear",
+            "temp_f": 49,
+            "wind_mph": 5,
             "precip_pct": 0,
             "source": "open-meteo"
           }
@@ -373162,15 +373155,15 @@
           "surface": "fieldturf",
           "temp": null,
           "wind": null,
-          "spread_line": 4.5,
+          "spread_line": 3.5,
           "total_line": 40.5,
           "stadium": "Lumen Field",
-          "market_home_win_probability": 0.6766,
+          "market_home_win_probability": 0.6485,
           "conditions": {
-            "kind": "cloudy",
-            "temp_f": 43,
-            "wind_mph": 9,
-            "precip_pct": 7,
+            "kind": "partly",
+            "temp_f": 42,
+            "wind_mph": 5,
+            "precip_pct": 12,
             "source": "open-meteo"
           }
         },
@@ -373190,10 +373183,10 @@
           "surface": "fieldturf",
           "temp": null,
           "wind": null,
-          "spread_line": -7.5,
+          "spread_line": -7.0,
           "total_line": 53.5,
           "stadium": "Lucas Oil Stadium",
-          "market_home_win_probability": 0.24,
+          "market_home_win_probability": 0.245,
           "conditions": {
             "kind": "dome",
             "temp_f": null,
@@ -373218,10 +373211,10 @@
           "surface": "sportturf",
           "temp": null,
           "wind": null,
-          "spread_line": 6.5,
+          "spread_line": 7.0,
           "total_line": 41.5,
           "stadium": "U.S. Bank Stadium",
-          "market_home_win_probability": 0.7463,
+          "market_home_win_probability": 0.745,
           "conditions": {
             "kind": "dome",
             "temp_f": null,
@@ -373249,7 +373242,7 @@
           "spread_line": -3.0,
           "total_line": 42.5,
           "stadium": "Mercedes-Benz Stadium",
-          "market_home_win_probability": 0.43
+          "market_home_win_probability": 0.402
         },
         {
           "game_id": "2026_16_CLE_BAL",
@@ -373267,10 +373260,10 @@
           "surface": "grass",
           "temp": null,
           "wind": null,
-          "spread_line": 2.5,
+          "spread_line": 3.0,
           "total_line": 40.5,
           "stadium": "M&T Bank Stadium",
-          "market_home_win_probability": 0.52
+          "market_home_win_probability": 0.575
         },
         {
           "game_id": "2026_16_LAC_MIA",
@@ -373291,7 +373284,7 @@
           "spread_line": -4.5,
           "total_line": 41.5,
           "stadium": "Hard Rock Stadium",
-          "market_home_win_probability": 0.3434
+          "market_home_win_probability": 0.3284
         },
         {
           "game_id": "2026_16_ARI_NO",
@@ -373312,7 +373305,7 @@
           "spread_line": 6.0,
           "total_line": 44.5,
           "stadium": "Caesars Superdome",
-          "market_home_win_probability": 0.6717
+          "market_home_win_probability": 0.705
         },
         {
           "game_id": "2026_16_NE_NYJ",
@@ -373333,7 +373326,7 @@
           "spread_line": 3.0,
           "total_line": 40.5,
           "stadium": "MetLife Stadium",
-          "market_home_win_probability": 0.593
+          "market_home_win_probability": 0.5871
         },
         {
           "game_id": "2026_16_CAR_PIT",
@@ -373351,10 +373344,10 @@
           "surface": "grass",
           "temp": null,
           "wind": null,
-          "spread_line": -1.5,
-          "total_line": 43.5,
+          "spread_line": -3.0,
+          "total_line": 42.5,
           "stadium": "Acrisure Stadium",
-          "market_home_win_probability": 0.455
+          "market_home_win_probability": 0.399
         },
         {
           "game_id": "2026_16_TEN_LV",
@@ -373372,10 +373365,10 @@
           "surface": "grass",
           "temp": null,
           "wind": null,
-          "spread_line": 2.5,
+          "spread_line": 3.0,
           "total_line": 51.5,
           "stadium": "Allegiant Stadium",
-          "market_home_win_probability": 0.5578
+          "market_home_win_probability": 0.5821
         },
         {
           "game_id": "2026_16_SF_KC",
@@ -373393,7 +373386,7 @@
           "surface": "grass",
           "temp": null,
           "wind": null,
-          "spread_line": -3.0,
+          "spread_line": -2.5,
           "total_line": 47.5,
           "stadium": "GEHA Field at Arrowhead Stadium",
           "market_home_win_probability": 0.4109
@@ -373417,7 +373410,7 @@
           "spread_line": -3.5,
           "total_line": 53.5,
           "stadium": "AT&T Stadium",
-          "market_home_win_probability": 0.35
+          "market_home_win_probability": 0.345
         },
         {
           "game_id": "2026_16_NYG_DET",
@@ -373435,10 +373428,10 @@
           "surface": "fieldturf",
           "temp": null,
           "wind": null,
-          "spread_line": 6.5,
+          "spread_line": 6.0,
           "total_line": 49.5,
           "stadium": "Ford Field",
-          "market_home_win_probability": 0.72
+          "market_home_win_probability": 0.715
         }
       ],
       "predictions": {
@@ -373447,8 +373440,8 @@
           "away_win_prob": 0.5706722942559186,
           "home_cover_prob": 0.6404215397350258,
           "away_cover_prob": 0.3595784602649742,
-          "over_prob": 0.7072680743377704,
-          "under_prob": 0.2927319256622296,
+          "over_prob": 0.7346021789646058,
+          "under_prob": 0.2653978210353942,
           "predicted_margin": -2.3185188450136556,
           "predicted_total": 44.202919006347656,
           "sigma": 13.019094300495805,
@@ -373484,8 +373477,8 @@
         "2026_16_LA_SEA": {
           "home_win_prob": 0.6710332678769804,
           "away_win_prob": 0.32896673212301963,
-          "home_cover_prob": 0.5386852279022453,
-          "away_cover_prob": 0.46131477209775473,
+          "home_cover_prob": 0.5690406329105921,
+          "away_cover_prob": 0.43095936708940785,
           "over_prob": 0.623241369017043,
           "under_prob": 0.37675863098295703,
           "predicted_margin": 5.7644399156704775,
@@ -373497,8 +373490,8 @@
         "2026_16_CIN_IND": {
           "home_win_prob": 0.44936956279212215,
           "away_win_prob": 0.5506304372078779,
-          "home_cover_prob": 0.6732201953731134,
-          "away_cover_prob": 0.3267798046268866,
+          "home_cover_prob": 0.6592501464047903,
+          "away_cover_prob": 0.3407498535952097,
           "over_prob": 0.1883124203864437,
           "under_prob": 0.8116875796135563,
           "predicted_margin": -1.656735795951173,
@@ -373510,8 +373503,8 @@
         "2026_16_WAS_MIN": {
           "home_win_prob": 0.66136340311199,
           "away_win_prob": 0.33863659688800996,
-          "home_cover_prob": 0.466894079134366,
-          "away_cover_prob": 0.533105920865634,
+          "home_cover_prob": 0.4516535106899471,
+          "away_cover_prob": 0.5483464893100529,
           "over_prob": 0.6732202145777089,
           "under_prob": 0.32677978542229114,
           "predicted_margin": 5.4183774068233985,
@@ -373536,8 +373529,8 @@
         "2026_16_CLE_BAL": {
           "home_win_prob": 0.5608900970121378,
           "away_win_prob": 0.43910990298786223,
-          "home_cover_prob": 0.48452518908928255,
-          "away_cover_prob": 0.5154748109107175,
+          "home_cover_prob": 0.46923044669599856,
+          "away_cover_prob": 0.5307695533040014,
           "over_prob": 0.5715489269958365,
           "under_prob": 0.4284510730041635,
           "predicted_margin": 1.9948678502542516,
@@ -373588,10 +373581,10 @@
         "2026_16_CAR_PIT": {
           "home_win_prob": 0.5105428420100788,
           "away_win_prob": 0.4894571579899212,
-          "home_cover_prob": 0.556319967758888,
-          "away_cover_prob": 0.44368003224111197,
-          "over_prob": 0.5176245644107798,
-          "under_prob": 0.48237543558922025,
+          "home_cover_prob": 0.6013568985793438,
+          "away_cover_prob": 0.3986431014206562,
+          "over_prob": 0.5499611973548348,
+          "under_prob": 0.45003880264516516,
           "predicted_margin": 0.34409547823234155,
           "predicted_total": 44.0431022644043,
           "sigma": 13.019094300495805,
@@ -373601,8 +373594,8 @@
         "2026_16_TEN_LV": {
           "home_win_prob": 0.574115289426308,
           "away_win_prob": 0.42588471057369204,
-          "home_cover_prob": 0.4979397134801484,
-          "away_cover_prob": 0.5020602865198516,
+          "home_cover_prob": 0.48262377219195873,
+          "away_cover_prob": 0.5173762278080413,
           "over_prob": 0.3804442862253127,
           "under_prob": 0.6195557137746873,
           "predicted_margin": 2.432764249269464,
@@ -373614,8 +373607,8 @@
         "2026_16_SF_KC": {
           "home_win_prob": 0.45677497329037353,
           "away_win_prob": 0.5432250267096265,
-          "home_cover_prob": 0.5484985498951028,
-          "away_cover_prob": 0.4515014501048972,
+          "home_cover_prob": 0.5332585810699715,
+          "away_cover_prob": 0.4667414189300285,
           "over_prob": 0.5819648189745257,
           "under_prob": 0.4180351810254743,
           "predicted_margin": -1.4133781863949364,
@@ -373640,8 +373633,8 @@
         "2026_16_NYG_DET": {
           "home_win_prob": 0.7274881992223642,
           "away_win_prob": 0.2725118007776358,
-          "home_cover_prob": 0.5421958150108409,
-          "away_cover_prob": 0.4578041849891591,
+          "home_cover_prob": 0.5573967701650047,
+          "away_cover_prob": 0.44260322983499534,
           "over_prob": 0.5226729661715028,
           "under_prob": 0.47732703382849717,
           "predicted_margin": 7.879597072171254,
@@ -373732,7 +373725,7 @@
           "recent_team": "LA",
           "position": "QB",
           "is_starter": false,
-          "depth_slot": 1102,
+          "depth_slot": 1103,
           "recent_avg": {
             "games": 1,
             "passing_yards": 13.0,
@@ -374290,76 +374283,6 @@
           }
         },
         {
-          "player_id": "00-0035406",
-          "player_name": "L.Humphrey",
-          "recent_team": "DEN",
-          "position": "WR",
-          "is_starter": false,
-          "depth_slot": 643,
-          "recent_avg": {
-            "games": 4,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 5.8,
-            "carries": 0.0,
-            "receptions": 0.8,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.09056630730628967,
-          "receiving_yards": 17.059513092041016,
-          "receptions": 1.4614831665241037,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.4614831665241037,
-          "receptions_p_over": 0.4184471749260863,
-          "receptions_p_under": 0.5815528250739137,
-          "receptions_prob": 0.5815528250739137,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.0,
-                6.0,
-                8.8,
-                11.5,
-                15.4,
-                20.6,
-                34.2,
-                43.4,
-                47.7,
-                54.3,
-                65.5,
-                80.8
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.725,
-                "1.5": 0.418,
-                "2.5": 0.197,
-                "3.5": 0.079,
-                "4.5": 0.028,
-                "5.5": 0.009,
-                "6.5": 0.003,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0037755",
           "player_name": "J.Woods",
           "recent_team": "NYJ",
@@ -374575,7 +374498,7 @@
           "recent_team": "HOU",
           "position": "QB",
           "is_starter": false,
-          "depth_slot": 835,
+          "depth_slot": 834,
           "recent_avg": {
             "games": 1,
             "passing_yards": 7.0,
@@ -375413,80 +375336,6 @@
           }
         },
         {
-          "player_id": "00-0035710",
-          "player_name": "D.Jones",
-          "recent_team": "ATL",
-          "position": "QB",
-          "is_starter": false,
-          "depth_slot": 124,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 136.8,
-            "rushing_yards": 8.6,
-            "receiving_yards": 0.0,
-            "carries": 3.4,
-            "receptions": 0.0,
-            "qb_rushing_yards": 8.6
-          },
-          "anytime_td_prob": 0.09394844621419907,
-          "passing_yards": 180.78128051757812,
-          "qb_rushing_yards": 5.488086700439453,
-          "passing_td_line": 0.5,
-          "passing_td_line_source": "model_line",
-          "passing_td_side": "over",
-          "passing_td_mu": 0.8094678404995936,
-          "passing_td_over_prob": 0.5549051353291025,
-          "passing_td_under_prob": 0.44509486467089754,
-          "passing_td_prob": 0.5549051353291025,
-          "passing_td_distribution": "poisson",
-          "line_check": {
-            "yardage": {
-              "passing_yards": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                1.7,
-                28.1,
-                118.4,
-                160.9,
-                179.3,
-                205.6,
-                231.6,
-                264.3,
-                288.5,
-                314.7,
-                319.0,
-                326.5,
-                326.5,
-                355.1
-              ],
-              "qb_rushing_yards": [
-                -3.8,
-                -3.4,
-                -2.5,
-                -2.0,
-                -1.9,
-                -1.0,
-                -0.1,
-                1.8,
-                3.1,
-                5.5,
-                10.1,
-                15.1,
-                24.6,
-                32.5,
-                42.2,
-                43.4,
-                50.9,
-                56.7,
-                68.2
-              ]
-            }
-          }
-        },
-        {
           "player_id": "00-0036945",
           "player_name": "J.Fields",
           "recent_team": "KC",
@@ -375636,7 +375485,7 @@
           "recent_team": "TB",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 1944,
+          "depth_slot": 1943,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -376882,7 +376731,7 @@
           "recent_team": "CAR",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 314,
+          "depth_slot": 313,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -378240,7 +378089,7 @@
           "recent_team": "JAX",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 975,
+          "depth_slot": 976,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -380966,7 +380815,7 @@
           "recent_team": "TEN",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 2000,
+          "depth_slot": 1999,
           "recent_avg": {
             "games": 2,
             "passing_yards": 0.0,
@@ -381480,7 +381329,7 @@
           "recent_team": "NYG",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 1563,
+          "depth_slot": 1564,
           "recent_avg": {
             "games": 4,
             "passing_yards": 0.0,
@@ -381550,7 +381399,7 @@
           "recent_team": "JAX",
           "position": "RB",
           "is_starter": false,
-          "depth_slot": 976,
+          "depth_slot": 977,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -382569,7 +382418,7 @@
           "recent_team": "HOU",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 836,
+          "depth_slot": 835,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -382709,7 +382558,7 @@
           "recent_team": "CIN",
           "position": "QB",
           "is_starter": false,
-          "depth_slot": 445,
+          "depth_slot": 444,
           "recent_avg": {
             "games": 2,
             "passing_yards": 17.5,
@@ -383502,76 +383351,6 @@
           }
         },
         {
-          "player_id": "00-0032208",
-          "player_name": "P.Dorsett",
-          "recent_team": "ARI",
-          "position": "WR",
-          "is_starter": false,
-          "depth_slot": 59,
-          "recent_avg": {
-            "games": 1,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 0.0,
-            "carries": 0.0,
-            "receptions": 0.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.09763983637094498,
-          "receiving_yards": 16.925949096679688,
-          "receptions": 1.485679092462871,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.485679092462871,
-          "receptions_p_over": 0.425878070953437,
-          "receptions_p_under": 0.574121929046563,
-          "receptions_prob": 0.574121929046563,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.0,
-                5.9,
-                9.2,
-                13.7,
-                20.3,
-                29.5,
-                47.4,
-                56.5,
-                57.7,
-                61.0,
-                72.2,
-                88.9
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.728,
-                "1.5": 0.426,
-                "2.5": 0.204,
-                "3.5": 0.084,
-                "4.5": 0.03,
-                "5.5": 0.01,
-                "6.5": 0.003,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0032268",
           "player_name": "M.Mariota",
           "recent_team": "WAS",
@@ -384123,8 +383902,8 @@
           "player_name": "T.Higbee",
           "recent_team": "LA",
           "position": "TE",
-          "is_starter": true,
-          "depth_slot": 1097,
+          "is_starter": false,
+          "depth_slot": 1104,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -384608,76 +384387,6 @@
           }
         },
         {
-          "player_id": "00-0033589",
-          "player_name": "D.Moore",
-          "recent_team": "CAR",
-          "position": "WR",
-          "is_starter": false,
-          "depth_slot": 297,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 5.4,
-            "carries": 0.0,
-            "receptions": 0.2,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.02693408913910389,
-          "receiving_yards": 15.709019660949707,
-          "receptions": 1.361583212326732,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.361583212326732,
-          "receptions_p_over": 0.39023460381990804,
-          "receptions_p_under": 0.6097653961800918,
-          "receptions_prob": 0.6097653961800918,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.8,
-                3.8,
-                8.3,
-                11.0,
-                16.1,
-                20.1,
-                31.2,
-                42.6,
-                51.5,
-                56.5,
-                70.2,
-                84.0
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.668,
-                "1.5": 0.39,
-                "2.5": 0.186,
-                "3.5": 0.076,
-                "4.5": 0.028,
-                "5.5": 0.009,
-                "6.5": 0.003,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0033699",
           "player_name": "A.Ekeler",
           "recent_team": "WAS",
@@ -385123,7 +384832,7 @@
           "recent_team": "TB",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1933,
+          "depth_slot": 1944,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -385392,76 +385101,6 @@
                 "8.5": 0.005,
                 "9.5": 0.002,
                 "10.5": 0.001,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
-          "player_id": "00-0034418",
-          "player_name": "C.Wilson",
-          "recent_team": "DET",
-          "position": "WR",
-          "is_starter": false,
-          "depth_slot": 714,
-          "recent_avg": {
-            "games": 1,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 0.0,
-            "carries": 0.0,
-            "receptions": 0.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.0038121426478028297,
-          "receiving_yards": 15.937164306640625,
-          "receptions": 1.4281048046496845,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.4281048046496845,
-          "receptions_p_over": 0.4077703985810893,
-          "receptions_p_under": 0.5922296014189106,
-          "receptions_prob": 0.5922296014189106,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.4,
-                7.0,
-                10.4,
-                15.0,
-                22.4,
-                34.0,
-                49.3,
-                66.2,
-                69.1,
-                76.0,
-                84.2,
-                100.3
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.724,
-                "1.5": 0.408,
-                "2.5": 0.186,
-                "3.5": 0.073,
-                "4.5": 0.025,
-                "5.5": 0.008,
-                "6.5": 0.002,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
                 "11.5": 0.0
               }
             }
@@ -385757,7 +385396,7 @@
           "recent_team": "TEN",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 2001,
+          "depth_slot": 2000,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -386554,7 +386193,7 @@
           "recent_team": "CIN",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 446,
+          "depth_slot": 445,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -386694,7 +386333,7 @@
           "recent_team": "NO",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 1487,
+          "depth_slot": 1486,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -387223,8 +386862,8 @@
           "player_name": "C.Parkinson",
           "recent_team": "LA",
           "position": "TE",
-          "is_starter": false,
-          "depth_slot": 1103,
+          "is_starter": true,
+          "depth_slot": 1097,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -387973,7 +387612,7 @@
           "recent_team": "WAS",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 2064,
+          "depth_slot": 2068,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -389022,7 +388661,7 @@
           "recent_team": "LA",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1105,
+          "depth_slot": 1099,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -390962,121 +390601,6 @@
           }
         },
         {
-          "player_id": "00-0037410",
-          "player_name": "J.Corbin",
-          "recent_team": "DAL",
-          "position": "RB",
-          "is_starter": false,
-          "depth_slot": 575,
-          "recent_avg": {
-            "games": 3,
-            "passing_yards": 0.0,
-            "rushing_yards": 17.7,
-            "receiving_yards": 1.7,
-            "carries": 3.7,
-            "receptions": 0.3,
-            "qb_rushing_yards": 17.7
-          },
-          "anytime_td_prob": 0.1325305551290512,
-          "rushing_yards": 25.72441291809082,
-          "carries": 5.346314430236816,
-          "line_check": {
-            "yardage": {
-              "rushing_yards": [
-                -2.7,
-                -0.8,
-                -0.6,
-                0.0,
-                0.0,
-                0.2,
-                2.3,
-                6.1,
-                9.3,
-                13.5,
-                20.9,
-                28.3,
-                40.4,
-                58.8,
-                70.6,
-                73.4,
-                77.0,
-                79.8,
-                107.8
-              ]
-            }
-          }
-        },
-        {
-          "player_id": "00-0037487",
-          "player_name": "D.Thompkins",
-          "recent_team": "LV",
-          "position": "WR",
-          "is_starter": false,
-          "depth_slot": 1218,
-          "recent_avg": {
-            "games": 3,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 10.3,
-            "carries": 0.0,
-            "receptions": 1.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.09506501257419586,
-          "receiving_yards": 17.81754493713379,
-          "receptions": 1.3744721450248722,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.3744721450248722,
-          "receptions_p_over": 0.3922133988327372,
-          "receptions_p_under": 0.6077866011672629,
-          "receptions_prob": 0.6077866011672629,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                4.6,
-                6.5,
-                8.8,
-                11.9,
-                16.1,
-                21.8,
-                31.4,
-                42.1,
-                50.2,
-                54.8,
-                65.1,
-                81.0
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.7,
-                "1.5": 0.392,
-                "2.5": 0.178,
-                "3.5": 0.069,
-                "4.5": 0.024,
-                "5.5": 0.008,
-                "6.5": 0.002,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0037524",
           "player_name": "T.Martin",
           "recent_team": "DET",
@@ -392221,7 +391745,7 @@
           "recent_team": "LA",
           "position": "RB",
           "is_starter": false,
-          "depth_slot": 1104,
+          "depth_slot": 1105,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -392256,51 +391780,6 @@
                 102.1,
                 110.0,
                 120.8
-              ]
-            }
-          }
-        },
-        {
-          "player_id": "00-0038040",
-          "player_name": "Z.White",
-          "recent_team": "NO",
-          "position": "RB",
-          "is_starter": false,
-          "depth_slot": 1470,
-          "recent_avg": {
-            "games": 2,
-            "passing_yards": 0.0,
-            "rushing_yards": 2.5,
-            "receiving_yards": 0.0,
-            "carries": 0.5,
-            "receptions": 0.0,
-            "qb_rushing_yards": 2.5
-          },
-          "anytime_td_prob": 0.017426302656531334,
-          "rushing_yards": 11.816832542419434,
-          "carries": 2.023993730545044,
-          "line_check": {
-            "yardage": {
-              "rushing_yards": [
-                -3.0,
-                -1.7,
-                -1.0,
-                -0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.3,
-                5.8,
-                10.2,
-                13.9,
-                20.8,
-                27.0,
-                42.0,
-                66.1,
-                67.6,
-                77.2,
-                98.4,
-                109.6
               ]
             }
           }
@@ -392451,7 +391930,7 @@
           "recent_team": "CAR",
           "position": "QB",
           "is_starter": false,
-          "depth_slot": 313,
+          "depth_slot": 312,
           "recent_avg": {
             "games": 4,
             "passing_yards": 16.0,
@@ -393988,7 +393467,7 @@
           "recent_team": "CIN",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 450,
+          "depth_slot": 446,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -394283,76 +393762,6 @@
           }
         },
         {
-          "player_id": "00-0038740",
-          "player_name": "J.Moreno-Cropper",
-          "recent_team": "NO",
-          "position": "WR",
-          "is_starter": false,
-          "depth_slot": 1466,
-          "recent_avg": {
-            "games": 3,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 0.0,
-            "carries": 0.0,
-            "receptions": 0.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.0038121426478028297,
-          "receiving_yards": 15.937164306640625,
-          "receptions": 1.4281048046496845,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.4281048046496845,
-          "receptions_p_over": 0.4077703985810893,
-          "receptions_p_under": 0.5922296014189106,
-          "receptions_prob": 0.5922296014189106,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.4,
-                7.0,
-                10.4,
-                15.0,
-                22.4,
-                34.0,
-                49.3,
-                66.2,
-                69.1,
-                76.0,
-                84.2,
-                100.3
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.724,
-                "1.5": 0.408,
-                "2.5": 0.186,
-                "3.5": 0.073,
-                "4.5": 0.025,
-                "5.5": 0.008,
-                "6.5": 0.002,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0038797",
           "player_name": "E.Wilson",
           "recent_team": "SEA",
@@ -394403,7 +393812,7 @@
           "recent_team": "CAR",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 316,
+          "depth_slot": 321,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -394703,7 +394112,7 @@
           "recent_team": "NYG",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1564,
+          "depth_slot": 1563,
           "recent_avg": {
             "games": 4,
             "passing_yards": 0.0,
@@ -395213,7 +394622,7 @@
           "recent_team": "TB",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 1942,
+          "depth_slot": 1938,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -395945,7 +395354,7 @@
           "recent_team": "CAR",
           "position": "RB",
           "is_starter": false,
-          "depth_slot": 315,
+          "depth_slot": 314,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -396105,7 +395514,7 @@
           "recent_team": "NO",
           "position": "QB",
           "is_starter": false,
-          "depth_slot": 1486,
+          "depth_slot": 1485,
           "recent_avg": {
             "games": 4,
             "passing_yards": 170.5,
@@ -396293,51 +395702,6 @@
           }
         },
         {
-          "player_id": "00-0039405",
-          "player_name": "J.Jordan",
-          "recent_team": "HOU",
-          "position": "RB",
-          "is_starter": false,
-          "depth_slot": 837,
-          "recent_avg": {
-            "games": 3,
-            "passing_yards": 0.0,
-            "rushing_yards": 26.3,
-            "receiving_yards": 5.7,
-            "carries": 7.7,
-            "receptions": 1.7,
-            "qb_rushing_yards": 26.3
-          },
-          "anytime_td_prob": 0.2190665304660797,
-          "rushing_yards": 31.344694137573242,
-          "carries": 7.679421901702881,
-          "line_check": {
-            "yardage": {
-              "rushing_yards": [
-                -2.0,
-                -0.8,
-                -0.0,
-                -0.0,
-                -0.0,
-                1.8,
-                5.9,
-                10.8,
-                14.8,
-                19.7,
-                25.4,
-                32.5,
-                47.1,
-                72.0,
-                88.6,
-                95.0,
-                100.8,
-                104.8,
-                115.5
-              ]
-            }
-          }
-        },
-        {
           "player_id": "00-0039407",
           "player_name": "D.Laube",
           "recent_team": "LV",
@@ -396458,7 +395822,7 @@
           "recent_team": "NO",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1488,
+          "depth_slot": 1487,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -396877,51 +396241,6 @@
           }
         },
         {
-          "player_id": "00-0039652",
-          "player_name": "J.Small",
-          "recent_team": "DET",
-          "position": "RB",
-          "is_starter": false,
-          "depth_slot": 713,
-          "recent_avg": {
-            "games": 2,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 0.0,
-            "carries": 0.0,
-            "receptions": 0.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.0038121426478028297,
-          "rushing_yards": 10.205109596252441,
-          "carries": 1.7978488206863403,
-          "line_check": {
-            "yardage": {
-              "rushing_yards": [
-                -3.1,
-                -2.0,
-                -1.0,
-                -0.0,
-                0.0,
-                0.0,
-                2.0,
-                4.0,
-                7.0,
-                10.5,
-                15.5,
-                23.1,
-                34.4,
-                47.1,
-                67.4,
-                70.4,
-                79.4,
-                99.1,
-                110.1
-              ]
-            }
-          }
-        },
-        {
           "player_id": "00-0039732",
           "player_name": "B.Nix",
           "recent_team": "DEN",
@@ -397046,7 +396365,7 @@
           "recent_team": "PIT",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1751,
+          "depth_slot": 1750,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -397391,7 +396710,7 @@
           "recent_team": "HOU",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 838,
+          "depth_slot": 837,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -397461,7 +396780,7 @@
           "recent_team": "TB",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1943,
+          "depth_slot": 1939,
           "recent_avg": {
             "games": 4,
             "passing_yards": 0.0,
@@ -397761,7 +397080,7 @@
           "recent_team": "JAX",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 977,
+          "depth_slot": 972,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -399283,7 +398602,7 @@
           "recent_team": "CAR",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 321,
+          "depth_slot": 320,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -402190,7 +401509,7 @@
           "recent_team": "TB",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1939,
+          "depth_slot": 1933,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -402449,7 +401768,7 @@
           "recent_team": "CIN",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 447,
+          "depth_slot": 449,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -402589,7 +401908,7 @@
           "recent_team": "TB",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 1938,
+          "depth_slot": 1942,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -402774,7 +402093,7 @@
           "recent_team": "CIN",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 449,
+          "depth_slot": 448,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -403029,7 +402348,7 @@
           "recent_team": "WAS",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 2068,
+          "depth_slot": 2064,
           "recent_avg": {
             "games": 2,
             "passing_yards": 0.0,
@@ -403169,7 +402488,7 @@
           "recent_team": "LA",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1110,
+          "depth_slot": 1106,
           "recent_avg": {
             "games": 4,
             "passing_yards": 0.0,
@@ -403564,7 +402883,7 @@
           "recent_team": "LA",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 1109,
+          "depth_slot": 1110,
           "recent_avg": {
             "games": 3,
             "passing_yards": 0.0,
@@ -404218,6 +403537,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0032208",
+          "player_name": "Phillip Dorsett II",
+          "recent_team": "ARI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "ESPN roster: practice squad"
+        },
+        {
           "player_id": "00-0033217",
           "player_name": "Mo Alie-Cox",
           "recent_team": "IND",
@@ -404245,6 +403573,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0033589",
+          "player_name": "David Moore",
+          "recent_team": "CAR",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "ESPN roster: practice squad"
+        },
+        {
           "player_id": "00-0033891",
           "player_name": "Zay Jones",
           "recent_team": "ARI",
@@ -404266,6 +403603,15 @@
           "player_id": "00-0034386",
           "player_name": "Justin Watson",
           "recent_team": "KC",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "ESPN roster: practice squad"
+        },
+        {
+          "player_id": "00-0034418",
+          "player_name": "Cedrick Wilson Jr.",
+          "recent_team": "DET",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 16,
@@ -404344,6 +403690,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0035406",
+          "player_name": "Lil'Jordan Humphrey",
+          "recent_team": "DEN",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "ESPN roster: practice squad"
+        },
+        {
           "player_id": "00-0035544",
           "player_name": "Tom Kennedy",
           "recent_team": "DET",
@@ -404414,6 +403769,15 @@
           "report_season": 2026,
           "report_week": 16,
           "source": "ESPN roster: Injured Reserve"
+        },
+        {
+          "player_id": "00-0035710",
+          "player_name": "Daniel Jones",
+          "recent_team": "ATL",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "ESPN roster: practice squad"
         },
         {
           "player_id": "00-0035993",
@@ -404569,6 +403933,24 @@
           "source": "ESPN roster: practice squad"
         },
         {
+          "player_id": "00-0037410",
+          "player_name": "Jashaun Corbin",
+          "recent_team": "DAL",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "ESPN roster: practice squad"
+        },
+        {
+          "player_id": "00-0037487",
+          "player_name": "Deven Thompkins",
+          "recent_team": "LV",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "ESPN roster: practice squad"
+        },
+        {
           "player_id": "00-0037664",
           "player_name": "Alec Pierce",
           "recent_team": "IND",
@@ -404576,6 +403958,15 @@
           "report_season": 2026,
           "report_week": 16,
           "source": "ESPN roster: Injured Reserve"
+        },
+        {
+          "player_id": "00-0038040",
+          "player_name": "Zamir White",
+          "recent_team": "NO",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "ESPN roster: practice squad"
         },
         {
           "player_id": "00-0038098",
@@ -404686,6 +404077,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0038740",
+          "player_name": "Jalen Moreno-Cropper",
+          "recent_team": "NO",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "ESPN roster: practice squad"
+        },
+        {
           "player_id": "00-0038794",
           "player_name": "Jaleel McLaughlin",
           "recent_team": "LAC",
@@ -404794,6 +404194,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0039405",
+          "player_name": "Jawhar Jordan",
+          "recent_team": "HOU",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "ESPN roster: practice squad"
+        },
+        {
           "player_id": "00-0039471",
           "player_name": "Frank Gore Jr.",
           "recent_team": "BUF",
@@ -404819,6 +404228,15 @@
           "report_season": 2026,
           "report_week": 16,
           "source": "ESPN roster: Injured Reserve"
+        },
+        {
+          "player_id": "00-0039652",
+          "player_name": "Jabari Small",
+          "recent_team": "DET",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "ESPN roster: practice squad"
         },
         {
           "player_id": "00-0039703",
@@ -406149,14 +405567,7 @@
           "spread_line": null,
           "total_line": null,
           "stadium": "Paycor Stadium",
-          "market_home_win_probability": null,
-          "conditions": {
-            "kind": "cloudy",
-            "temp_f": 40,
-            "wind_mph": 7,
-            "precip_pct": 5,
-            "source": "open-meteo"
-          }
+          "market_home_win_probability": null
         },
         {
           "game_id": "2026_17_NO_ATL",
@@ -406205,14 +405616,7 @@
           "spread_line": null,
           "total_line": null,
           "stadium": "Bank of America Stadium",
-          "market_home_win_probability": null,
-          "conditions": {
-            "kind": "cloudy",
-            "temp_f": 49,
-            "wind_mph": 10,
-            "precip_pct": 6,
-            "source": "open-meteo"
-          }
+          "market_home_win_probability": null
         },
         {
           "game_id": "2026_17_IND_CLE",
@@ -406754,7 +406158,7 @@
           "recent_team": "LA",
           "position": "QB",
           "is_starter": false,
-          "depth_slot": 1102,
+          "depth_slot": 1103,
           "recent_avg": {
             "games": 1,
             "passing_yards": 13.0,
@@ -407312,76 +406716,6 @@
           }
         },
         {
-          "player_id": "00-0035406",
-          "player_name": "L.Humphrey",
-          "recent_team": "DEN",
-          "position": "WR",
-          "is_starter": false,
-          "depth_slot": 643,
-          "recent_avg": {
-            "games": 4,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 5.8,
-            "carries": 0.0,
-            "receptions": 0.8,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.09056630730628967,
-          "receiving_yards": 17.059513092041016,
-          "receptions": 1.4614831665241037,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.4614831665241037,
-          "receptions_p_over": 0.4184471749260863,
-          "receptions_p_under": 0.5815528250739137,
-          "receptions_prob": 0.5815528250739137,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.0,
-                6.0,
-                8.8,
-                11.5,
-                15.4,
-                20.6,
-                34.2,
-                43.4,
-                47.7,
-                54.3,
-                65.5,
-                80.8
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.725,
-                "1.5": 0.418,
-                "2.5": 0.197,
-                "3.5": 0.079,
-                "4.5": 0.028,
-                "5.5": 0.009,
-                "6.5": 0.003,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0037755",
           "player_name": "J.Woods",
           "recent_team": "NYJ",
@@ -407597,7 +406931,7 @@
           "recent_team": "HOU",
           "position": "QB",
           "is_starter": false,
-          "depth_slot": 835,
+          "depth_slot": 834,
           "recent_avg": {
             "games": 1,
             "passing_yards": 7.0,
@@ -408435,80 +407769,6 @@
           }
         },
         {
-          "player_id": "00-0035710",
-          "player_name": "D.Jones",
-          "recent_team": "ATL",
-          "position": "QB",
-          "is_starter": false,
-          "depth_slot": 124,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 136.8,
-            "rushing_yards": 8.6,
-            "receiving_yards": 0.0,
-            "carries": 3.4,
-            "receptions": 0.0,
-            "qb_rushing_yards": 8.6
-          },
-          "anytime_td_prob": 0.09394844621419907,
-          "passing_yards": 180.78128051757812,
-          "qb_rushing_yards": 5.488086700439453,
-          "passing_td_line": 0.5,
-          "passing_td_line_source": "model_line",
-          "passing_td_side": "over",
-          "passing_td_mu": 0.8094678404995936,
-          "passing_td_over_prob": 0.5549051353291025,
-          "passing_td_under_prob": 0.44509486467089754,
-          "passing_td_prob": 0.5549051353291025,
-          "passing_td_distribution": "poisson",
-          "line_check": {
-            "yardage": {
-              "passing_yards": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                1.7,
-                28.1,
-                118.4,
-                160.9,
-                179.3,
-                205.6,
-                231.6,
-                264.3,
-                288.5,
-                314.7,
-                319.0,
-                326.5,
-                326.5,
-                355.1
-              ],
-              "qb_rushing_yards": [
-                -3.8,
-                -3.4,
-                -2.5,
-                -2.0,
-                -1.9,
-                -1.0,
-                -0.1,
-                1.8,
-                3.1,
-                5.5,
-                10.1,
-                15.1,
-                24.6,
-                32.5,
-                42.2,
-                43.4,
-                50.9,
-                56.7,
-                68.2
-              ]
-            }
-          }
-        },
-        {
           "player_id": "00-0036945",
           "player_name": "J.Fields",
           "recent_team": "KC",
@@ -408658,7 +407918,7 @@
           "recent_team": "TB",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 1944,
+          "depth_slot": 1943,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -409904,7 +409164,7 @@
           "recent_team": "CAR",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 314,
+          "depth_slot": 313,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -411262,7 +410522,7 @@
           "recent_team": "JAX",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 975,
+          "depth_slot": 976,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -413988,7 +413248,7 @@
           "recent_team": "TEN",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 2000,
+          "depth_slot": 1999,
           "recent_avg": {
             "games": 2,
             "passing_yards": 0.0,
@@ -414502,7 +413762,7 @@
           "recent_team": "NYG",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 1563,
+          "depth_slot": 1564,
           "recent_avg": {
             "games": 4,
             "passing_yards": 0.0,
@@ -414572,7 +413832,7 @@
           "recent_team": "JAX",
           "position": "RB",
           "is_starter": false,
-          "depth_slot": 976,
+          "depth_slot": 977,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -415591,7 +414851,7 @@
           "recent_team": "HOU",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 836,
+          "depth_slot": 835,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -415731,7 +414991,7 @@
           "recent_team": "CIN",
           "position": "QB",
           "is_starter": false,
-          "depth_slot": 445,
+          "depth_slot": 444,
           "recent_avg": {
             "games": 2,
             "passing_yards": 17.5,
@@ -416524,76 +415784,6 @@
           }
         },
         {
-          "player_id": "00-0032208",
-          "player_name": "P.Dorsett",
-          "recent_team": "ARI",
-          "position": "WR",
-          "is_starter": false,
-          "depth_slot": 59,
-          "recent_avg": {
-            "games": 1,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 0.0,
-            "carries": 0.0,
-            "receptions": 0.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.09763983637094498,
-          "receiving_yards": 16.925949096679688,
-          "receptions": 1.485679092462871,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.485679092462871,
-          "receptions_p_over": 0.425878070953437,
-          "receptions_p_under": 0.574121929046563,
-          "receptions_prob": 0.574121929046563,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.0,
-                5.9,
-                9.2,
-                13.7,
-                20.3,
-                29.5,
-                47.4,
-                56.5,
-                57.7,
-                61.0,
-                72.2,
-                88.9
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.728,
-                "1.5": 0.426,
-                "2.5": 0.204,
-                "3.5": 0.084,
-                "4.5": 0.03,
-                "5.5": 0.01,
-                "6.5": 0.003,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0032268",
           "player_name": "M.Mariota",
           "recent_team": "WAS",
@@ -417145,8 +416335,8 @@
           "player_name": "T.Higbee",
           "recent_team": "LA",
           "position": "TE",
-          "is_starter": true,
-          "depth_slot": 1097,
+          "is_starter": false,
+          "depth_slot": 1104,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -417630,76 +416820,6 @@
           }
         },
         {
-          "player_id": "00-0033589",
-          "player_name": "D.Moore",
-          "recent_team": "CAR",
-          "position": "WR",
-          "is_starter": false,
-          "depth_slot": 297,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 5.4,
-            "carries": 0.0,
-            "receptions": 0.2,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.02693408913910389,
-          "receiving_yards": 15.709019660949707,
-          "receptions": 1.361583212326732,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.361583212326732,
-          "receptions_p_over": 0.39023460381990804,
-          "receptions_p_under": 0.6097653961800918,
-          "receptions_prob": 0.6097653961800918,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.8,
-                3.8,
-                8.3,
-                11.0,
-                16.1,
-                20.1,
-                31.2,
-                42.6,
-                51.5,
-                56.5,
-                70.2,
-                84.0
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.668,
-                "1.5": 0.39,
-                "2.5": 0.186,
-                "3.5": 0.076,
-                "4.5": 0.028,
-                "5.5": 0.009,
-                "6.5": 0.003,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0033699",
           "player_name": "A.Ekeler",
           "recent_team": "WAS",
@@ -418145,7 +417265,7 @@
           "recent_team": "TB",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1933,
+          "depth_slot": 1944,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -418414,76 +417534,6 @@
                 "8.5": 0.005,
                 "9.5": 0.002,
                 "10.5": 0.001,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
-          "player_id": "00-0034418",
-          "player_name": "C.Wilson",
-          "recent_team": "DET",
-          "position": "WR",
-          "is_starter": false,
-          "depth_slot": 714,
-          "recent_avg": {
-            "games": 1,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 0.0,
-            "carries": 0.0,
-            "receptions": 0.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.0038121426478028297,
-          "receiving_yards": 15.937164306640625,
-          "receptions": 1.4281048046496845,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.4281048046496845,
-          "receptions_p_over": 0.4077703985810893,
-          "receptions_p_under": 0.5922296014189106,
-          "receptions_prob": 0.5922296014189106,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.4,
-                7.0,
-                10.4,
-                15.0,
-                22.4,
-                34.0,
-                49.3,
-                66.2,
-                69.1,
-                76.0,
-                84.2,
-                100.3
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.724,
-                "1.5": 0.408,
-                "2.5": 0.186,
-                "3.5": 0.073,
-                "4.5": 0.025,
-                "5.5": 0.008,
-                "6.5": 0.002,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
                 "11.5": 0.0
               }
             }
@@ -418779,7 +417829,7 @@
           "recent_team": "TEN",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 2001,
+          "depth_slot": 2000,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -419576,7 +418626,7 @@
           "recent_team": "CIN",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 446,
+          "depth_slot": 445,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -419716,7 +418766,7 @@
           "recent_team": "NO",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 1487,
+          "depth_slot": 1486,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -420245,8 +419295,8 @@
           "player_name": "C.Parkinson",
           "recent_team": "LA",
           "position": "TE",
-          "is_starter": false,
-          "depth_slot": 1103,
+          "is_starter": true,
+          "depth_slot": 1097,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -420995,7 +420045,7 @@
           "recent_team": "WAS",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 2064,
+          "depth_slot": 2068,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -422044,7 +421094,7 @@
           "recent_team": "LA",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1105,
+          "depth_slot": 1099,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -423984,121 +423034,6 @@
           }
         },
         {
-          "player_id": "00-0037410",
-          "player_name": "J.Corbin",
-          "recent_team": "DAL",
-          "position": "RB",
-          "is_starter": false,
-          "depth_slot": 575,
-          "recent_avg": {
-            "games": 3,
-            "passing_yards": 0.0,
-            "rushing_yards": 17.7,
-            "receiving_yards": 1.7,
-            "carries": 3.7,
-            "receptions": 0.3,
-            "qb_rushing_yards": 17.7
-          },
-          "anytime_td_prob": 0.1325305551290512,
-          "rushing_yards": 25.72441291809082,
-          "carries": 5.346314430236816,
-          "line_check": {
-            "yardage": {
-              "rushing_yards": [
-                -2.7,
-                -0.8,
-                -0.6,
-                0.0,
-                0.0,
-                0.2,
-                2.3,
-                6.1,
-                9.3,
-                13.5,
-                20.9,
-                28.3,
-                40.4,
-                58.8,
-                70.6,
-                73.4,
-                77.0,
-                79.8,
-                107.8
-              ]
-            }
-          }
-        },
-        {
-          "player_id": "00-0037487",
-          "player_name": "D.Thompkins",
-          "recent_team": "LV",
-          "position": "WR",
-          "is_starter": false,
-          "depth_slot": 1218,
-          "recent_avg": {
-            "games": 3,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 10.3,
-            "carries": 0.0,
-            "receptions": 1.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.09506501257419586,
-          "receiving_yards": 17.81754493713379,
-          "receptions": 1.3744721450248722,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.3744721450248722,
-          "receptions_p_over": 0.3922133988327372,
-          "receptions_p_under": 0.6077866011672629,
-          "receptions_prob": 0.6077866011672629,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                4.6,
-                6.5,
-                8.8,
-                11.9,
-                16.1,
-                21.8,
-                31.4,
-                42.1,
-                50.2,
-                54.8,
-                65.1,
-                81.0
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.7,
-                "1.5": 0.392,
-                "2.5": 0.178,
-                "3.5": 0.069,
-                "4.5": 0.024,
-                "5.5": 0.008,
-                "6.5": 0.002,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0037524",
           "player_name": "T.Martin",
           "recent_team": "DET",
@@ -425243,7 +424178,7 @@
           "recent_team": "LA",
           "position": "RB",
           "is_starter": false,
-          "depth_slot": 1104,
+          "depth_slot": 1105,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -425278,51 +424213,6 @@
                 102.1,
                 110.0,
                 120.8
-              ]
-            }
-          }
-        },
-        {
-          "player_id": "00-0038040",
-          "player_name": "Z.White",
-          "recent_team": "NO",
-          "position": "RB",
-          "is_starter": false,
-          "depth_slot": 1470,
-          "recent_avg": {
-            "games": 2,
-            "passing_yards": 0.0,
-            "rushing_yards": 2.5,
-            "receiving_yards": 0.0,
-            "carries": 0.5,
-            "receptions": 0.0,
-            "qb_rushing_yards": 2.5
-          },
-          "anytime_td_prob": 0.017426302656531334,
-          "rushing_yards": 11.816832542419434,
-          "carries": 2.023993730545044,
-          "line_check": {
-            "yardage": {
-              "rushing_yards": [
-                -3.0,
-                -1.7,
-                -1.0,
-                -0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.3,
-                5.8,
-                10.2,
-                13.9,
-                20.8,
-                27.0,
-                42.0,
-                66.1,
-                67.6,
-                77.2,
-                98.4,
-                109.6
               ]
             }
           }
@@ -425473,7 +424363,7 @@
           "recent_team": "CAR",
           "position": "QB",
           "is_starter": false,
-          "depth_slot": 313,
+          "depth_slot": 312,
           "recent_avg": {
             "games": 4,
             "passing_yards": 16.0,
@@ -427010,7 +425900,7 @@
           "recent_team": "CIN",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 450,
+          "depth_slot": 446,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -427305,76 +426195,6 @@
           }
         },
         {
-          "player_id": "00-0038740",
-          "player_name": "J.Moreno-Cropper",
-          "recent_team": "NO",
-          "position": "WR",
-          "is_starter": false,
-          "depth_slot": 1466,
-          "recent_avg": {
-            "games": 3,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 0.0,
-            "carries": 0.0,
-            "receptions": 0.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.0038121426478028297,
-          "receiving_yards": 15.937164306640625,
-          "receptions": 1.4281048046496845,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.4281048046496845,
-          "receptions_p_over": 0.4077703985810893,
-          "receptions_p_under": 0.5922296014189106,
-          "receptions_prob": 0.5922296014189106,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.4,
-                7.0,
-                10.4,
-                15.0,
-                22.4,
-                34.0,
-                49.3,
-                66.2,
-                69.1,
-                76.0,
-                84.2,
-                100.3
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.724,
-                "1.5": 0.408,
-                "2.5": 0.186,
-                "3.5": 0.073,
-                "4.5": 0.025,
-                "5.5": 0.008,
-                "6.5": 0.002,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0038797",
           "player_name": "E.Wilson",
           "recent_team": "SEA",
@@ -427425,7 +426245,7 @@
           "recent_team": "CAR",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 316,
+          "depth_slot": 321,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -427725,7 +426545,7 @@
           "recent_team": "NYG",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1564,
+          "depth_slot": 1563,
           "recent_avg": {
             "games": 4,
             "passing_yards": 0.0,
@@ -428235,7 +427055,7 @@
           "recent_team": "TB",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 1942,
+          "depth_slot": 1938,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -428967,7 +427787,7 @@
           "recent_team": "CAR",
           "position": "RB",
           "is_starter": false,
-          "depth_slot": 315,
+          "depth_slot": 314,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -429127,7 +427947,7 @@
           "recent_team": "NO",
           "position": "QB",
           "is_starter": false,
-          "depth_slot": 1486,
+          "depth_slot": 1485,
           "recent_avg": {
             "games": 4,
             "passing_yards": 170.5,
@@ -429315,51 +428135,6 @@
           }
         },
         {
-          "player_id": "00-0039405",
-          "player_name": "J.Jordan",
-          "recent_team": "HOU",
-          "position": "RB",
-          "is_starter": false,
-          "depth_slot": 837,
-          "recent_avg": {
-            "games": 3,
-            "passing_yards": 0.0,
-            "rushing_yards": 26.3,
-            "receiving_yards": 5.7,
-            "carries": 7.7,
-            "receptions": 1.7,
-            "qb_rushing_yards": 26.3
-          },
-          "anytime_td_prob": 0.2190665304660797,
-          "rushing_yards": 31.344694137573242,
-          "carries": 7.679421901702881,
-          "line_check": {
-            "yardage": {
-              "rushing_yards": [
-                -2.0,
-                -0.8,
-                -0.0,
-                -0.0,
-                -0.0,
-                1.8,
-                5.9,
-                10.8,
-                14.8,
-                19.7,
-                25.4,
-                32.5,
-                47.1,
-                72.0,
-                88.6,
-                95.0,
-                100.8,
-                104.8,
-                115.5
-              ]
-            }
-          }
-        },
-        {
           "player_id": "00-0039407",
           "player_name": "D.Laube",
           "recent_team": "LV",
@@ -429480,7 +428255,7 @@
           "recent_team": "NO",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1488,
+          "depth_slot": 1487,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -429899,51 +428674,6 @@
           }
         },
         {
-          "player_id": "00-0039652",
-          "player_name": "J.Small",
-          "recent_team": "DET",
-          "position": "RB",
-          "is_starter": false,
-          "depth_slot": 713,
-          "recent_avg": {
-            "games": 2,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 0.0,
-            "carries": 0.0,
-            "receptions": 0.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.0038121426478028297,
-          "rushing_yards": 10.205109596252441,
-          "carries": 1.7978488206863403,
-          "line_check": {
-            "yardage": {
-              "rushing_yards": [
-                -3.1,
-                -2.0,
-                -1.0,
-                -0.0,
-                0.0,
-                0.0,
-                2.0,
-                4.0,
-                7.0,
-                10.5,
-                15.5,
-                23.1,
-                34.4,
-                47.1,
-                67.4,
-                70.4,
-                79.4,
-                99.1,
-                110.1
-              ]
-            }
-          }
-        },
-        {
           "player_id": "00-0039732",
           "player_name": "B.Nix",
           "recent_team": "DEN",
@@ -430068,7 +428798,7 @@
           "recent_team": "PIT",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1751,
+          "depth_slot": 1750,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -430413,7 +429143,7 @@
           "recent_team": "HOU",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 838,
+          "depth_slot": 837,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -430483,7 +429213,7 @@
           "recent_team": "TB",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1943,
+          "depth_slot": 1939,
           "recent_avg": {
             "games": 4,
             "passing_yards": 0.0,
@@ -430783,7 +429513,7 @@
           "recent_team": "JAX",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 977,
+          "depth_slot": 972,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -432305,7 +431035,7 @@
           "recent_team": "CAR",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 321,
+          "depth_slot": 320,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -435212,7 +433942,7 @@
           "recent_team": "TB",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1939,
+          "depth_slot": 1933,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -435471,7 +434201,7 @@
           "recent_team": "CIN",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 447,
+          "depth_slot": 449,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -435611,7 +434341,7 @@
           "recent_team": "TB",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 1938,
+          "depth_slot": 1942,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -435796,7 +434526,7 @@
           "recent_team": "CIN",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 449,
+          "depth_slot": 448,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -436051,7 +434781,7 @@
           "recent_team": "WAS",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 2068,
+          "depth_slot": 2064,
           "recent_avg": {
             "games": 2,
             "passing_yards": 0.0,
@@ -436191,7 +434921,7 @@
           "recent_team": "LA",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1110,
+          "depth_slot": 1106,
           "recent_avg": {
             "games": 4,
             "passing_yards": 0.0,
@@ -436586,7 +435316,7 @@
           "recent_team": "LA",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 1109,
+          "depth_slot": 1110,
           "recent_avg": {
             "games": 3,
             "passing_yards": 0.0,
@@ -437240,6 +435970,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0032208",
+          "player_name": "Phillip Dorsett II",
+          "recent_team": "ARI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "ESPN roster: practice squad"
+        },
+        {
           "player_id": "00-0033217",
           "player_name": "Mo Alie-Cox",
           "recent_team": "IND",
@@ -437267,6 +436006,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0033589",
+          "player_name": "David Moore",
+          "recent_team": "CAR",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "ESPN roster: practice squad"
+        },
+        {
           "player_id": "00-0033891",
           "player_name": "Zay Jones",
           "recent_team": "ARI",
@@ -437288,6 +436036,15 @@
           "player_id": "00-0034386",
           "player_name": "Justin Watson",
           "recent_team": "KC",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "ESPN roster: practice squad"
+        },
+        {
+          "player_id": "00-0034418",
+          "player_name": "Cedrick Wilson Jr.",
+          "recent_team": "DET",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 17,
@@ -437366,6 +436123,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0035406",
+          "player_name": "Lil'Jordan Humphrey",
+          "recent_team": "DEN",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "ESPN roster: practice squad"
+        },
+        {
           "player_id": "00-0035544",
           "player_name": "Tom Kennedy",
           "recent_team": "DET",
@@ -437436,6 +436202,15 @@
           "report_season": 2026,
           "report_week": 17,
           "source": "ESPN roster: Injured Reserve"
+        },
+        {
+          "player_id": "00-0035710",
+          "player_name": "Daniel Jones",
+          "recent_team": "ATL",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "ESPN roster: practice squad"
         },
         {
           "player_id": "00-0035993",
@@ -437591,6 +436366,24 @@
           "source": "ESPN roster: practice squad"
         },
         {
+          "player_id": "00-0037410",
+          "player_name": "Jashaun Corbin",
+          "recent_team": "DAL",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "ESPN roster: practice squad"
+        },
+        {
+          "player_id": "00-0037487",
+          "player_name": "Deven Thompkins",
+          "recent_team": "LV",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "ESPN roster: practice squad"
+        },
+        {
           "player_id": "00-0037664",
           "player_name": "Alec Pierce",
           "recent_team": "IND",
@@ -437598,6 +436391,15 @@
           "report_season": 2026,
           "report_week": 17,
           "source": "ESPN roster: Injured Reserve"
+        },
+        {
+          "player_id": "00-0038040",
+          "player_name": "Zamir White",
+          "recent_team": "NO",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "ESPN roster: practice squad"
         },
         {
           "player_id": "00-0038098",
@@ -437708,6 +436510,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0038740",
+          "player_name": "Jalen Moreno-Cropper",
+          "recent_team": "NO",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "ESPN roster: practice squad"
+        },
+        {
           "player_id": "00-0038794",
           "player_name": "Jaleel McLaughlin",
           "recent_team": "LAC",
@@ -437816,6 +436627,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0039405",
+          "player_name": "Jawhar Jordan",
+          "recent_team": "HOU",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "ESPN roster: practice squad"
+        },
+        {
           "player_id": "00-0039471",
           "player_name": "Frank Gore Jr.",
           "recent_team": "BUF",
@@ -437841,6 +436661,15 @@
           "report_season": 2026,
           "report_week": 17,
           "source": "ESPN roster: Injured Reserve"
+        },
+        {
+          "player_id": "00-0039652",
+          "player_name": "Jabari Small",
+          "recent_team": "DET",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "ESPN roster: practice squad"
         },
         {
           "player_id": "00-0039703",
@@ -439755,7 +438584,7 @@
           "recent_team": "LA",
           "position": "QB",
           "is_starter": false,
-          "depth_slot": 1102,
+          "depth_slot": 1103,
           "recent_avg": {
             "games": 1,
             "passing_yards": 13.0,
@@ -440313,76 +439142,6 @@
           }
         },
         {
-          "player_id": "00-0035406",
-          "player_name": "L.Humphrey",
-          "recent_team": "DEN",
-          "position": "WR",
-          "is_starter": false,
-          "depth_slot": 643,
-          "recent_avg": {
-            "games": 4,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 5.8,
-            "carries": 0.0,
-            "receptions": 0.8,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.09056630730628967,
-          "receiving_yards": 17.059513092041016,
-          "receptions": 1.4614831665241037,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.4614831665241037,
-          "receptions_p_over": 0.4184471749260863,
-          "receptions_p_under": 0.5815528250739137,
-          "receptions_prob": 0.5815528250739137,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.0,
-                6.0,
-                8.8,
-                11.5,
-                15.4,
-                20.6,
-                34.2,
-                43.4,
-                47.7,
-                54.3,
-                65.5,
-                80.8
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.725,
-                "1.5": 0.418,
-                "2.5": 0.197,
-                "3.5": 0.079,
-                "4.5": 0.028,
-                "5.5": 0.009,
-                "6.5": 0.003,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0037755",
           "player_name": "J.Woods",
           "recent_team": "NYJ",
@@ -440598,7 +439357,7 @@
           "recent_team": "HOU",
           "position": "QB",
           "is_starter": false,
-          "depth_slot": 835,
+          "depth_slot": 834,
           "recent_avg": {
             "games": 1,
             "passing_yards": 7.0,
@@ -441436,80 +440195,6 @@
           }
         },
         {
-          "player_id": "00-0035710",
-          "player_name": "D.Jones",
-          "recent_team": "ATL",
-          "position": "QB",
-          "is_starter": false,
-          "depth_slot": 124,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 136.8,
-            "rushing_yards": 8.6,
-            "receiving_yards": 0.0,
-            "carries": 3.4,
-            "receptions": 0.0,
-            "qb_rushing_yards": 8.6
-          },
-          "anytime_td_prob": 0.09394844621419907,
-          "passing_yards": 180.78128051757812,
-          "qb_rushing_yards": 5.488086700439453,
-          "passing_td_line": 0.5,
-          "passing_td_line_source": "model_line",
-          "passing_td_side": "over",
-          "passing_td_mu": 0.8094678404995936,
-          "passing_td_over_prob": 0.5549051353291025,
-          "passing_td_under_prob": 0.44509486467089754,
-          "passing_td_prob": 0.5549051353291025,
-          "passing_td_distribution": "poisson",
-          "line_check": {
-            "yardage": {
-              "passing_yards": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                1.7,
-                28.1,
-                118.4,
-                160.9,
-                179.3,
-                205.6,
-                231.6,
-                264.3,
-                288.5,
-                314.7,
-                319.0,
-                326.5,
-                326.5,
-                355.1
-              ],
-              "qb_rushing_yards": [
-                -3.8,
-                -3.4,
-                -2.5,
-                -2.0,
-                -1.9,
-                -1.0,
-                -0.1,
-                1.8,
-                3.1,
-                5.5,
-                10.1,
-                15.1,
-                24.6,
-                32.5,
-                42.2,
-                43.4,
-                50.9,
-                56.7,
-                68.2
-              ]
-            }
-          }
-        },
-        {
           "player_id": "00-0036945",
           "player_name": "J.Fields",
           "recent_team": "KC",
@@ -441659,7 +440344,7 @@
           "recent_team": "TB",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 1944,
+          "depth_slot": 1943,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -442905,7 +441590,7 @@
           "recent_team": "CAR",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 314,
+          "depth_slot": 313,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -444263,7 +442948,7 @@
           "recent_team": "JAX",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 975,
+          "depth_slot": 976,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -446989,7 +445674,7 @@
           "recent_team": "TEN",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 2000,
+          "depth_slot": 1999,
           "recent_avg": {
             "games": 2,
             "passing_yards": 0.0,
@@ -447503,7 +446188,7 @@
           "recent_team": "NYG",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 1563,
+          "depth_slot": 1564,
           "recent_avg": {
             "games": 4,
             "passing_yards": 0.0,
@@ -447573,7 +446258,7 @@
           "recent_team": "JAX",
           "position": "RB",
           "is_starter": false,
-          "depth_slot": 976,
+          "depth_slot": 977,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -448592,7 +447277,7 @@
           "recent_team": "HOU",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 836,
+          "depth_slot": 835,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -448732,7 +447417,7 @@
           "recent_team": "CIN",
           "position": "QB",
           "is_starter": false,
-          "depth_slot": 445,
+          "depth_slot": 444,
           "recent_avg": {
             "games": 2,
             "passing_yards": 17.5,
@@ -449525,76 +448210,6 @@
           }
         },
         {
-          "player_id": "00-0032208",
-          "player_name": "P.Dorsett",
-          "recent_team": "ARI",
-          "position": "WR",
-          "is_starter": false,
-          "depth_slot": 59,
-          "recent_avg": {
-            "games": 1,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 0.0,
-            "carries": 0.0,
-            "receptions": 0.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.09763983637094498,
-          "receiving_yards": 16.925949096679688,
-          "receptions": 1.485679092462871,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.485679092462871,
-          "receptions_p_over": 0.425878070953437,
-          "receptions_p_under": 0.574121929046563,
-          "receptions_prob": 0.574121929046563,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.0,
-                5.9,
-                9.2,
-                13.7,
-                20.3,
-                29.5,
-                47.4,
-                56.5,
-                57.7,
-                61.0,
-                72.2,
-                88.9
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.728,
-                "1.5": 0.426,
-                "2.5": 0.204,
-                "3.5": 0.084,
-                "4.5": 0.03,
-                "5.5": 0.01,
-                "6.5": 0.003,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0032268",
           "player_name": "M.Mariota",
           "recent_team": "WAS",
@@ -450146,8 +448761,8 @@
           "player_name": "T.Higbee",
           "recent_team": "LA",
           "position": "TE",
-          "is_starter": true,
-          "depth_slot": 1097,
+          "is_starter": false,
+          "depth_slot": 1104,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -450631,76 +449246,6 @@
           }
         },
         {
-          "player_id": "00-0033589",
-          "player_name": "D.Moore",
-          "recent_team": "CAR",
-          "position": "WR",
-          "is_starter": false,
-          "depth_slot": 297,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 5.4,
-            "carries": 0.0,
-            "receptions": 0.2,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.02693408913910389,
-          "receiving_yards": 15.709019660949707,
-          "receptions": 1.361583212326732,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.361583212326732,
-          "receptions_p_over": 0.39023460381990804,
-          "receptions_p_under": 0.6097653961800918,
-          "receptions_prob": 0.6097653961800918,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.8,
-                3.8,
-                8.3,
-                11.0,
-                16.1,
-                20.1,
-                31.2,
-                42.6,
-                51.5,
-                56.5,
-                70.2,
-                84.0
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.668,
-                "1.5": 0.39,
-                "2.5": 0.186,
-                "3.5": 0.076,
-                "4.5": 0.028,
-                "5.5": 0.009,
-                "6.5": 0.003,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0033699",
           "player_name": "A.Ekeler",
           "recent_team": "WAS",
@@ -451146,7 +449691,7 @@
           "recent_team": "TB",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1933,
+          "depth_slot": 1944,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -451415,76 +449960,6 @@
                 "8.5": 0.005,
                 "9.5": 0.002,
                 "10.5": 0.001,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
-          "player_id": "00-0034418",
-          "player_name": "C.Wilson",
-          "recent_team": "DET",
-          "position": "WR",
-          "is_starter": false,
-          "depth_slot": 714,
-          "recent_avg": {
-            "games": 1,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 0.0,
-            "carries": 0.0,
-            "receptions": 0.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.0038121426478028297,
-          "receiving_yards": 15.937164306640625,
-          "receptions": 1.4281048046496845,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.4281048046496845,
-          "receptions_p_over": 0.4077703985810893,
-          "receptions_p_under": 0.5922296014189106,
-          "receptions_prob": 0.5922296014189106,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.4,
-                7.0,
-                10.4,
-                15.0,
-                22.4,
-                34.0,
-                49.3,
-                66.2,
-                69.1,
-                76.0,
-                84.2,
-                100.3
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.724,
-                "1.5": 0.408,
-                "2.5": 0.186,
-                "3.5": 0.073,
-                "4.5": 0.025,
-                "5.5": 0.008,
-                "6.5": 0.002,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
                 "11.5": 0.0
               }
             }
@@ -451780,7 +450255,7 @@
           "recent_team": "TEN",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 2001,
+          "depth_slot": 2000,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -452577,7 +451052,7 @@
           "recent_team": "CIN",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 446,
+          "depth_slot": 445,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -452717,7 +451192,7 @@
           "recent_team": "NO",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 1487,
+          "depth_slot": 1486,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -453246,8 +451721,8 @@
           "player_name": "C.Parkinson",
           "recent_team": "LA",
           "position": "TE",
-          "is_starter": false,
-          "depth_slot": 1103,
+          "is_starter": true,
+          "depth_slot": 1097,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -453996,7 +452471,7 @@
           "recent_team": "WAS",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 2064,
+          "depth_slot": 2068,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -455045,7 +453520,7 @@
           "recent_team": "LA",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1105,
+          "depth_slot": 1099,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -456985,121 +455460,6 @@
           }
         },
         {
-          "player_id": "00-0037410",
-          "player_name": "J.Corbin",
-          "recent_team": "DAL",
-          "position": "RB",
-          "is_starter": false,
-          "depth_slot": 575,
-          "recent_avg": {
-            "games": 3,
-            "passing_yards": 0.0,
-            "rushing_yards": 17.7,
-            "receiving_yards": 1.7,
-            "carries": 3.7,
-            "receptions": 0.3,
-            "qb_rushing_yards": 17.7
-          },
-          "anytime_td_prob": 0.1325305551290512,
-          "rushing_yards": 25.72441291809082,
-          "carries": 5.346314430236816,
-          "line_check": {
-            "yardage": {
-              "rushing_yards": [
-                -2.7,
-                -0.8,
-                -0.6,
-                0.0,
-                0.0,
-                0.2,
-                2.3,
-                6.1,
-                9.3,
-                13.5,
-                20.9,
-                28.3,
-                40.4,
-                58.8,
-                70.6,
-                73.4,
-                77.0,
-                79.8,
-                107.8
-              ]
-            }
-          }
-        },
-        {
-          "player_id": "00-0037487",
-          "player_name": "D.Thompkins",
-          "recent_team": "LV",
-          "position": "WR",
-          "is_starter": false,
-          "depth_slot": 1218,
-          "recent_avg": {
-            "games": 3,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 10.3,
-            "carries": 0.0,
-            "receptions": 1.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.09506501257419586,
-          "receiving_yards": 17.81754493713379,
-          "receptions": 1.3744721450248722,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.3744721450248722,
-          "receptions_p_over": 0.3922133988327372,
-          "receptions_p_under": 0.6077866011672629,
-          "receptions_prob": 0.6077866011672629,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                4.6,
-                6.5,
-                8.8,
-                11.9,
-                16.1,
-                21.8,
-                31.4,
-                42.1,
-                50.2,
-                54.8,
-                65.1,
-                81.0
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.7,
-                "1.5": 0.392,
-                "2.5": 0.178,
-                "3.5": 0.069,
-                "4.5": 0.024,
-                "5.5": 0.008,
-                "6.5": 0.002,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0037524",
           "player_name": "T.Martin",
           "recent_team": "DET",
@@ -458244,7 +456604,7 @@
           "recent_team": "LA",
           "position": "RB",
           "is_starter": false,
-          "depth_slot": 1104,
+          "depth_slot": 1105,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -458279,51 +456639,6 @@
                 102.1,
                 110.0,
                 120.8
-              ]
-            }
-          }
-        },
-        {
-          "player_id": "00-0038040",
-          "player_name": "Z.White",
-          "recent_team": "NO",
-          "position": "RB",
-          "is_starter": false,
-          "depth_slot": 1470,
-          "recent_avg": {
-            "games": 2,
-            "passing_yards": 0.0,
-            "rushing_yards": 2.5,
-            "receiving_yards": 0.0,
-            "carries": 0.5,
-            "receptions": 0.0,
-            "qb_rushing_yards": 2.5
-          },
-          "anytime_td_prob": 0.017426302656531334,
-          "rushing_yards": 11.816832542419434,
-          "carries": 2.023993730545044,
-          "line_check": {
-            "yardage": {
-              "rushing_yards": [
-                -3.0,
-                -1.7,
-                -1.0,
-                -0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.3,
-                5.8,
-                10.2,
-                13.9,
-                20.8,
-                27.0,
-                42.0,
-                66.1,
-                67.6,
-                77.2,
-                98.4,
-                109.6
               ]
             }
           }
@@ -458474,7 +456789,7 @@
           "recent_team": "CAR",
           "position": "QB",
           "is_starter": false,
-          "depth_slot": 313,
+          "depth_slot": 312,
           "recent_avg": {
             "games": 4,
             "passing_yards": 16.0,
@@ -460011,7 +458326,7 @@
           "recent_team": "CIN",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 450,
+          "depth_slot": 446,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -460306,76 +458621,6 @@
           }
         },
         {
-          "player_id": "00-0038740",
-          "player_name": "J.Moreno-Cropper",
-          "recent_team": "NO",
-          "position": "WR",
-          "is_starter": false,
-          "depth_slot": 1466,
-          "recent_avg": {
-            "games": 3,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 0.0,
-            "carries": 0.0,
-            "receptions": 0.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.0038121426478028297,
-          "receiving_yards": 15.937164306640625,
-          "receptions": 1.4281048046496845,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.4281048046496845,
-          "receptions_p_over": 0.4077703985810893,
-          "receptions_p_under": 0.5922296014189106,
-          "receptions_prob": 0.5922296014189106,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.4,
-                7.0,
-                10.4,
-                15.0,
-                22.4,
-                34.0,
-                49.3,
-                66.2,
-                69.1,
-                76.0,
-                84.2,
-                100.3
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.724,
-                "1.5": 0.408,
-                "2.5": 0.186,
-                "3.5": 0.073,
-                "4.5": 0.025,
-                "5.5": 0.008,
-                "6.5": 0.002,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0038797",
           "player_name": "E.Wilson",
           "recent_team": "SEA",
@@ -460426,7 +458671,7 @@
           "recent_team": "CAR",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 316,
+          "depth_slot": 321,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -460726,7 +458971,7 @@
           "recent_team": "NYG",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1564,
+          "depth_slot": 1563,
           "recent_avg": {
             "games": 4,
             "passing_yards": 0.0,
@@ -461236,7 +459481,7 @@
           "recent_team": "TB",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 1942,
+          "depth_slot": 1938,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -461968,7 +460213,7 @@
           "recent_team": "CAR",
           "position": "RB",
           "is_starter": false,
-          "depth_slot": 315,
+          "depth_slot": 314,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -462128,7 +460373,7 @@
           "recent_team": "NO",
           "position": "QB",
           "is_starter": false,
-          "depth_slot": 1486,
+          "depth_slot": 1485,
           "recent_avg": {
             "games": 4,
             "passing_yards": 170.5,
@@ -462316,51 +460561,6 @@
           }
         },
         {
-          "player_id": "00-0039405",
-          "player_name": "J.Jordan",
-          "recent_team": "HOU",
-          "position": "RB",
-          "is_starter": false,
-          "depth_slot": 837,
-          "recent_avg": {
-            "games": 3,
-            "passing_yards": 0.0,
-            "rushing_yards": 26.3,
-            "receiving_yards": 5.7,
-            "carries": 7.7,
-            "receptions": 1.7,
-            "qb_rushing_yards": 26.3
-          },
-          "anytime_td_prob": 0.2190665304660797,
-          "rushing_yards": 31.344694137573242,
-          "carries": 7.679421901702881,
-          "line_check": {
-            "yardage": {
-              "rushing_yards": [
-                -2.0,
-                -0.8,
-                -0.0,
-                -0.0,
-                -0.0,
-                1.8,
-                5.9,
-                10.8,
-                14.8,
-                19.7,
-                25.4,
-                32.5,
-                47.1,
-                72.0,
-                88.6,
-                95.0,
-                100.8,
-                104.8,
-                115.5
-              ]
-            }
-          }
-        },
-        {
           "player_id": "00-0039407",
           "player_name": "D.Laube",
           "recent_team": "LV",
@@ -462481,7 +460681,7 @@
           "recent_team": "NO",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1488,
+          "depth_slot": 1487,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -462900,51 +461100,6 @@
           }
         },
         {
-          "player_id": "00-0039652",
-          "player_name": "J.Small",
-          "recent_team": "DET",
-          "position": "RB",
-          "is_starter": false,
-          "depth_slot": 713,
-          "recent_avg": {
-            "games": 2,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 0.0,
-            "carries": 0.0,
-            "receptions": 0.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.0038121426478028297,
-          "rushing_yards": 10.205109596252441,
-          "carries": 1.7978488206863403,
-          "line_check": {
-            "yardage": {
-              "rushing_yards": [
-                -3.1,
-                -2.0,
-                -1.0,
-                -0.0,
-                0.0,
-                0.0,
-                2.0,
-                4.0,
-                7.0,
-                10.5,
-                15.5,
-                23.1,
-                34.4,
-                47.1,
-                67.4,
-                70.4,
-                79.4,
-                99.1,
-                110.1
-              ]
-            }
-          }
-        },
-        {
           "player_id": "00-0039732",
           "player_name": "B.Nix",
           "recent_team": "DEN",
@@ -463069,7 +461224,7 @@
           "recent_team": "PIT",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1751,
+          "depth_slot": 1750,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -463414,7 +461569,7 @@
           "recent_team": "HOU",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 838,
+          "depth_slot": 837,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -463484,7 +461639,7 @@
           "recent_team": "TB",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1943,
+          "depth_slot": 1939,
           "recent_avg": {
             "games": 4,
             "passing_yards": 0.0,
@@ -463784,7 +461939,7 @@
           "recent_team": "JAX",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 977,
+          "depth_slot": 972,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -465306,7 +463461,7 @@
           "recent_team": "CAR",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 321,
+          "depth_slot": 320,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -468213,7 +466368,7 @@
           "recent_team": "TB",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1939,
+          "depth_slot": 1933,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -468472,7 +466627,7 @@
           "recent_team": "CIN",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 447,
+          "depth_slot": 449,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -468612,7 +466767,7 @@
           "recent_team": "TB",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 1938,
+          "depth_slot": 1942,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -468797,7 +466952,7 @@
           "recent_team": "CIN",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 449,
+          "depth_slot": 448,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -469052,7 +467207,7 @@
           "recent_team": "WAS",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 2068,
+          "depth_slot": 2064,
           "recent_avg": {
             "games": 2,
             "passing_yards": 0.0,
@@ -469192,7 +467347,7 @@
           "recent_team": "LA",
           "position": "WR",
           "is_starter": false,
-          "depth_slot": 1110,
+          "depth_slot": 1106,
           "recent_avg": {
             "games": 4,
             "passing_yards": 0.0,
@@ -469587,7 +467742,7 @@
           "recent_team": "LA",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 1109,
+          "depth_slot": 1110,
           "recent_avg": {
             "games": 3,
             "passing_yards": 0.0,
@@ -470241,6 +468396,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0032208",
+          "player_name": "Phillip Dorsett II",
+          "recent_team": "ARI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "ESPN roster: practice squad"
+        },
+        {
           "player_id": "00-0033217",
           "player_name": "Mo Alie-Cox",
           "recent_team": "IND",
@@ -470268,6 +468432,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0033589",
+          "player_name": "David Moore",
+          "recent_team": "CAR",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "ESPN roster: practice squad"
+        },
+        {
           "player_id": "00-0033891",
           "player_name": "Zay Jones",
           "recent_team": "ARI",
@@ -470289,6 +468462,15 @@
           "player_id": "00-0034386",
           "player_name": "Justin Watson",
           "recent_team": "KC",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "ESPN roster: practice squad"
+        },
+        {
+          "player_id": "00-0034418",
+          "player_name": "Cedrick Wilson Jr.",
+          "recent_team": "DET",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 18,
@@ -470367,6 +468549,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0035406",
+          "player_name": "Lil'Jordan Humphrey",
+          "recent_team": "DEN",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "ESPN roster: practice squad"
+        },
+        {
           "player_id": "00-0035544",
           "player_name": "Tom Kennedy",
           "recent_team": "DET",
@@ -470437,6 +468628,15 @@
           "report_season": 2026,
           "report_week": 18,
           "source": "ESPN roster: Injured Reserve"
+        },
+        {
+          "player_id": "00-0035710",
+          "player_name": "Daniel Jones",
+          "recent_team": "ATL",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "ESPN roster: practice squad"
         },
         {
           "player_id": "00-0035993",
@@ -470592,6 +468792,24 @@
           "source": "ESPN roster: practice squad"
         },
         {
+          "player_id": "00-0037410",
+          "player_name": "Jashaun Corbin",
+          "recent_team": "DAL",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "ESPN roster: practice squad"
+        },
+        {
+          "player_id": "00-0037487",
+          "player_name": "Deven Thompkins",
+          "recent_team": "LV",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "ESPN roster: practice squad"
+        },
+        {
           "player_id": "00-0037664",
           "player_name": "Alec Pierce",
           "recent_team": "IND",
@@ -470599,6 +468817,15 @@
           "report_season": 2026,
           "report_week": 18,
           "source": "ESPN roster: Injured Reserve"
+        },
+        {
+          "player_id": "00-0038040",
+          "player_name": "Zamir White",
+          "recent_team": "NO",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "ESPN roster: practice squad"
         },
         {
           "player_id": "00-0038098",
@@ -470709,6 +468936,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0038740",
+          "player_name": "Jalen Moreno-Cropper",
+          "recent_team": "NO",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "ESPN roster: practice squad"
+        },
+        {
           "player_id": "00-0038794",
           "player_name": "Jaleel McLaughlin",
           "recent_team": "LAC",
@@ -470817,6 +469053,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0039405",
+          "player_name": "Jawhar Jordan",
+          "recent_team": "HOU",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "ESPN roster: practice squad"
+        },
+        {
           "player_id": "00-0039471",
           "player_name": "Frank Gore Jr.",
           "recent_team": "BUF",
@@ -470842,6 +469087,15 @@
           "report_season": 2026,
           "report_week": 18,
           "source": "ESPN roster: Injured Reserve"
+        },
+        {
+          "player_id": "00-0039652",
+          "player_name": "Jabari Small",
+          "recent_team": "DET",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "ESPN roster: practice squad"
         },
         {
           "player_id": "00-0039703",
@@ -472219,7 +470473,7 @@
       "point_diff": -27.0,
       "projected_wins": 6.0,
       "projected_losses": 11.0,
-      "projected_point_diff": -46.0,
+      "projected_point_diff": -44.8,
       "current_division_rank": 3,
       "projected_division_rank": 3,
       "division_rank_delta": 0
@@ -472443,7 +470697,7 @@
       "point_diff": -14.0,
       "projected_wins": 9.3,
       "projected_losses": 7.7,
-      "projected_point_diff": -21.3,
+      "projected_point_diff": -20.1,
       "current_division_rank": 1,
       "projected_division_rank": 1,
       "division_rank_delta": 0
@@ -472459,7 +470713,7 @@
       "point_diff": -20.0,
       "projected_wins": 7.2,
       "projected_losses": 9.8,
-      "projected_point_diff": -31.5,
+      "projected_point_diff": -29.7,
       "current_division_rank": 2,
       "projected_division_rank": 2,
       "division_rank_delta": 0
@@ -472497,22 +470751,6 @@
       "division_rank_delta": 0
     },
     {
-      "team": "DET",
-      "conference": "NFC",
-      "division": "NFC North",
-      "played": 14,
-      "wins": 11,
-      "losses": 3,
-      "ties": 0,
-      "point_diff": 82.0,
-      "projected_wins": 12.8,
-      "projected_losses": 4.2,
-      "projected_point_diff": 92.3,
-      "current_division_rank": 2,
-      "projected_division_rank": 1,
-      "division_rank_delta": 1
-    },
-    {
       "team": "CHI",
       "conference": "NFC",
       "division": "NFC North",
@@ -472521,12 +470759,28 @@
       "losses": 3,
       "ties": 0,
       "point_diff": 87.0,
+      "projected_wins": 12.8,
+      "projected_losses": 4.2,
+      "projected_point_diff": 95.5,
+      "current_division_rank": 1,
+      "projected_division_rank": 1,
+      "division_rank_delta": 0
+    },
+    {
+      "team": "DET",
+      "conference": "NFC",
+      "division": "NFC North",
+      "played": 14,
+      "wins": 11,
+      "losses": 3,
+      "ties": 0,
+      "point_diff": 82.0,
       "projected_wins": 12.7,
       "projected_losses": 4.3,
-      "projected_point_diff": 93.2,
-      "current_division_rank": 1,
+      "projected_point_diff": 90.4,
+      "current_division_rank": 2,
       "projected_division_rank": 2,
-      "division_rank_delta": -1
+      "division_rank_delta": 0
     },
     {
       "team": "MIN",
@@ -472537,9 +470791,9 @@
       "losses": 4,
       "ties": 0,
       "point_diff": 50.0,
-      "projected_wins": 11.9,
-      "projected_losses": 5.1,
-      "projected_point_diff": 62.5,
+      "projected_wins": 11.7,
+      "projected_losses": 5.3,
+      "projected_point_diff": 57.5,
       "current_division_rank": 3,
       "projected_division_rank": 3,
       "division_rank_delta": 0
@@ -472555,7 +470809,7 @@
       "point_diff": 23.0,
       "projected_wins": 9.3,
       "projected_losses": 7.7,
-      "projected_point_diff": 17.5,
+      "projected_point_diff": 17.9,
       "current_division_rank": 4,
       "projected_division_rank": 4,
       "division_rank_delta": 0
@@ -473657,7 +471911,7 @@
         "market_p_a": null
       }
     ],
-    "generated_at": "2026-12-21T15:30:58.161412+00:00",
+    "generated_at": "2026-12-22T00:42:46.901671+00:00",
     "model_version": "ridge@2026-10-23T19:56:11.641748+00:00"
   },
   "power_rankings": {
