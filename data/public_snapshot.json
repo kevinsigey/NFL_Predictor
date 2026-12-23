@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:25:44.089523+00:00",
+  "generated_at": "2026-12-23T01:31:26.846043+00:00",
   "season": 2026,
   "current_week": 15,
   "weeks": {
@@ -399698,9 +399698,9 @@
           "market_home_win_probability": 0.245,
           "conditions": {
             "kind": "rain",
-            "temp_f": 51,
+            "temp_f": 52,
             "wind_mph": 15,
-            "precip_pct": 98,
+            "precip_pct": 99,
             "source": "open-meteo"
           }
         },
@@ -399723,9 +399723,9 @@
           "spread_line": 3.5,
           "total_line": 48.5,
           "stadium": "Soldier Field",
-          "market_home_win_probability": 0.655,
+          "market_home_win_probability": 0.645,
           "conditions": {
-            "kind": "cloudy",
+            "kind": "clear",
             "temp_f": 33,
             "wind_mph": 14,
             "precip_pct": 0,
@@ -399751,11 +399751,11 @@
           "spread_line": -3.0,
           "total_line": 52.5,
           "stadium": "Empower Field at Mile High",
-          "market_home_win_probability": 0.385,
+          "market_home_win_probability": 0.3812,
           "conditions": {
             "kind": "clear",
-            "temp_f": 48,
-            "wind_mph": 6,
+            "temp_f": 46,
+            "wind_mph": 4,
             "precip_pct": 0,
             "source": "open-meteo"
           }
@@ -399779,12 +399779,12 @@
           "spread_line": 3.5,
           "total_line": 40.5,
           "stadium": "Lumen Field",
-          "market_home_win_probability": 0.6515,
+          "market_home_win_probability": 0.635,
           "conditions": {
-            "kind": "cloudy",
+            "kind": "partly",
             "temp_f": 42,
-            "wind_mph": 3,
-            "precip_pct": 14,
+            "wind_mph": 5,
+            "precip_pct": 12,
             "source": "open-meteo"
           }
         },
@@ -399807,7 +399807,7 @@
           "spread_line": -7.0,
           "total_line": 53.5,
           "stadium": "Lucas Oil Stadium",
-          "market_home_win_probability": 0.245,
+          "market_home_win_probability": 0.2374,
           "conditions": {
             "kind": "dome",
             "temp_f": null,
@@ -399835,7 +399835,7 @@
           "spread_line": 7.0,
           "total_line": 42.5,
           "stadium": "U.S. Bank Stadium",
-          "market_home_win_probability": 0.745,
+          "market_home_win_probability": 0.755,
           "conditions": {
             "kind": "dome",
             "temp_f": null,
@@ -399863,7 +399863,7 @@
           "spread_line": -3.0,
           "total_line": 42.5,
           "stadium": "Mercedes-Benz Stadium",
-          "market_home_win_probability": 0.402
+          "market_home_win_probability": 0.4109
         },
         {
           "game_id": "2026_16_CLE_BAL",
@@ -399905,7 +399905,7 @@
           "spread_line": -4.5,
           "total_line": 41.5,
           "stadium": "Hard Rock Stadium",
-          "market_home_win_probability": 0.33
+          "market_home_win_probability": 0.325
         },
         {
           "game_id": "2026_16_ARI_NO",
@@ -399923,10 +399923,10 @@
           "surface": "sportturf",
           "temp": null,
           "wind": null,
-          "spread_line": 6.0,
+          "spread_line": 6.5,
           "total_line": 44.5,
           "stadium": "Caesars Superdome",
-          "market_home_win_probability": 0.7121
+          "market_home_win_probability": 0.7222
         },
         {
           "game_id": "2026_16_NE_NYJ",
@@ -399944,10 +399944,10 @@
           "surface": "fieldturf",
           "temp": null,
           "wind": null,
-          "spread_line": 2.5,
+          "spread_line": 1.5,
           "total_line": 40.5,
           "stadium": "MetLife Stadium",
-          "market_home_win_probability": 0.5871
+          "market_home_win_probability": 0.545
         },
         {
           "game_id": "2026_16_CAR_PIT",
@@ -399968,7 +399968,7 @@
           "spread_line": -3.0,
           "total_line": 42.5,
           "stadium": "Acrisure Stadium",
-          "market_home_win_probability": 0.405
+          "market_home_win_probability": 0.399
         },
         {
           "game_id": "2026_16_TEN_LV",
@@ -400010,7 +400010,7 @@
           "spread_line": -3.0,
           "total_line": 46.5,
           "stadium": "GEHA Field at Arrowhead Stadium",
-          "market_home_win_probability": 0.395
+          "market_home_win_probability": 0.3812
         },
         {
           "game_id": "2026_16_JAX_DAL",
@@ -400031,7 +400031,7 @@
           "spread_line": -3.5,
           "total_line": 54.5,
           "stadium": "AT&T Stadium",
-          "market_home_win_probability": 0.3483
+          "market_home_win_probability": 0.345
         },
         {
           "game_id": "2026_16_NYG_DET",
@@ -400176,8 +400176,8 @@
         "2026_16_ARI_NO": {
           "home_win_prob": 0.6387959764123973,
           "away_win_prob": 0.36120402358760273,
-          "home_cover_prob": 0.45794224101240144,
-          "away_cover_prob": 0.5420577589875986,
+          "home_cover_prob": 0.4427406247114034,
+          "away_cover_prob": 0.5572593752885966,
           "over_prob": 0.5214741152470391,
           "under_prob": 0.4785258847529609,
           "predicted_margin": 4.624933535169288,
@@ -400189,8 +400189,8 @@
         "2026_16_NE_NYJ": {
           "home_win_prob": 0.4206233173227064,
           "away_win_prob": 0.5793766826772936,
-          "home_cover_prob": 0.3474091256305749,
-          "away_cover_prob": 0.6525908743694251,
+          "home_cover_prob": 0.37618551092325725,
+          "away_cover_prob": 0.6238144890767428,
           "over_prob": 0.7373646216511495,
           "under_prob": 0.26263537834885053,
           "predicted_margin": -2.607713399547044,
@@ -401184,76 +401184,6 @@
                 40.0,
                 46.3
               ]
-            }
-          }
-        },
-        {
-          "player_id": "00-0037277",
-          "player_name": "T.Quitoriano",
-          "recent_team": "ARI",
-          "position": "TE",
-          "is_starter": false,
-          "depth_slot": 62,
-          "recent_avg": {
-            "games": 2,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 11.5,
-            "carries": 0.0,
-            "receptions": 1.5,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.10721787065267563,
-          "receiving_yards": 19.547008514404297,
-          "receptions": 1.5649199280465689,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.5649199280465689,
-          "receptions_p_over": 0.4487541606182293,
-          "receptions_p_under": 0.5512458393817707,
-          "receptions_prob": 0.5512458393817707,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.3,
-                4.0,
-                6.7,
-                9.9,
-                13.7,
-                18.4,
-                25.8,
-                38.5,
-                50.1,
-                54.1,
-                55.7,
-                68.2,
-                84.4
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.762,
-                "1.5": 0.449,
-                "2.5": 0.216,
-                "3.5": 0.089,
-                "4.5": 0.033,
-                "5.5": 0.011,
-                "6.5": 0.003,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
             }
           }
         },
@@ -404548,76 +404478,6 @@
                 "5.5": 0.01,
                 "6.5": 0.003,
                 "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
-          "player_id": "00-0041099",
-          "player_name": "B.Brown",
-          "recent_team": "NO",
-          "position": "WR",
-          "is_starter": true,
-          "depth_slot": 1438,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.4,
-            "receiving_yards": 10.4,
-            "carries": 0.6,
-            "receptions": 0.2,
-            "qb_rushing_yards": 0.4
-          },
-          "anytime_td_prob": 0.030170390382409096,
-          "receiving_yards": 16.697349548339844,
-          "receptions": 0.8117614092214104,
-          "receptions_line": 0.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 0.8117614092214104,
-          "receptions_p_over": 0.41966581946480436,
-          "receptions_p_under": 0.5803341805351956,
-          "receptions_prob": 0.5803341805351956,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.4,
-                -0.1,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.7,
-                1.1,
-                6.0,
-                10.4,
-                14.3,
-                23.7,
-                33.3,
-                46.0,
-                54.9,
-                54.9,
-                67.2,
-                86.7
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.42,
-                "1.5": 0.231,
-                "2.5": 0.103,
-                "3.5": 0.039,
-                "4.5": 0.013,
-                "5.5": 0.004,
-                "6.5": 0.001,
-                "7.5": 0.0,
                 "8.5": 0.0,
                 "9.5": 0.0,
                 "10.5": 0.0,
@@ -430192,6 +430052,15 @@
           "source": "ESPN roster: practice squad"
         },
         {
+          "player_id": "00-0037277",
+          "player_name": "Teagan Quitoriano",
+          "recent_team": "ARI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "ESPN roster: Injured Reserve"
+        },
+        {
           "player_id": "00-0037380",
           "player_name": "Kaden Davis",
           "recent_team": "CHI",
@@ -430660,6 +430529,15 @@
           "source": "ESPN roster: practice squad"
         },
         {
+          "player_id": "00-0040259",
+          "player_name": "Gage Larvadain",
+          "recent_team": "BAL",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "ESPN roster: practice squad"
+        },
+        {
           "player_id": "00-0040311",
           "player_name": "Theo Wease Jr.",
           "recent_team": "LAC",
@@ -430811,6 +430689,15 @@
           "report_season": 2026,
           "report_week": 16,
           "source": "ESPN roster: Injured Reserve"
+        },
+        {
+          "player_id": "00-0041099",
+          "player_name": "Barion Brown",
+          "recent_team": "NO",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "ESPN roster: Out"
         },
         {
           "player_id": "00-0041104",
@@ -431869,16 +431756,9 @@
           "temp": null,
           "wind": null,
           "spread_line": 7.0,
-          "total_line": 51.5,
+          "total_line": 50.5,
           "stadium": "Paycor Stadium",
-          "market_home_win_probability": null,
-          "conditions": {
-            "kind": "clear",
-            "temp_f": 34,
-            "wind_mph": 4,
-            "precip_pct": 6,
-            "source": "open-meteo"
-          }
+          "market_home_win_probability": 0.7387
         },
         {
           "game_id": "2026_17_NO_ATL",
@@ -431897,9 +431777,9 @@
           "temp": null,
           "wind": null,
           "spread_line": 1.5,
-          "total_line": 44.5,
+          "total_line": 45.5,
           "stadium": "Mercedes-Benz Stadium",
-          "market_home_win_probability": null,
+          "market_home_win_probability": 0.5228,
           "conditions": {
             "kind": "dome",
             "temp_f": null,
@@ -431925,9 +431805,9 @@
           "temp": null,
           "wind": null,
           "spread_line": -3.5,
-          "total_line": 44.5,
+          "total_line": 46.5,
           "stadium": "Bank of America Stadium",
-          "market_home_win_probability": null
+          "market_home_win_probability": 0.3676
         },
         {
           "game_id": "2026_17_IND_CLE",
@@ -431948,7 +431828,7 @@
           "spread_line": 5.5,
           "total_line": 40.5,
           "stadium": "Huntington Bank Field",
-          "market_home_win_probability": null
+          "market_home_win_probability": 0.695
         },
         {
           "game_id": "2026_17_NYG_DAL",
@@ -431969,7 +431849,7 @@
           "spread_line": 2.5,
           "total_line": 52.5,
           "stadium": "AT&T Stadium",
-          "market_home_win_probability": null,
+          "market_home_win_probability": 0.5628,
           "conditions": {
             "kind": "dome",
             "temp_f": null,
@@ -432015,8 +431895,8 @@
           "surface": "matrixturf",
           "temp": null,
           "wind": null,
-          "spread_line": -8.5,
-          "total_line": 46.5,
+          "spread_line": -7.5,
+          "total_line": 45.5,
           "stadium": "SoFi Stadium",
           "market_home_win_probability": null
         },
@@ -432036,10 +431916,10 @@
           "surface": "grass",
           "temp": null,
           "wind": null,
-          "spread_line": -16.5,
-          "total_line": 47.5,
+          "spread_line": -15.5,
+          "total_line": 46.5,
           "stadium": "Hard Rock Stadium",
-          "market_home_win_probability": null
+          "market_home_win_probability": 0.0896
         },
         {
           "game_id": "2026_17_DEN_NE",
@@ -432058,7 +431938,7 @@
           "temp": null,
           "wind": null,
           "spread_line": -3.5,
-          "total_line": 38.5,
+          "total_line": 39.5,
           "stadium": "Gillette Stadium",
           "market_home_win_probability": null
         },
@@ -432081,7 +431961,7 @@
           "spread_line": -3.5,
           "total_line": 42.5,
           "stadium": "MetLife Stadium",
-          "market_home_win_probability": null
+          "market_home_win_probability": 0.335
         },
         {
           "game_id": "2026_17_LA_TB",
@@ -432120,10 +432000,10 @@
           "surface": "grass",
           "temp": null,
           "wind": null,
-          "spread_line": -1.5,
-          "total_line": 40.5,
+          "spread_line": -2.5,
+          "total_line": 41.5,
           "stadium": "Nissan Stadium",
-          "market_home_win_probability": null
+          "market_home_win_probability": 0.4527
         },
         {
           "game_id": "2026_17_LV_ARI",
@@ -432144,7 +432024,7 @@
           "spread_line": -3.0,
           "total_line": 45.5,
           "stadium": "State Farm Stadium",
-          "market_home_win_probability": null
+          "market_home_win_probability": 0.3827
         },
         {
           "game_id": "2026_17_DET_CHI",
@@ -432163,9 +432043,9 @@
           "temp": null,
           "wind": null,
           "spread_line": 3.5,
-          "total_line": 53.5,
+          "total_line": 52.5,
           "stadium": "Soldier Field",
-          "market_home_win_probability": null
+          "market_home_win_probability": 0.6318
         },
         {
           "game_id": "2026_17_PHI_SF",
@@ -432183,10 +432063,10 @@
           "surface": "grass",
           "temp": null,
           "wind": null,
-          "spread_line": 15.5,
-          "total_line": 45.5,
+          "spread_line": 16.5,
+          "total_line": 46.5,
           "stadium": "Levi's Stadium",
-          "market_home_win_probability": null
+          "market_home_win_probability": 0.8995
         },
         {
           "game_id": "2026_17_HOU_GB",
@@ -432205,9 +432085,9 @@
           "temp": null,
           "wind": null,
           "spread_line": 4.5,
-          "total_line": 45.5,
+          "total_line": 46.5,
           "stadium": "Lambeau Field",
-          "market_home_win_probability": null
+          "market_home_win_probability": 0.6768
         }
       ],
       "predictions": {
@@ -432216,8 +432096,8 @@
           "away_win_prob": 0.42892488158031195,
           "home_cover_prob": 0.3599622068193846,
           "away_cover_prob": 0.6400377931806154,
-          "over_prob": 0.32365795289922994,
-          "under_prob": 0.6763420471007701,
+          "over_prob": 0.3534125609267539,
+          "under_prob": 0.6465874390732461,
           "predicted_margin": 2.3318759616113,
           "predicted_total": 45.877655029296875,
           "sigma": 13.019094300495805,
@@ -432229,8 +432109,8 @@
           "away_win_prob": 0.49067272064089495,
           "home_cover_prob": 0.4634152688317835,
           "away_cover_prob": 0.5365847311682165,
-          "over_prob": 0.4107969996860188,
-          "under_prob": 0.5892030003139812,
+          "over_prob": 0.37947269320836163,
+          "under_prob": 0.6205273067916384,
           "predicted_margin": 0.30441444956545505,
           "predicted_total": 41.728790283203125,
           "sigma": 13.019094300495805,
@@ -432242,8 +432122,8 @@
           "away_win_prob": 0.5379646363768005,
           "home_cover_prob": 0.5688820188142507,
           "away_cover_prob": 0.4311179811857493,
-          "over_prob": 0.559247104159149,
-          "under_prob": 0.440752895840851,
+          "over_prob": 0.4945423319093576,
+          "under_prob": 0.5054576680906424,
           "predicted_margin": -1.2408150088661418,
           "predicted_total": 46.331871032714844,
           "sigma": 13.019094300495805,
@@ -432292,10 +432172,10 @@
         "2026_17_KC_LAC": {
           "home_win_prob": 0.3768815138840882,
           "away_win_prob": 0.6231184861159118,
-          "home_cover_prob": 0.6327726485971379,
-          "away_cover_prob": 0.3672273514028621,
-          "over_prob": 0.4182774965664604,
-          "under_prob": 0.5817225034335396,
+          "home_cover_prob": 0.6034917438202767,
+          "away_cover_prob": 0.3965082561797233,
+          "over_prob": 0.4502889578835302,
+          "under_prob": 0.5497110421164698,
           "predicted_margin": -4.083847746680166,
           "predicted_total": 43.964664459228516,
           "sigma": 13.019094300495805,
@@ -432305,10 +432185,10 @@
         "2026_17_BUF_MIA": {
           "home_win_prob": 0.12053838449207599,
           "away_win_prob": 0.879461615507924,
-          "home_cover_prob": 0.5378702314808715,
-          "away_cover_prob": 0.46212976851912846,
-          "over_prob": 0.5716120374249302,
-          "under_prob": 0.42838796257506984,
+          "home_cover_prob": 0.5072840222202006,
+          "away_cover_prob": 0.49271597777979936,
+          "over_prob": 0.6032816416981444,
+          "under_prob": 0.39671835830185564,
           "predicted_margin": -15.262279792379482,
           "predicted_total": 49.717994689941406,
           "sigma": 13.019094300495805,
@@ -432320,8 +432200,8 @@
           "away_win_prob": 0.5422803899224611,
           "home_cover_prob": 0.5646051582484345,
           "away_cover_prob": 0.4353948417515655,
-          "over_prob": 0.7044068022677699,
-          "under_prob": 0.29559319773223014,
+          "over_prob": 0.6757139978428126,
+          "under_prob": 0.3242860021571874,
           "predicted_margin": -1.3823726635223663,
           "predicted_total": 45.10087203979492,
           "sigma": 13.019094300495805,
@@ -432357,10 +432237,10 @@
         "2026_17_PIT_TEN": {
           "home_win_prob": 0.3498866488316372,
           "away_win_prob": 0.6501133511683628,
-          "home_cover_prob": 0.3934219926671416,
-          "away_cover_prob": 0.6065780073328584,
-          "over_prob": 0.8059256009428615,
-          "under_prob": 0.19407439905713852,
+          "home_cover_prob": 0.42324421141819224,
+          "away_cover_prob": 0.5767557885818078,
+          "over_prob": 0.7827777109378493,
+          "under_prob": 0.2172222890621507,
           "predicted_margin": -5.020507884814953,
           "predicted_total": 51.10552978515625,
           "sigma": 13.019094300495805,
@@ -432385,8 +432265,8 @@
           "away_win_prob": 0.4472798288127591,
           "home_cover_prob": 0.4457924456028971,
           "away_cover_prob": 0.5542075543971029,
-          "over_prob": 0.27498654868100036,
-          "under_prob": 0.7250134513189996,
+          "over_prob": 0.3027771498959968,
+          "under_prob": 0.6972228501040032,
           "predicted_margin": 1.7255100840761097,
           "predicted_total": 46.15336990356445,
           "sigma": 13.019094300495805,
@@ -432396,10 +432276,10 @@
         "2026_17_PHI_SF": {
           "home_win_prob": 0.8467974438384959,
           "away_win_prob": 0.15320255616150413,
-          "home_cover_prob": 0.43338419488388547,
-          "away_cover_prob": 0.5666158051161145,
-          "over_prob": 0.5631048276120433,
-          "under_prob": 0.4368951723879567,
+          "home_cover_prob": 0.4033927755459079,
+          "away_cover_prob": 0.5966072244540921,
+          "over_prob": 0.5308772097079006,
+          "under_prob": 0.46912279029209936,
           "predicted_margin": 13.315855477700199,
           "predicted_total": 47.452125549316406,
           "sigma": 13.019094300495805,
@@ -432411,8 +432291,8 @@
           "away_win_prob": 0.4254190561157295,
           "home_cover_prob": 0.43738718348430294,
           "away_cover_prob": 0.5626128165156971,
-          "over_prob": 0.4391202057601672,
-          "under_prob": 0.5608797942398328,
+          "over_prob": 0.40727090429761315,
+          "under_prob": 0.5927290957023869,
           "predicted_margin": 2.44822978370064,
           "predicted_total": 43.61725616455078,
           "sigma": 13.019094300495805,
@@ -433339,76 +433219,6 @@
                 40.0,
                 46.3
               ]
-            }
-          }
-        },
-        {
-          "player_id": "00-0037277",
-          "player_name": "T.Quitoriano",
-          "recent_team": "ARI",
-          "position": "TE",
-          "is_starter": false,
-          "depth_slot": 62,
-          "recent_avg": {
-            "games": 2,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 11.5,
-            "carries": 0.0,
-            "receptions": 1.5,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.10721787065267563,
-          "receiving_yards": 19.547008514404297,
-          "receptions": 1.5649199280465689,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.5649199280465689,
-          "receptions_p_over": 0.4487541606182293,
-          "receptions_p_under": 0.5512458393817707,
-          "receptions_prob": 0.5512458393817707,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.3,
-                4.0,
-                6.7,
-                9.9,
-                13.7,
-                18.4,
-                25.8,
-                38.5,
-                50.1,
-                54.1,
-                55.7,
-                68.2,
-                84.4
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.762,
-                "1.5": 0.449,
-                "2.5": 0.216,
-                "3.5": 0.089,
-                "4.5": 0.033,
-                "5.5": 0.011,
-                "6.5": 0.003,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
             }
           }
         },
@@ -462691,6 +462501,15 @@
           "source": "ESPN roster: practice squad"
         },
         {
+          "player_id": "00-0037277",
+          "player_name": "Teagan Quitoriano",
+          "recent_team": "ARI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "ESPN roster: Injured Reserve"
+        },
+        {
           "player_id": "00-0037380",
           "player_name": "Kaden Davis",
           "recent_team": "CHI",
@@ -463135,6 +462954,15 @@
           "player_id": "00-0040241",
           "player_name": "Dominic Lovett",
           "recent_team": "DET",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "ESPN roster: practice squad"
+        },
+        {
+          "player_id": "00-0040259",
+          "player_name": "Gage Larvadain",
+          "recent_team": "BAL",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 17,
@@ -465769,76 +465597,6 @@
           }
         },
         {
-          "player_id": "00-0037277",
-          "player_name": "T.Quitoriano",
-          "recent_team": "ARI",
-          "position": "TE",
-          "is_starter": false,
-          "depth_slot": 62,
-          "recent_avg": {
-            "games": 2,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 11.5,
-            "carries": 0.0,
-            "receptions": 1.5,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.10721787065267563,
-          "receiving_yards": 19.547008514404297,
-          "receptions": 1.5649199280465689,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.5649199280465689,
-          "receptions_p_over": 0.4487541606182293,
-          "receptions_p_under": 0.5512458393817707,
-          "receptions_prob": 0.5512458393817707,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.3,
-                4.0,
-                6.7,
-                9.9,
-                13.7,
-                18.4,
-                25.8,
-                38.5,
-                50.1,
-                54.1,
-                55.7,
-                68.2,
-                84.4
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.762,
-                "1.5": 0.449,
-                "2.5": 0.216,
-                "3.5": 0.089,
-                "4.5": 0.033,
-                "5.5": 0.011,
-                "6.5": 0.003,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0038041",
           "player_name": "J.Ferguson",
           "recent_team": "DAL",
@@ -495117,6 +494875,15 @@
           "source": "ESPN roster: practice squad"
         },
         {
+          "player_id": "00-0037277",
+          "player_name": "Teagan Quitoriano",
+          "recent_team": "ARI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "ESPN roster: Injured Reserve"
+        },
+        {
           "player_id": "00-0037380",
           "player_name": "Kaden Davis",
           "recent_team": "CHI",
@@ -495561,6 +495328,15 @@
           "player_id": "00-0040241",
           "player_name": "Dominic Lovett",
           "recent_team": "DET",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "ESPN roster: practice squad"
+        },
+        {
+          "player_id": "00-0040259",
+          "player_name": "Gage Larvadain",
+          "recent_team": "BAL",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 18,
@@ -496800,7 +496576,7 @@
       "point_diff": 8.0,
       "projected_wins": 9.8,
       "projected_losses": 7.2,
-      "projected_point_diff": 18.4,
+      "projected_point_diff": 20.6,
       "current_division_rank": 2,
       "projected_division_rank": 2,
       "division_rank_delta": 0
@@ -496816,7 +496592,7 @@
       "point_diff": -27.0,
       "projected_wins": 6.0,
       "projected_losses": 11.0,
-      "projected_point_diff": -44.8,
+      "projected_point_diff": -45.1,
       "current_division_rank": 3,
       "projected_division_rank": 3,
       "division_rank_delta": 0
@@ -496832,7 +496608,7 @@
       "point_diff": -162.0,
       "projected_wins": 1.7,
       "projected_losses": 15.3,
-      "projected_point_diff": -191.5,
+      "projected_point_diff": -192.4,
       "current_division_rank": 4,
       "projected_division_rank": 4,
       "division_rank_delta": 0
@@ -496976,7 +496752,7 @@
       "point_diff": 38.0,
       "projected_wins": 12.8,
       "projected_losses": 4.2,
-      "projected_point_diff": 48.9,
+      "projected_point_diff": 48.0,
       "current_division_rank": 1,
       "projected_division_rank": 1,
       "division_rank_delta": 0
@@ -496990,9 +496766,9 @@
       "losses": 5,
       "ties": 0,
       "point_diff": 99.0,
-      "projected_wins": 10.9,
-      "projected_losses": 6.1,
-      "projected_point_diff": 115.0,
+      "projected_wins": 10.8,
+      "projected_losses": 6.2,
+      "projected_point_diff": 109.3,
       "current_division_rank": 2,
       "projected_division_rank": 2,
       "division_rank_delta": 0
@@ -497008,7 +496784,7 @@
       "point_diff": -73.0,
       "projected_wins": 6.3,
       "projected_losses": 10.7,
-      "projected_point_diff": -81.2,
+      "projected_point_diff": -79.0,
       "current_division_rank": 3,
       "projected_division_rank": 3,
       "division_rank_delta": 0
@@ -497024,7 +496800,7 @@
       "point_diff": -118.0,
       "projected_wins": 3.2,
       "projected_losses": 13.8,
-      "projected_point_diff": -129.7,
+      "projected_point_diff": -128.2,
       "current_division_rank": 4,
       "projected_division_rank": 4,
       "division_rank_delta": 0
@@ -497232,7 +497008,7 @@
       "point_diff": 148.0,
       "projected_wins": 15.3,
       "projected_losses": 1.7,
-      "projected_point_diff": 177.3,
+      "projected_point_diff": 179.4,
       "current_division_rank": 1,
       "projected_division_rank": 1,
       "division_rank_delta": 0
@@ -498254,7 +498030,7 @@
         "market_p_a": null
       }
     ],
-    "generated_at": "2026-12-22T19:25:42.212307+00:00",
+    "generated_at": "2026-12-23T01:31:25.005786+00:00",
     "model_version": "ridge@2026-10-23T19:56:11.641748+00:00"
   },
   "power_rankings": {
