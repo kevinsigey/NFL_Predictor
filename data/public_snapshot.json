@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T19:08:53.001461+00:00",
+  "generated_at": "2026-12-24T01:37:03.590475+00:00",
   "season": 2026,
-  "current_week": 15,
+  "current_week": 16,
   "weeks": {
     "1": {
       "games": [
@@ -399693,14 +399693,14 @@
           "temp": null,
           "wind": null,
           "spread_line": -7.0,
-          "total_line": 36.5,
+          "total_line": 35.5,
           "stadium": "Lincoln Financial Field",
           "market_home_win_probability": 0.245,
           "conditions": {
             "kind": "rain",
             "temp_f": 56,
-            "wind_mph": 14,
-            "precip_pct": 88,
+            "wind_mph": 11,
+            "precip_pct": 100,
             "source": "open-meteo"
           }
         },
@@ -399725,9 +399725,9 @@
           "stadium": "Soldier Field",
           "market_home_win_probability": 0.625,
           "conditions": {
-            "kind": "cloudy",
-            "temp_f": 32,
-            "wind_mph": 14,
+            "kind": "clear",
+            "temp_f": 30,
+            "wind_mph": 15,
             "precip_pct": 0,
             "source": "open-meteo"
           }
@@ -399754,8 +399754,8 @@
           "market_home_win_probability": 0.3812,
           "conditions": {
             "kind": "cloudy",
-            "temp_f": 47,
-            "wind_mph": 0,
+            "temp_f": 48,
+            "wind_mph": 3,
             "precip_pct": 0,
             "source": "open-meteo"
           }
@@ -399779,12 +399779,12 @@
           "spread_line": 3.5,
           "total_line": 40.5,
           "stadium": "Lumen Field",
-          "market_home_win_probability": 0.635,
+          "market_home_win_probability": 0.6386,
           "conditions": {
             "kind": "cloudy",
-            "temp_f": 43,
-            "wind_mph": 12,
-            "precip_pct": 19,
+            "temp_f": 45,
+            "wind_mph": 11,
+            "precip_pct": 14,
             "source": "open-meteo"
           }
         },
@@ -399807,7 +399807,7 @@
           "spread_line": -7.0,
           "total_line": 53.5,
           "stadium": "Lucas Oil Stadium",
-          "market_home_win_probability": 0.2374,
+          "market_home_win_probability": 0.245,
           "conditions": {
             "kind": "dome",
             "temp_f": null,
@@ -399835,7 +399835,7 @@
           "spread_line": 7.0,
           "total_line": 42.5,
           "stadium": "U.S. Bank Stadium",
-          "market_home_win_probability": 0.755,
+          "market_home_win_probability": 0.7538,
           "conditions": {
             "kind": "dome",
             "temp_f": null,
@@ -399882,9 +399882,9 @@
           "temp": null,
           "wind": null,
           "spread_line": 3.0,
-          "total_line": 40.5,
+          "total_line": 41.5,
           "stadium": "M&T Bank Stadium",
-          "market_home_win_probability": 0.575
+          "market_home_win_probability": 0.5891
         },
         {
           "game_id": "2026_16_LAC_MIA",
@@ -399905,7 +399905,7 @@
           "spread_line": -4.5,
           "total_line": 41.5,
           "stadium": "Hard Rock Stadium",
-          "market_home_win_probability": 0.325
+          "market_home_win_probability": 0.3283
         },
         {
           "game_id": "2026_16_ARI_NO",
@@ -399923,10 +399923,10 @@
           "surface": "sportturf",
           "temp": null,
           "wind": null,
-          "spread_line": 6.0,
+          "spread_line": 6.5,
           "total_line": 44.5,
           "stadium": "Caesars Superdome",
-          "market_home_win_probability": 0.7178
+          "market_home_win_probability": 0.725
         },
         {
           "game_id": "2026_16_NE_NYJ",
@@ -399944,7 +399944,7 @@
           "surface": "fieldturf",
           "temp": null,
           "wind": null,
-          "spread_line": 1.5,
+          "spread_line": 2.5,
           "total_line": 40.5,
           "stadium": "MetLife Stadium",
           "market_home_win_probability": 0.545
@@ -399968,7 +399968,7 @@
           "spread_line": -3.0,
           "total_line": 42.5,
           "stadium": "Acrisure Stadium",
-          "market_home_win_probability": 0.399
+          "market_home_win_probability": 0.395
         },
         {
           "game_id": "2026_16_TEN_LV",
@@ -400008,7 +400008,7 @@
           "temp": null,
           "wind": null,
           "spread_line": -3.0,
-          "total_line": 46.5,
+          "total_line": 47.5,
           "stadium": "GEHA Field at Arrowhead Stadium",
           "market_home_win_probability": 0.3812
         },
@@ -400049,7 +400049,7 @@
           "surface": "fieldturf",
           "temp": null,
           "wind": null,
-          "spread_line": 6.0,
+          "spread_line": 5.5,
           "total_line": 50.5,
           "stadium": "Ford Field",
           "market_home_win_probability": 0.715
@@ -400061,8 +400061,8 @@
           "away_win_prob": 0.5706722942559186,
           "home_cover_prob": 0.6404215397350258,
           "away_cover_prob": 0.3595784602649742,
-          "over_prob": 0.7346021789646058,
-          "under_prob": 0.2653978210353942,
+          "over_prob": 0.76057786148375,
+          "under_prob": 0.23942213851625005,
           "predicted_margin": -2.3185188450136556,
           "predicted_total": 44.202919006347656,
           "sigma": 13.019094300495805,
@@ -400152,8 +400152,8 @@
           "away_win_prob": 0.43910990298786223,
           "home_cover_prob": 0.46923044669599856,
           "away_cover_prob": 0.5307695533040014,
-          "over_prob": 0.5715489269958365,
-          "under_prob": 0.4284510730041635,
+          "over_prob": 0.5394103372007915,
+          "under_prob": 0.46058966279920854,
           "predicted_margin": 1.9948678502542514,
           "predicted_total": 42.71601867675781,
           "sigma": 13.019094300495805,
@@ -400176,8 +400176,8 @@
         "2026_16_ARI_NO": {
           "home_win_prob": 0.6387959764123973,
           "away_win_prob": 0.36120402358760273,
-          "home_cover_prob": 0.45794224101240144,
-          "away_cover_prob": 0.5420577589875986,
+          "home_cover_prob": 0.4427406247114034,
+          "away_cover_prob": 0.5572593752885966,
           "over_prob": 0.5214741152470391,
           "under_prob": 0.4785258847529609,
           "predicted_margin": 4.624933535169288,
@@ -400189,8 +400189,8 @@
         "2026_16_NE_NYJ": {
           "home_win_prob": 0.4206233173227064,
           "away_win_prob": 0.5793766826772936,
-          "home_cover_prob": 0.37618551092325725,
-          "away_cover_prob": 0.6238144890767428,
+          "home_cover_prob": 0.3474091256305749,
+          "away_cover_prob": 0.6525908743694251,
           "over_prob": 0.7373646216511495,
           "under_prob": 0.26263537834885053,
           "predicted_margin": -2.607713399547044,
@@ -400230,8 +400230,8 @@
           "away_win_prob": 0.6072502916196055,
           "home_cover_prob": 0.48335749613680035,
           "away_cover_prob": 0.5166425038631997,
-          "over_prob": 0.4922140905751926,
-          "under_prob": 0.5077859094248074,
+          "over_prob": 0.45981955730069723,
+          "under_prob": 0.5401804426993028,
           "predicted_margin": -3.543269591549408,
           "predicted_total": 46.26013946533203,
           "sigma": 13.019094300495805,
@@ -400254,8 +400254,8 @@
         "2026_16_NYG_DET": {
           "home_win_prob": 0.7274881992223642,
           "away_win_prob": 0.2725118007776358,
-          "home_cover_prob": 0.5573967701650047,
-          "away_cover_prob": 0.44260322983499534,
+          "home_cover_prob": 0.5725136850534702,
+          "away_cover_prob": 0.4274863149465298,
           "over_prob": 0.49022395110615336,
           "under_prob": 0.5097760488938466,
           "predicted_margin": 7.879597072171253,
@@ -406279,76 +406279,6 @@
           }
         },
         {
-          "player_id": "00-0040024",
-          "player_name": "D.Cooper",
-          "recent_team": "PHI",
-          "position": "WR",
-          "is_starter": false,
-          "depth_slot": 1632,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 26.0,
-            "carries": 0.0,
-            "receptions": 2.2,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.18013058602809906,
-          "receiving_yards": 35.78252410888672,
-          "receptions": 2.446507072678564,
-          "receptions_line": 2.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 2.446507072678564,
-          "receptions_p_over": 0.42857722747022664,
-          "receptions_p_under": 0.5714227725297734,
-          "receptions_prob": 0.5714227725297734,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                1.7,
-                8.2,
-                13.0,
-                19.5,
-                26.8,
-                34.6,
-                43.0,
-                52.6,
-                68.4,
-                87.5,
-                91.4,
-                100.6,
-                108.9,
-                126.4
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.882,
-                "1.5": 0.663,
-                "2.5": 0.429,
-                "3.5": 0.244,
-                "4.5": 0.125,
-                "5.5": 0.059,
-                "6.5": 0.026,
-                "7.5": 0.011,
-                "8.5": 0.004,
-                "9.5": 0.002,
-                "10.5": 0.001,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0040081",
           "player_name": "J.Briningstool",
           "recent_team": "KC",
@@ -407229,76 +407159,6 @@
                 68.6,
                 93.8
               ]
-            }
-          }
-        },
-        {
-          "player_id": "00-0041472",
-          "player_name": "M.Klein",
-          "recent_team": "HOU",
-          "position": "TE",
-          "is_starter": false,
-          "depth_slot": 818,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 16.8,
-            "carries": 0.0,
-            "receptions": 2.0,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.14124850928783417,
-          "receiving_yards": 23.936351776123047,
-          "receptions": 1.8244821824250923,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "over",
-          "receptions_mu": 1.8244821824250923,
-          "receptions_p_over": 0.5218968998394976,
-          "receptions_p_under": 0.47810310016050234,
-          "receptions_prob": 0.5218968998394976,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.3,
-                6.9,
-                10.6,
-                14.5,
-                19.1,
-                25.5,
-                33.5,
-                44.4,
-                57.9,
-                60.8,
-                64.9,
-                73.8,
-                86.5
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.81,
-                "1.5": 0.522,
-                "2.5": 0.279,
-                "3.5": 0.129,
-                "4.5": 0.054,
-                "5.5": 0.02,
-                "6.5": 0.007,
-                "7.5": 0.002,
-                "8.5": 0.001,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
             }
           }
         },
@@ -410487,51 +410347,6 @@
                 "10.5": 0.0,
                 "11.5": 0.0
               }
-            }
-          }
-        },
-        {
-          "player_id": "00-0034844",
-          "player_name": "S.Barkley",
-          "recent_team": "PHI",
-          "position": "RB",
-          "is_starter": true,
-          "depth_slot": 1641,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 0.0,
-            "rushing_yards": 52.4,
-            "receiving_yards": 7.0,
-            "carries": 11.2,
-            "receptions": 0.8,
-            "qb_rushing_yards": 52.4
-          },
-          "anytime_td_prob": 0.3543003499507904,
-          "rushing_yards": 49.495277404785156,
-          "carries": 11.48045539855957,
-          "line_check": {
-            "yardage": {
-              "rushing_yards": [
-                -0.4,
-                1.2,
-                2.1,
-                5.7,
-                7.7,
-                9.6,
-                17.6,
-                26.4,
-                35.9,
-                41.9,
-                50.4,
-                56.6,
-                73.6,
-                94.2,
-                112.7,
-                116.7,
-                123.9,
-                134.2,
-                152.0
-              ]
             }
           }
         },
@@ -421147,80 +420962,6 @@
           }
         },
         {
-          "player_id": "00-0039398",
-          "player_name": "J.Milton",
-          "recent_team": "PHI",
-          "position": "QB",
-          "is_starter": false,
-          "depth_slot": 1652,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 186.2,
-            "rushing_yards": 12.8,
-            "receiving_yards": 0.0,
-            "carries": 3.6,
-            "receptions": 0.0,
-            "qb_rushing_yards": 12.8
-          },
-          "anytime_td_prob": 0.15277346968650818,
-          "passing_yards": 182.83041381835938,
-          "qb_rushing_yards": 9.852940559387207,
-          "passing_td_line": 1.5,
-          "passing_td_line_source": "model_line",
-          "passing_td_side": "under",
-          "passing_td_mu": 1.0833812663401494,
-          "passing_td_over_prob": 0.2948812732995353,
-          "passing_td_under_prob": 0.7051187267004647,
-          "passing_td_prob": 0.7051187267004647,
-          "passing_td_distribution": "poisson",
-          "line_check": {
-            "yardage": {
-              "passing_yards": [
-                0.0,
-                0.0,
-                14.1,
-                22.0,
-                22.2,
-                60.1,
-                103.9,
-                130.1,
-                160.8,
-                179.3,
-                214.4,
-                235.9,
-                259.8,
-                303.3,
-                319.1,
-                331.2,
-                359.5,
-                363.2,
-                379.6
-              ],
-              "qb_rushing_yards": [
-                -2.6,
-                -2.0,
-                -2.0,
-                -1.0,
-                -0.8,
-                -0.0,
-                1.3,
-                2.6,
-                7.8,
-                9.9,
-                14.1,
-                19.7,
-                27.5,
-                33.4,
-                44.7,
-                49.1,
-                51.2,
-                62.2,
-                73.7
-              ]
-            }
-          }
-        },
-        {
           "player_id": "00-0039407",
           "player_name": "D.Laube",
           "recent_team": "LV",
@@ -421875,51 +421616,6 @@
                 "10.5": 0.0,
                 "11.5": 0.0
               }
-            }
-          }
-        },
-        {
-          "player_id": "00-0039746",
-          "player_name": "W.Shipley",
-          "recent_team": "PHI",
-          "position": "RB",
-          "is_starter": false,
-          "depth_slot": 1630,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 0.0,
-            "rushing_yards": 20.6,
-            "receiving_yards": 0.0,
-            "carries": 5.0,
-            "receptions": 0.0,
-            "qb_rushing_yards": 20.6
-          },
-          "anytime_td_prob": 0.14630652964115143,
-          "rushing_yards": 25.348148345947266,
-          "carries": 5.736897945404053,
-          "line_check": {
-            "yardage": {
-              "rushing_yards": [
-                -3.9,
-                -0.8,
-                -0.6,
-                0.0,
-                0.0,
-                0.7,
-                3.8,
-                7.5,
-                11.7,
-                14.9,
-                21.6,
-                27.9,
-                39.9,
-                59.4,
-                77.5,
-                83.5,
-                87.4,
-                94.8,
-                114.9
-              ]
             }
           }
         },
@@ -429561,6 +429257,15 @@
           "source": "ESPN roster: practice squad"
         },
         {
+          "player_id": "00-0033662",
+          "player_name": "Cooper Rush",
+          "recent_team": "PIT",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "ESPN roster: practice squad"
+        },
+        {
           "player_id": "00-0033891",
           "player_name": "Zay Jones",
           "recent_team": "ARI",
@@ -429651,6 +429356,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0034844",
+          "player_name": "Saquon Barkley",
+          "recent_team": "PHI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "ESPN roster: Injured Reserve"
+        },
+        {
           "player_id": "00-0035039",
           "player_name": "Stephen Carlson",
           "recent_team": "CHI",
@@ -429694,15 +429408,6 @@
           "report_season": 2026,
           "report_week": 16,
           "source": "ESPN roster: Injured Reserve"
-        },
-        {
-          "player_id": "00-0035567",
-          "player_name": "Craig Reynolds",
-          "recent_team": "TB",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 16,
-          "source": "ESPN roster: practice squad"
         },
         {
           "player_id": "00-0035594",
@@ -430209,6 +429914,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0039398",
+          "player_name": "Joe Milton III",
+          "recent_team": "PHI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "ESPN roster: Injured Reserve"
+        },
+        {
           "player_id": "00-0039405",
           "player_name": "Jawhar Jordan",
           "recent_team": "HOU",
@@ -430272,6 +429986,15 @@
           "source": "ESPN roster: practice squad"
         },
         {
+          "player_id": "00-0039746",
+          "player_name": "Will Shipley",
+          "recent_team": "PHI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "ESPN roster: Out"
+        },
+        {
           "player_id": "00-0039751",
           "player_name": "Jordan Whittington",
           "recent_team": "LA",
@@ -430324,6 +430047,15 @@
           "report_season": 2026,
           "report_week": 16,
           "source": "ESPN roster: Injured Reserve"
+        },
+        {
+          "player_id": "00-0040024",
+          "player_name": "Darius Cooper",
+          "recent_team": "PHI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "ESPN roster: Out"
         },
         {
           "player_id": "00-0040039",
@@ -430605,6 +430337,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0041472",
+          "player_name": "Marlin Klein",
+          "recent_team": "HOU",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "ESPN roster: Out"
+        },
+        {
           "player_id": "00-0041512",
           "player_name": "Jadarian Price",
           "recent_team": "SEA",
@@ -430632,15 +430373,6 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0031763",
-          "player_name": "DeAndre Carter",
-          "recent_team": "DET",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 16,
-          "source": "nflverse weekly roster: released"
-        },
-        {
           "player_id": "00-0032385",
           "player_name": "Sterling Shepard",
           "recent_team": "NYJ",
@@ -430659,18 +430391,18 @@
           "source": "nflverse weekly roster: practice squad"
         },
         {
-          "player_id": "00-0034272",
-          "player_name": "Marquez Valdes-Scantling",
-          "recent_team": "DAL",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 16,
-          "source": "nflverse weekly roster: released"
-        },
-        {
           "player_id": "00-0034854",
           "player_name": "KhaDarel Hodge",
           "recent_team": "SF",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0035567",
+          "player_name": "Craig Reynolds",
+          "recent_team": "TB",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 16,
@@ -431636,7 +431368,7 @@
           "spread_line": 7.0,
           "total_line": 50.5,
           "stadium": "Paycor Stadium",
-          "market_home_win_probability": 0.725
+          "market_home_win_probability": 0.73
         },
         {
           "game_id": "2026_17_NO_ATL",
@@ -431657,7 +431389,7 @@
           "spread_line": 1.5,
           "total_line": 45.5,
           "stadium": "Mercedes-Benz Stadium",
-          "market_home_win_probability": 0.53,
+          "market_home_win_probability": 0.5327,
           "conditions": {
             "kind": "dome",
             "temp_f": null,
@@ -431685,7 +431417,7 @@
           "spread_line": -3.5,
           "total_line": 46.5,
           "stadium": "Bank of America Stadium",
-          "market_home_win_probability": 0.3737
+          "market_home_win_probability": 0.3618
         },
         {
           "game_id": "2026_17_IND_CLE",
@@ -431706,7 +431438,7 @@
           "spread_line": 6.0,
           "total_line": 40.5,
           "stadium": "Huntington Bank Field",
-          "market_home_win_probability": 0.695
+          "market_home_win_probability": 0.705
         },
         {
           "game_id": "2026_17_NYG_DAL",
@@ -431727,7 +431459,7 @@
           "spread_line": 2.5,
           "total_line": 52.5,
           "stadium": "AT&T Stadium",
-          "market_home_win_probability": 0.5473,
+          "market_home_win_probability": 0.55,
           "conditions": {
             "kind": "dome",
             "temp_f": null,
@@ -431797,7 +431529,7 @@
           "spread_line": -15.5,
           "total_line": 46.5,
           "stadium": "Hard Rock Stadium",
-          "market_home_win_probability": 0.095
+          "market_home_win_probability": 0.085
         },
         {
           "game_id": "2026_17_DEN_NE",
@@ -431839,7 +431571,7 @@
           "spread_line": -3.5,
           "total_line": 42.5,
           "stadium": "MetLife Stadium",
-          "market_home_win_probability": 0.3434
+          "market_home_win_probability": 0.3485
         },
         {
           "game_id": "2026_17_LA_TB",
@@ -431860,7 +431592,7 @@
           "spread_line": -4.5,
           "total_line": 42.5,
           "stadium": "Raymond James Stadium",
-          "market_home_win_probability": 0.355
+          "market_home_win_probability": 0.34
         },
         {
           "game_id": "2026_17_PIT_TEN",
@@ -431881,7 +431613,7 @@
           "spread_line": -2.5,
           "total_line": 41.5,
           "stadium": "Nissan Stadium",
-          "market_home_win_probability": 0.4472
+          "market_home_win_probability": 0.45
         },
         {
           "game_id": "2026_17_LV_ARI",
@@ -431902,7 +431634,7 @@
           "spread_line": -3.0,
           "total_line": 45.5,
           "stadium": "State Farm Stadium",
-          "market_home_win_probability": 0.3831
+          "market_home_win_probability": 0.3881
         },
         {
           "game_id": "2026_17_DET_CHI",
@@ -431923,7 +431655,7 @@
           "spread_line": 3.5,
           "total_line": 52.5,
           "stadium": "Soldier Field",
-          "market_home_win_probability": 0.6169
+          "market_home_win_probability": 0.625
         },
         {
           "game_id": "2026_17_PHI_SF",
@@ -442696,51 +442428,6 @@
           }
         },
         {
-          "player_id": "00-0034844",
-          "player_name": "S.Barkley",
-          "recent_team": "PHI",
-          "position": "RB",
-          "is_starter": true,
-          "depth_slot": 1641,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 0.0,
-            "rushing_yards": 52.4,
-            "receiving_yards": 7.0,
-            "carries": 11.2,
-            "receptions": 0.8,
-            "qb_rushing_yards": 52.4
-          },
-          "anytime_td_prob": 0.3543003499507904,
-          "rushing_yards": 49.495277404785156,
-          "carries": 11.48045539855957,
-          "line_check": {
-            "yardage": {
-              "rushing_yards": [
-                -0.4,
-                1.2,
-                2.1,
-                5.7,
-                7.7,
-                9.6,
-                17.6,
-                26.4,
-                35.9,
-                41.9,
-                50.4,
-                56.6,
-                73.6,
-                94.2,
-                112.7,
-                116.7,
-                123.9,
-                134.2,
-                152.0
-              ]
-            }
-          }
-        },
-        {
           "player_id": "00-0034855",
           "player_name": "B.Mayfield",
           "recent_team": "TB",
@@ -453422,80 +453109,6 @@
           }
         },
         {
-          "player_id": "00-0039398",
-          "player_name": "J.Milton",
-          "recent_team": "PHI",
-          "position": "QB",
-          "is_starter": false,
-          "depth_slot": 1652,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 186.2,
-            "rushing_yards": 12.8,
-            "receiving_yards": 0.0,
-            "carries": 3.6,
-            "receptions": 0.0,
-            "qb_rushing_yards": 12.8
-          },
-          "anytime_td_prob": 0.15277346968650818,
-          "passing_yards": 182.83041381835938,
-          "qb_rushing_yards": 9.852940559387207,
-          "passing_td_line": 1.5,
-          "passing_td_line_source": "model_line",
-          "passing_td_side": "under",
-          "passing_td_mu": 1.0833812663401494,
-          "passing_td_over_prob": 0.2948812732995353,
-          "passing_td_under_prob": 0.7051187267004647,
-          "passing_td_prob": 0.7051187267004647,
-          "passing_td_distribution": "poisson",
-          "line_check": {
-            "yardage": {
-              "passing_yards": [
-                0.0,
-                0.0,
-                14.1,
-                22.0,
-                22.2,
-                60.1,
-                103.9,
-                130.1,
-                160.8,
-                179.3,
-                214.4,
-                235.9,
-                259.8,
-                303.3,
-                319.1,
-                331.2,
-                359.5,
-                363.2,
-                379.6
-              ],
-              "qb_rushing_yards": [
-                -2.6,
-                -2.0,
-                -2.0,
-                -1.0,
-                -0.8,
-                -0.0,
-                1.3,
-                2.6,
-                7.8,
-                9.9,
-                14.1,
-                19.7,
-                27.5,
-                33.4,
-                44.7,
-                49.1,
-                51.2,
-                62.2,
-                73.7
-              ]
-            }
-          }
-        },
-        {
           "player_id": "00-0039407",
           "player_name": "D.Laube",
           "recent_team": "LV",
@@ -461836,6 +461449,15 @@
           "source": "ESPN roster: practice squad"
         },
         {
+          "player_id": "00-0033662",
+          "player_name": "Cooper Rush",
+          "recent_team": "PIT",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "ESPN roster: practice squad"
+        },
+        {
           "player_id": "00-0033891",
           "player_name": "Zay Jones",
           "recent_team": "ARI",
@@ -461917,6 +461539,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0034844",
+          "player_name": "Saquon Barkley",
+          "recent_team": "PHI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "ESPN roster: Injured Reserve"
+        },
+        {
           "player_id": "00-0035039",
           "player_name": "Stephen Carlson",
           "recent_team": "CHI",
@@ -461960,15 +461591,6 @@
           "report_season": 2026,
           "report_week": 17,
           "source": "ESPN roster: Injured Reserve"
-        },
-        {
-          "player_id": "00-0035567",
-          "player_name": "Craig Reynolds",
-          "recent_team": "TB",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 17,
-          "source": "ESPN roster: practice squad"
         },
         {
           "player_id": "00-0035594",
@@ -462466,6 +462088,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0039398",
+          "player_name": "Joe Milton III",
+          "recent_team": "PHI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "ESPN roster: Injured Reserve"
+        },
+        {
           "player_id": "00-0039405",
           "player_name": "Jawhar Jordan",
           "recent_team": "HOU",
@@ -462862,15 +462493,6 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0031763",
-          "player_name": "DeAndre Carter",
-          "recent_team": "DET",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 17,
-          "source": "nflverse weekly roster: released"
-        },
-        {
           "player_id": "00-0032385",
           "player_name": "Sterling Shepard",
           "recent_team": "NYJ",
@@ -462889,18 +462511,18 @@
           "source": "nflverse weekly roster: practice squad"
         },
         {
-          "player_id": "00-0034272",
-          "player_name": "Marquez Valdes-Scantling",
-          "recent_team": "DAL",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 17,
-          "source": "nflverse weekly roster: released"
-        },
-        {
           "player_id": "00-0034854",
           "player_name": "KhaDarel Hodge",
           "recent_team": "SF",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0035567",
+          "player_name": "Craig Reynolds",
+          "recent_team": "TB",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 17,
@@ -474887,51 +474509,6 @@
           }
         },
         {
-          "player_id": "00-0034844",
-          "player_name": "S.Barkley",
-          "recent_team": "PHI",
-          "position": "RB",
-          "is_starter": true,
-          "depth_slot": 1641,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 0.0,
-            "rushing_yards": 52.4,
-            "receiving_yards": 7.0,
-            "carries": 11.2,
-            "receptions": 0.8,
-            "qb_rushing_yards": 52.4
-          },
-          "anytime_td_prob": 0.3543003499507904,
-          "rushing_yards": 49.495277404785156,
-          "carries": 11.48045539855957,
-          "line_check": {
-            "yardage": {
-              "rushing_yards": [
-                -0.4,
-                1.2,
-                2.1,
-                5.7,
-                7.7,
-                9.6,
-                17.6,
-                26.4,
-                35.9,
-                41.9,
-                50.4,
-                56.6,
-                73.6,
-                94.2,
-                112.7,
-                116.7,
-                123.9,
-                134.2,
-                152.0
-              ]
-            }
-          }
-        },
-        {
           "player_id": "00-0034855",
           "player_name": "B.Mayfield",
           "recent_team": "TB",
@@ -485613,80 +485190,6 @@
           }
         },
         {
-          "player_id": "00-0039398",
-          "player_name": "J.Milton",
-          "recent_team": "PHI",
-          "position": "QB",
-          "is_starter": false,
-          "depth_slot": 1652,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 186.2,
-            "rushing_yards": 12.8,
-            "receiving_yards": 0.0,
-            "carries": 3.6,
-            "receptions": 0.0,
-            "qb_rushing_yards": 12.8
-          },
-          "anytime_td_prob": 0.15277346968650818,
-          "passing_yards": 182.83041381835938,
-          "qb_rushing_yards": 9.852940559387207,
-          "passing_td_line": 1.5,
-          "passing_td_line_source": "model_line",
-          "passing_td_side": "under",
-          "passing_td_mu": 1.0833812663401494,
-          "passing_td_over_prob": 0.2948812732995353,
-          "passing_td_under_prob": 0.7051187267004647,
-          "passing_td_prob": 0.7051187267004647,
-          "passing_td_distribution": "poisson",
-          "line_check": {
-            "yardage": {
-              "passing_yards": [
-                0.0,
-                0.0,
-                14.1,
-                22.0,
-                22.2,
-                60.1,
-                103.9,
-                130.1,
-                160.8,
-                179.3,
-                214.4,
-                235.9,
-                259.8,
-                303.3,
-                319.1,
-                331.2,
-                359.5,
-                363.2,
-                379.6
-              ],
-              "qb_rushing_yards": [
-                -2.6,
-                -2.0,
-                -2.0,
-                -1.0,
-                -0.8,
-                -0.0,
-                1.3,
-                2.6,
-                7.8,
-                9.9,
-                14.1,
-                19.7,
-                27.5,
-                33.4,
-                44.7,
-                49.1,
-                51.2,
-                62.2,
-                73.7
-              ]
-            }
-          }
-        },
-        {
           "player_id": "00-0039407",
           "player_name": "D.Laube",
           "recent_team": "LV",
@@ -494027,6 +493530,15 @@
           "source": "ESPN roster: practice squad"
         },
         {
+          "player_id": "00-0033662",
+          "player_name": "Cooper Rush",
+          "recent_team": "PIT",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "ESPN roster: practice squad"
+        },
+        {
           "player_id": "00-0033891",
           "player_name": "Zay Jones",
           "recent_team": "ARI",
@@ -494108,6 +493620,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0034844",
+          "player_name": "Saquon Barkley",
+          "recent_team": "PHI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "ESPN roster: Injured Reserve"
+        },
+        {
           "player_id": "00-0035039",
           "player_name": "Stephen Carlson",
           "recent_team": "CHI",
@@ -494151,15 +493672,6 @@
           "report_season": 2026,
           "report_week": 18,
           "source": "ESPN roster: Injured Reserve"
-        },
-        {
-          "player_id": "00-0035567",
-          "player_name": "Craig Reynolds",
-          "recent_team": "TB",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 18,
-          "source": "ESPN roster: practice squad"
         },
         {
           "player_id": "00-0035594",
@@ -494657,6 +494169,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0039398",
+          "player_name": "Joe Milton III",
+          "recent_team": "PHI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "ESPN roster: Injured Reserve"
+        },
+        {
           "player_id": "00-0039405",
           "player_name": "Jawhar Jordan",
           "recent_team": "HOU",
@@ -495053,15 +494574,6 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
-          "player_id": "00-0031763",
-          "player_name": "DeAndre Carter",
-          "recent_team": "DET",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 18,
-          "source": "nflverse weekly roster: released"
-        },
-        {
           "player_id": "00-0032385",
           "player_name": "Sterling Shepard",
           "recent_team": "NYJ",
@@ -495080,18 +494592,18 @@
           "source": "nflverse weekly roster: practice squad"
         },
         {
-          "player_id": "00-0034272",
-          "player_name": "Marquez Valdes-Scantling",
-          "recent_team": "DAL",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 18,
-          "source": "nflverse weekly roster: released"
-        },
-        {
           "player_id": "00-0034854",
           "player_name": "KhaDarel Hodge",
           "recent_team": "SF",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "nflverse weekly roster: practice squad"
+        },
+        {
+          "player_id": "00-0035567",
+          "player_name": "Craig Reynolds",
+          "recent_team": "TB",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 18,
@@ -496047,7 +495559,10 @@
     "20": {
       "games": [],
       "predictions": {},
-      "player_props": []
+      "player_props": [],
+      "player_props_status": "ok",
+      "player_props_out": [],
+      "matchups": {}
     },
     "21": {
       "games": [],
@@ -496088,7 +495603,7 @@
       "point_diff": 8.0,
       "projected_wins": 9.8,
       "projected_losses": 7.2,
-      "projected_point_diff": 20.6,
+      "projected_point_diff": 20.5,
       "current_division_rank": 2,
       "projected_division_rank": 2,
       "division_rank_delta": 0
@@ -497542,7 +497057,7 @@
         "market_p_a": null
       }
     ],
-    "generated_at": "2026-12-23T19:08:50.449919+00:00",
+    "generated_at": "2026-12-24T01:37:00.489497+00:00",
     "model_version": "ridge@2026-10-23T19:56:11.641748+00:00"
   },
   "power_rankings": {
