@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:33:10.129595+00:00",
+  "generated_at": "2026-12-24T18:53:02.560886+00:00",
   "season": 2026,
   "current_week": 16,
   "weeks": {
@@ -399692,15 +399692,15 @@
           "surface": "grass",
           "temp": null,
           "wind": null,
-          "spread_line": -7.0,
+          "spread_line": -6.5,
           "total_line": 35.5,
           "stadium": "Lincoln Financial Field",
           "market_home_win_probability": 0.245,
           "conditions": {
             "kind": "rain",
-            "temp_f": 59,
-            "wind_mph": 13,
-            "precip_pct": 92,
+            "temp_f": 61,
+            "wind_mph": 9,
+            "precip_pct": 93,
             "source": "open-meteo"
           }
         },
@@ -399726,7 +399726,7 @@
           "market_home_win_probability": 0.625,
           "conditions": {
             "kind": "clear",
-            "temp_f": 27,
+            "temp_f": 26,
             "wind_mph": 16,
             "precip_pct": 0,
             "source": "open-meteo"
@@ -399753,9 +399753,9 @@
           "stadium": "Empower Field at Mile High",
           "market_home_win_probability": 0.3812,
           "conditions": {
-            "kind": "cloudy",
-            "temp_f": 56,
-            "wind_mph": 2,
+            "kind": "clear",
+            "temp_f": 57,
+            "wind_mph": 7,
             "precip_pct": 0,
             "source": "open-meteo"
           }
@@ -399777,14 +399777,14 @@
           "temp": null,
           "wind": null,
           "spread_line": 3.5,
-          "total_line": 40.5,
+          "total_line": 38.5,
           "stadium": "Lumen Field",
           "market_home_win_probability": 0.645,
           "conditions": {
             "kind": "cloudy",
             "temp_f": 42,
-            "wind_mph": 9,
-            "precip_pct": 3,
+            "wind_mph": 5,
+            "precip_pct": 2,
             "source": "open-meteo"
           }
         },
@@ -399903,7 +399903,7 @@
           "temp": null,
           "wind": null,
           "spread_line": -4.5,
-          "total_line": 41.5,
+          "total_line": 42.5,
           "stadium": "Hard Rock Stadium",
           "market_home_win_probability": 0.3283
         },
@@ -400059,8 +400059,8 @@
         "2026_16_HOU_PHI": {
           "home_win_prob": 0.4293277057440814,
           "away_win_prob": 0.5706722942559186,
-          "home_cover_prob": 0.6404215397350258,
-          "away_cover_prob": 0.3595784602649742,
+          "home_cover_prob": 0.6259632520533309,
+          "away_cover_prob": 0.3740367479466691,
           "over_prob": 0.76057786148375,
           "under_prob": 0.23942213851625005,
           "predicted_margin": -2.3185188450136556,
@@ -400100,8 +400100,8 @@
           "away_win_prob": 0.32896673212301974,
           "home_cover_prob": 0.5690406329105921,
           "away_cover_prob": 0.43095936708940785,
-          "over_prob": 0.623241369017043,
-          "under_prob": 0.37675863098295703,
+          "over_prob": 0.6832286320122656,
+          "under_prob": 0.3167713679877344,
           "predicted_margin": 5.764439915670473,
           "predicted_total": 44.358943939208984,
           "sigma": 13.019094300495805,
@@ -400165,8 +400165,8 @@
           "away_win_prob": 0.6162226557938242,
           "home_cover_prob": 0.5199671711340494,
           "away_cover_prob": 0.48003282886595056,
-          "over_prob": 0.5903724257126532,
-          "under_prob": 0.40962757428734675,
+          "over_prob": 0.5584862402523626,
+          "under_prob": 0.4415137597476374,
           "predicted_margin": -3.848118451602237,
           "predicted_total": 44.30817413330078,
           "sigma": 13.019094300495805,
@@ -416181,76 +416181,6 @@
           }
         },
         {
-          "player_id": "00-0037742",
-          "player_name": "T.Burks",
-          "recent_team": "WAS",
-          "position": "WR",
-          "is_starter": true,
-          "depth_slot": 2013,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 33.6,
-            "carries": 0.0,
-            "receptions": 1.6,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.13249564170837402,
-          "receiving_yards": 27.611042022705078,
-          "receptions": 2.0484409397737466,
-          "receptions_line": 2.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 2.0484409397737466,
-          "receptions_p_over": 0.3353063796370284,
-          "receptions_p_under": 0.6646936203629716,
-          "receptions_prob": 0.6646936203629716,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                2.1,
-                9.2,
-                14.6,
-                18.9,
-                24.8,
-                30.9,
-                42.5,
-                55.8,
-                71.5,
-                77.1,
-                81.0,
-                86.9,
-                99.0
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.838,
-                "1.5": 0.578,
-                "2.5": 0.335,
-                "3.5": 0.17,
-                "4.5": 0.077,
-                "5.5": 0.032,
-                "6.5": 0.012,
-                "7.5": 0.004,
-                "8.5": 0.002,
-                "9.5": 0.001,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
           "player_id": "00-0037744",
           "player_name": "T.McBride",
           "recent_team": "ARI",
@@ -429795,6 +429725,15 @@
           "report_season": 2026,
           "report_week": 16,
           "source": "ESPN roster: Injured Reserve"
+        },
+        {
+          "player_id": "00-0037742",
+          "player_name": "Treylon Burks",
+          "recent_team": "WAS",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 16,
+          "source": "ESPN roster: Out"
         },
         {
           "player_id": "00-0038040",
@@ -497273,7 +497212,7 @@
         "market_p_a": null
       }
     ],
-    "generated_at": "2026-12-24T10:33:07.705806+00:00",
+    "generated_at": "2026-12-24T18:52:59.280543+00:00",
     "model_version": "ridge@2026-10-23T19:56:11.641748+00:00"
   },
   "power_rankings": {
