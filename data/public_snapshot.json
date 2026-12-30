@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:48:08.546574+00:00",
+  "generated_at": "2026-12-30T06:39:11.406876+00:00",
   "season": 2026,
   "current_week": 16,
   "weeks": {
@@ -428852,11 +428852,11 @@
           "spread_line": 10.5,
           "total_line": 51.5,
           "stadium": "Paycor Stadium",
-          "market_home_win_probability": 0.803,
+          "market_home_win_probability": 0.815,
           "conditions": {
-            "kind": "partly",
-            "temp_f": 34,
-            "wind_mph": 5,
+            "kind": "cloudy",
+            "temp_f": 36,
+            "wind_mph": 4,
             "precip_pct": 0,
             "source": "open-meteo"
           }
@@ -428901,7 +428901,7 @@
           "spread_line": -7.5,
           "total_line": 43.5,
           "stadium": "SoFi Stadium",
-          "market_home_win_probability": 0.235,
+          "market_home_win_probability": 0.2189,
           "conditions": {
             "kind": "dome",
             "temp_f": null,
@@ -428960,7 +428960,7 @@
           "market_home_win_probability": 0.365,
           "conditions": {
             "kind": "cloudy",
-            "temp_f": 52,
+            "temp_f": 51,
             "wind_mph": 4,
             "precip_pct": 0,
             "source": "open-meteo"
@@ -428985,7 +428985,7 @@
           "spread_line": 4.5,
           "total_line": 40.5,
           "stadium": "Huntington Bank Field",
-          "market_home_win_probability": 0.6782
+          "market_home_win_probability": 0.6816
         },
         {
           "game_id": "2026_17_NYG_DAL",
@@ -429006,7 +429006,7 @@
           "spread_line": 3.5,
           "total_line": 53.5,
           "stadium": "AT&T Stadium",
-          "market_home_win_probability": 0.605
+          "market_home_win_probability": 0.6219
         },
         {
           "game_id": "2026_17_BUF_MIA",
@@ -429069,7 +429069,7 @@
           "spread_line": -3.5,
           "total_line": 40.5,
           "stadium": "Raymond James Stadium",
-          "market_home_win_probability": 0.3515
+          "market_home_win_probability": 0.355
         },
         {
           "game_id": "2026_17_PIT_TEN",
@@ -429090,7 +429090,7 @@
           "spread_line": -2.5,
           "total_line": 37.5,
           "stadium": "Nissan Stadium",
-          "market_home_win_probability": 0.455
+          "market_home_win_probability": 0.4495
         },
         {
           "game_id": "2026_17_LV_ARI",
@@ -429108,10 +429108,10 @@
           "surface": "grass",
           "temp": null,
           "wind": null,
-          "spread_line": -5.5,
+          "spread_line": -6.0,
           "total_line": 46.5,
           "stadium": "State Farm Stadium",
-          "market_home_win_probability": 0.302
+          "market_home_win_probability": 0.295
         },
         {
           "game_id": "2026_17_DET_CHI",
@@ -429132,7 +429132,7 @@
           "spread_line": 5.5,
           "total_line": 49.5,
           "stadium": "Soldier Field",
-          "market_home_win_probability": 0.655
+          "market_home_win_probability": 0.665
         },
         {
           "game_id": "2026_17_PHI_SF",
@@ -429153,7 +429153,7 @@
           "spread_line": 16.5,
           "total_line": 40.5,
           "stadium": "Levi's Stadium",
-          "market_home_win_probability": 0.9158
+          "market_home_win_probability": 0.9154
         },
         {
           "game_id": "2026_17_DEN_NE",
@@ -429171,10 +429171,10 @@
           "surface": "fieldturf",
           "temp": null,
           "wind": null,
-          "spread_line": -3.0,
+          "spread_line": -2.5,
           "total_line": 38.5,
           "stadium": "Gillette Stadium",
-          "market_home_win_probability": 0.398
+          "market_home_win_probability": 0.401
         },
         {
           "game_id": "2026_17_HOU_GB",
@@ -429195,7 +429195,7 @@
           "spread_line": 3.5,
           "total_line": 41.5,
           "stadium": "Lambeau Field",
-          "market_home_win_probability": 0.635
+          "market_home_win_probability": 0.6318
         }
       ],
       "predictions": {
@@ -429345,8 +429345,8 @@
         "2026_17_LV_ARI": {
           "home_win_prob": 0.4418485663280878,
           "away_win_prob": 0.5581514336719122,
-          "home_cover_prob": 0.608792150305103,
-          "away_cover_prob": 0.39120784969489697,
+          "home_cover_prob": 0.6234587566441159,
+          "away_cover_prob": 0.3765412433558841,
           "over_prob": 0.5757542324278372,
           "under_prob": 0.4242457675721628,
           "predicted_margin": -1.9044862375468365,
@@ -429384,8 +429384,8 @@
         "2026_17_DEN_NE": {
           "home_win_prob": 0.4334820776651237,
           "away_win_prob": 0.5665179223348763,
-          "home_cover_prob": 0.5250828642537871,
-          "away_cover_prob": 0.47491713574621286,
+          "home_cover_prob": 0.5097770041022289,
+          "away_cover_prob": 0.4902229958977711,
           "over_prob": 0.5872786678837698,
           "under_prob": 0.4127213321162302,
           "predicted_margin": -2.1809050105771357,
@@ -436491,76 +436491,6 @@
                 "8.5": 0.0,
                 "9.5": 0.0,
                 "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
-          "player_id": "00-0039066",
-          "player_name": "M.Mayer",
-          "recent_team": "LV",
-          "position": "TE",
-          "is_starter": false,
-          "depth_slot": 1215,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.4,
-            "receiving_yards": 27.6,
-            "carries": 0.2,
-            "receptions": 2.6,
-            "qb_rushing_yards": 0.4
-          },
-          "anytime_td_prob": 0.19544199109077454,
-          "receiving_yards": 36.04335403442383,
-          "receptions": 2.581437522038153,
-          "receptions_line": 2.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 2.581437522038153,
-          "receptions_p_over": 0.4581998596697861,
-          "receptions_p_under": 0.5418001403302138,
-          "receptions_prob": 0.5418001403302138,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.7,
-                8.9,
-                13.2,
-                19.6,
-                27.4,
-                35.4,
-                43.7,
-                53.0,
-                71.0,
-                90.4,
-                96.3,
-                104.1,
-                112.3,
-                128.9
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.896,
-                "1.5": 0.689,
-                "2.5": 0.458,
-                "3.5": 0.27,
-                "4.5": 0.143,
-                "5.5": 0.07,
-                "6.5": 0.032,
-                "7.5": 0.014,
-                "8.5": 0.006,
-                "9.5": 0.002,
-                "10.5": 0.001,
                 "11.5": 0.0
               }
             }
@@ -459476,6 +459406,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0039066",
+          "player_name": "Michael Mayer",
+          "recent_team": "LV",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "ESPN roster: Injured Reserve"
+        },
+        {
           "player_id": "00-0039074",
           "player_name": "Davis Allen",
           "recent_team": "LA",
@@ -461092,9 +461031,9 @@
           "stadium": "Bank of America Stadium",
           "market_home_win_probability": null,
           "conditions": {
-            "kind": "cloudy",
-            "temp_f": 55,
-            "wind_mph": 11,
+            "kind": "rain",
+            "temp_f": 62,
+            "wind_mph": 10,
             "precip_pct": 29,
             "source": "open-meteo"
           }
@@ -461120,9 +461059,9 @@
           "stadium": "Paycor Stadium",
           "market_home_win_probability": null,
           "conditions": {
-            "kind": "cloudy",
-            "temp_f": 58,
-            "wind_mph": 14,
+            "kind": "rain",
+            "temp_f": 52,
+            "wind_mph": 3,
             "precip_pct": 29,
             "source": "open-meteo"
           }
@@ -461149,9 +461088,9 @@
           "market_home_win_probability": null,
           "conditions": {
             "kind": "cloudy",
-            "temp_f": 40,
-            "wind_mph": 7,
-            "precip_pct": 16,
+            "temp_f": 34,
+            "wind_mph": 3,
+            "precip_pct": 10,
             "source": "open-meteo"
           }
         },
@@ -468964,76 +468903,6 @@
                 "8.5": 0.0,
                 "9.5": 0.0,
                 "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
-          "player_id": "00-0039066",
-          "player_name": "M.Mayer",
-          "recent_team": "LV",
-          "position": "TE",
-          "is_starter": false,
-          "depth_slot": 1215,
-          "recent_avg": {
-            "games": 5,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.4,
-            "receiving_yards": 27.6,
-            "carries": 0.2,
-            "receptions": 2.6,
-            "qb_rushing_yards": 0.4
-          },
-          "anytime_td_prob": 0.19544199109077454,
-          "receiving_yards": 36.04335403442383,
-          "receptions": 2.581437522038153,
-          "receptions_line": 2.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 2.581437522038153,
-          "receptions_p_over": 0.4581998596697861,
-          "receptions_p_under": 0.5418001403302138,
-          "receptions_prob": 0.5418001403302138,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.7,
-                8.9,
-                13.2,
-                19.6,
-                27.4,
-                35.4,
-                43.7,
-                53.0,
-                71.0,
-                90.4,
-                96.3,
-                104.1,
-                112.3,
-                128.9
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.896,
-                "1.5": 0.689,
-                "2.5": 0.458,
-                "3.5": 0.27,
-                "4.5": 0.143,
-                "5.5": 0.07,
-                "6.5": 0.032,
-                "7.5": 0.014,
-                "8.5": 0.006,
-                "9.5": 0.002,
-                "10.5": 0.001,
                 "11.5": 0.0
               }
             }
@@ -492111,6 +491980,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0039066",
+          "player_name": "Michael Mayer",
+          "recent_team": "LV",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 18,
+          "source": "ESPN roster: Injured Reserve"
+        },
+        {
           "player_id": "00-0039074",
           "player_name": "Davis Allen",
           "recent_team": "LA",
@@ -493882,9 +493760,9 @@
       "losses": 6,
       "ties": 1,
       "point_diff": -21.0,
-      "projected_wins": 9.1,
-      "projected_losses": 7.9,
-      "projected_point_diff": -17.7,
+      "projected_wins": 9.0,
+      "projected_losses": 8.0,
+      "projected_point_diff": -19.9,
       "current_division_rank": 1,
       "projected_division_rank": 1,
       "division_rank_delta": 0
@@ -493916,7 +493794,7 @@
       "point_diff": -15.0,
       "projected_wins": 5.9,
       "projected_losses": 11.1,
-      "projected_point_diff": -17.9,
+      "projected_point_diff": -17.0,
       "current_division_rank": 3,
       "projected_division_rank": 3,
       "division_rank_delta": 0
@@ -493932,7 +493810,7 @@
       "point_diff": -109.0,
       "projected_wins": 4.6,
       "projected_losses": 12.4,
-      "projected_point_diff": -124.1,
+      "projected_point_diff": -122.9,
       "current_division_rank": 4,
       "projected_division_rank": 4,
       "division_rank_delta": 0
@@ -493948,7 +493826,7 @@
       "point_diff": 89.0,
       "projected_wins": 13.1,
       "projected_losses": 3.9,
-      "projected_point_diff": 91.6,
+      "projected_point_diff": 92.0,
       "current_division_rank": 2,
       "projected_division_rank": 1,
       "division_rank_delta": 1
@@ -493964,7 +493842,7 @@
       "point_diff": 89.0,
       "projected_wins": 13.0,
       "projected_losses": 4.0,
-      "projected_point_diff": 89.1,
+      "projected_point_diff": 88.3,
       "current_division_rank": 1,
       "projected_division_rank": 2,
       "division_rank_delta": -1
@@ -493996,7 +493874,7 @@
       "point_diff": 21.0,
       "projected_wins": 9.1,
       "projected_losses": 7.9,
-      "projected_point_diff": 23.1,
+      "projected_point_diff": 23.5,
       "current_division_rank": 4,
       "projected_division_rank": 4,
       "division_rank_delta": 0
@@ -495098,7 +494976,7 @@
         "market_p_a": null
       }
     ],
-    "generated_at": "2026-12-29T23:48:04.770422+00:00",
+    "generated_at": "2026-12-30T06:39:08.903001+00:00",
     "model_version": "ridge@2026-10-23T19:56:11.641748+00:00"
   },
   "power_rankings": {
