@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T23:43:52.581573+00:00",
+  "generated_at": "2026-12-31T06:28:25.751477+00:00",
   "season": 2026,
-  "current_week": 16,
+  "current_week": 17,
   "weeks": {
     "1": {
       "games": [
@@ -428854,9 +428854,9 @@
           "stadium": "Paycor Stadium",
           "market_home_win_probability": 0.835,
           "conditions": {
-            "kind": "cloudy",
-            "temp_f": 34,
-            "wind_mph": 2,
+            "kind": "partly",
+            "temp_f": 33,
+            "wind_mph": 4,
             "precip_pct": 0,
             "source": "open-meteo"
           }
@@ -428929,7 +428929,7 @@
           "spread_line": -2.5,
           "total_line": 45.5,
           "stadium": "Mercedes-Benz Stadium",
-          "market_home_win_probability": 0.4328,
+          "market_home_win_probability": 0.435,
           "conditions": {
             "kind": "dome",
             "temp_f": null,
@@ -428957,10 +428957,10 @@
           "spread_line": -3.5,
           "total_line": 45.5,
           "stadium": "Bank of America Stadium",
-          "market_home_win_probability": 0.3614,
+          "market_home_win_probability": 0.355,
           "conditions": {
-            "kind": "cloudy",
-            "temp_f": 48,
+            "kind": "clear",
+            "temp_f": 47,
             "wind_mph": 4,
             "precip_pct": 0,
             "source": "open-meteo"
@@ -429006,7 +429006,7 @@
           "spread_line": 3.0,
           "total_line": 53.5,
           "stadium": "AT&T Stadium",
-          "market_home_win_probability": 0.615
+          "market_home_win_probability": 0.5879
         },
         {
           "game_id": "2026_17_BUF_MIA",
@@ -429108,7 +429108,7 @@
           "surface": "grass",
           "temp": null,
           "wind": null,
-          "spread_line": -5.5,
+          "spread_line": -6.0,
           "total_line": 46.5,
           "stadium": "State Farm Stadium",
           "market_home_win_probability": 0.295
@@ -429132,7 +429132,7 @@
           "spread_line": 5.5,
           "total_line": 50.5,
           "stadium": "Soldier Field",
-          "market_home_win_probability": 0.6818
+          "market_home_win_probability": 0.685
         },
         {
           "game_id": "2026_17_PHI_SF",
@@ -429153,7 +429153,7 @@
           "spread_line": 16.5,
           "total_line": 41.5,
           "stadium": "Levi's Stadium",
-          "market_home_win_probability": 0.9154
+          "market_home_win_probability": 0.9158
         },
         {
           "game_id": "2026_17_DEN_NE",
@@ -429174,7 +429174,7 @@
           "spread_line": -2.5,
           "total_line": 38.5,
           "stadium": "Gillette Stadium",
-          "market_home_win_probability": 0.4091
+          "market_home_win_probability": 0.4121
         },
         {
           "game_id": "2026_17_HOU_GB",
@@ -429195,7 +429195,7 @@
           "spread_line": 3.5,
           "total_line": 41.5,
           "stadium": "Lambeau Field",
-          "market_home_win_probability": 0.6318
+          "market_home_win_probability": 0.6287
         }
       ],
       "predictions": {
@@ -429345,8 +429345,8 @@
         "2026_17_LV_ARI": {
           "home_win_prob": 0.4418485663280879,
           "away_win_prob": 0.5581514336719121,
-          "home_cover_prob": 0.6087921503051031,
-          "away_cover_prob": 0.39120784969489686,
+          "home_cover_prob": 0.623458756644116,
+          "away_cover_prob": 0.376541243355884,
           "over_prob": 0.5757542324278372,
           "under_prob": 0.4242457675721628,
           "predicted_margin": -1.904486237546833,
@@ -460782,7 +460782,14 @@
           "spread_line": null,
           "total_line": null,
           "stadium": "M&T Bank Stadium",
-          "market_home_win_probability": null
+          "market_home_win_probability": null,
+          "conditions": {
+            "kind": "cloudy",
+            "temp_f": 51,
+            "wind_mph": 12,
+            "precip_pct": 7,
+            "source": "open-meteo"
+          }
         },
         {
           "game_id": "2026_18_NYJ_BUF",
@@ -460805,10 +460812,10 @@
           "stadium": "Highmark Stadium",
           "market_home_win_probability": null,
           "conditions": {
-            "kind": "clear",
-            "temp_f": 50,
-            "wind_mph": 6,
-            "precip_pct": 8,
+            "kind": "partly",
+            "temp_f": 41,
+            "wind_mph": 13,
+            "precip_pct": 14,
             "source": "open-meteo"
           }
         },
@@ -460833,10 +460840,10 @@
           "stadium": "Bank of America Stadium",
           "market_home_win_probability": null,
           "conditions": {
-            "kind": "partly",
-            "temp_f": 57,
-            "wind_mph": 6,
-            "precip_pct": 41,
+            "kind": "rain",
+            "temp_f": 50,
+            "wind_mph": 13,
+            "precip_pct": 20,
             "source": "open-meteo"
           }
         },
@@ -460862,9 +460869,9 @@
           "market_home_win_probability": null,
           "conditions": {
             "kind": "cloudy",
-            "temp_f": 56,
-            "wind_mph": 9,
-            "precip_pct": 32,
+            "temp_f": 60,
+            "wind_mph": 10,
+            "precip_pct": 20,
             "source": "open-meteo"
           }
         },
@@ -460890,9 +460897,9 @@
           "market_home_win_probability": null,
           "conditions": {
             "kind": "cloudy",
-            "temp_f": 38,
-            "wind_mph": 4,
-            "precip_pct": 6,
+            "temp_f": 39,
+            "wind_mph": 3,
+            "precip_pct": 7,
             "source": "open-meteo"
           }
         },
@@ -493144,7 +493151,10 @@
     "21": {
       "games": [],
       "predictions": {},
-      "player_props": []
+      "player_props": [],
+      "player_props_status": "ok",
+      "player_props_out": [],
+      "matchups": {}
     },
     "22": {
       "games": [],
@@ -494634,7 +494644,7 @@
         "market_p_a": null
       }
     ],
-    "generated_at": "2026-12-30T23:43:50.716271+00:00",
+    "generated_at": "2026-12-31T06:28:23.706341+00:00",
     "model_version": "ridge@2026-10-23T19:56:11.641748+00:00"
   },
   "power_rankings": {
