@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:58:20.460234+00:00",
+  "generated_at": "2027-01-02T20:05:15.069778+00:00",
   "season": 2026,
   "current_week": 17,
   "weeks": {
@@ -428953,8 +428953,8 @@
           "market_home_win_probability": 0.345,
           "conditions": {
             "kind": "clear",
-            "temp_f": 45,
-            "wind_mph": 7,
+            "temp_f": 46,
+            "wind_mph": 5,
             "precip_pct": 0,
             "source": "open-meteo"
           }
@@ -429045,10 +429045,10 @@
           "surface": "fieldturf",
           "temp": null,
           "wind": null,
-          "spread_line": -3.5,
-          "total_line": 38.5,
+          "spread_line": -3.0,
+          "total_line": 37.5,
           "stadium": "MetLife Stadium",
-          "market_home_win_probability": 0.3515
+          "market_home_win_probability": 0.3618
         },
         {
           "game_id": "2026_17_LA_TB",
@@ -429109,9 +429109,9 @@
           "temp": null,
           "wind": null,
           "spread_line": -4.5,
-          "total_line": 46.5,
+          "total_line": 45.5,
           "stadium": "State Farm Stadium",
-          "market_home_win_probability": 0.3081
+          "market_home_win_probability": 0.3119
         },
         {
           "game_id": "2026_17_DET_CHI",
@@ -429130,7 +429130,7 @@
           "temp": null,
           "wind": null,
           "spread_line": 6.0,
-          "total_line": 49.5,
+          "total_line": 48.5,
           "stadium": "Soldier Field",
           "market_home_win_probability": 0.685
         },
@@ -429174,7 +429174,7 @@
           "spread_line": -2.5,
           "total_line": 38.5,
           "stadium": "Gillette Stadium",
-          "market_home_win_probability": 0.4293
+          "market_home_win_probability": 0.4322
         },
         {
           "game_id": "2026_17_HOU_GB",
@@ -429306,10 +429306,10 @@
         "2026_17_MIN_NYJ": {
           "home_win_prob": 0.5407295234624845,
           "away_win_prob": 0.4592704765375155,
-          "home_cover_prob": 0.6447213368856188,
-          "away_cover_prob": 0.35527866311438117,
-          "over_prob": 0.7431649825531816,
-          "under_prob": 0.25683501744681836,
+          "home_cover_prob": 0.6303205904512231,
+          "away_cover_prob": 0.36967940954877687,
+          "over_prob": 0.7686793356421229,
+          "under_prob": 0.23132066435787713,
           "predicted_margin": 1.3314859654285496,
           "predicted_total": 46.52664566040039,
           "sigma": 13.019094300495805,
@@ -429347,8 +429347,8 @@
           "away_win_prob": 0.5581514336719121,
           "home_cover_prob": 0.5790102408782606,
           "away_cover_prob": 0.4209897591217394,
-          "over_prob": 0.5757542324278372,
-          "under_prob": 0.4242457675721628,
+          "over_prob": 0.6073482115805919,
+          "under_prob": 0.39265178841940807,
           "predicted_margin": -1.904486237546833,
           "predicted_total": 48.847816467285156,
           "sigma": 13.019094300495805,
@@ -429360,8 +429360,8 @@
           "away_win_prob": 0.44515812221489415,
           "home_cover_prob": 0.37336371625372944,
           "away_cover_prob": 0.6266362837462706,
-          "over_prob": 0.48271206395586674,
-          "under_prob": 0.5172879360441333,
+          "over_prob": 0.5151652083684846,
+          "under_prob": 0.48483479163151544,
           "predicted_margin": 1.7953859158251981,
           "predicted_total": 48.96727752685547,
           "sigma": 13.019094300495805,
@@ -430594,6 +430594,80 @@
           }
         },
         {
+          "player_id": "00-0032950",
+          "player_name": "C.Wentz",
+          "recent_team": "NYG",
+          "position": "QB",
+          "is_starter": false,
+          "depth_slot": 1544,
+          "recent_avg": {
+            "games": 4,
+            "passing_yards": 96.5,
+            "rushing_yards": 1.2,
+            "receiving_yards": 0.0,
+            "carries": 2.2,
+            "receptions": 0.0,
+            "qb_rushing_yards": 1.2
+          },
+          "anytime_td_prob": 0.05218572914600372,
+          "passing_yards": 138.9467315673828,
+          "qb_rushing_yards": 0.5993688702583313,
+          "passing_td_line": 0.5,
+          "passing_td_line_source": "model_line",
+          "passing_td_side": "under",
+          "passing_td_mu": 0.6915428046530867,
+          "passing_td_over_prob": 0.4991971681967785,
+          "passing_td_under_prob": 0.5008028318032215,
+          "passing_td_prob": 0.5008028318032215,
+          "passing_td_distribution": "poisson",
+          "line_check": {
+            "yardage": {
+              "passing_yards": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                2.3,
+                25.0,
+                70.1,
+                112.1,
+                148.8,
+                178.3,
+                218.3,
+                254.0,
+                294.9,
+                306.3,
+                325.5,
+                341.6,
+                352.4
+              ],
+              "qb_rushing_yards": [
+                -5.0,
+                -4.0,
+                -2.9,
+                -2.9,
+                -2.8,
+                -2.1,
+                -1.0,
+                0.0,
+                0.0,
+                0.6,
+                3.2,
+                5.2,
+                10.8,
+                17.0,
+                23.9,
+                23.9,
+                27.8,
+                33.0,
+                45.3
+              ]
+            }
+          }
+        },
+        {
           "player_id": "00-0034577",
           "player_name": "K.Allen",
           "recent_team": "BUF",
@@ -431084,6 +431158,76 @@
                 "6.5": 0.005,
                 "7.5": 0.001,
                 "8.5": 0.0,
+                "9.5": 0.0,
+                "10.5": 0.0,
+                "11.5": 0.0
+              }
+            }
+          }
+        },
+        {
+          "player_id": "00-0036259",
+          "player_name": "J.Jennings",
+          "recent_team": "WAS",
+          "position": "WR",
+          "is_starter": false,
+          "depth_slot": 2067,
+          "recent_avg": {
+            "games": 5,
+            "passing_yards": 0.0,
+            "rushing_yards": 0.0,
+            "receiving_yards": 15.0,
+            "carries": 0.0,
+            "receptions": 1.6,
+            "qb_rushing_yards": 0.0
+          },
+          "anytime_td_prob": 0.10891655832529068,
+          "receiving_yards": 23.03927230834961,
+          "receptions": 1.8792172050054183,
+          "receptions_line": 1.5,
+          "receptions_line_source": "model_line",
+          "receptions_side": "over",
+          "receptions_mu": 1.8792172050054183,
+          "receptions_p_over": 0.535777032866634,
+          "receptions_p_under": 0.4642229671333661,
+          "receptions_prob": 0.535777032866634,
+          "receptions_distribution": "zero_inflated_negative_binomial",
+          "receptions_mu_flag": null,
+          "line_check": {
+            "yardage": {
+              "receiving_yards": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.5,
+                6.2,
+                9.8,
+                14.2,
+                18.6,
+                24.5,
+                33.4,
+                46.8,
+                61.7,
+                64.6,
+                69.3,
+                80.9,
+                91.7
+              ]
+            },
+            "counts": {
+              "receptions": {
+                "0.5": 0.813,
+                "1.5": 0.536,
+                "2.5": 0.294,
+                "3.5": 0.14,
+                "4.5": 0.06,
+                "5.5": 0.023,
+                "6.5": 0.008,
+                "7.5": 0.003,
+                "8.5": 0.001,
                 "9.5": 0.0,
                 "10.5": 0.0,
                 "11.5": 0.0
@@ -432663,6 +432807,76 @@
           }
         },
         {
+          "player_id": "00-0036841",
+          "player_name": "A.Trammell",
+          "recent_team": "JAX",
+          "position": "WR",
+          "is_starter": false,
+          "depth_slot": 946,
+          "recent_avg": {
+            "games": 2,
+            "passing_yards": 0.0,
+            "rushing_yards": 0.0,
+            "receiving_yards": 0.0,
+            "carries": 0.0,
+            "receptions": 0.0,
+            "qb_rushing_yards": 0.0
+          },
+          "anytime_td_prob": 0.0038121426478028297,
+          "receiving_yards": 15.937164306640625,
+          "receptions": 1.4281048046496845,
+          "receptions_line": 1.5,
+          "receptions_line_source": "model_line",
+          "receptions_side": "under",
+          "receptions_mu": 1.4281048046496845,
+          "receptions_p_over": 0.4077703985810893,
+          "receptions_p_under": 0.5922296014189106,
+          "receptions_prob": 0.5922296014189106,
+          "receptions_distribution": "zero_inflated_negative_binomial",
+          "receptions_mu_flag": null,
+          "line_check": {
+            "yardage": {
+              "receiving_yards": [
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                3.4,
+                7.0,
+                10.4,
+                15.0,
+                22.4,
+                34.0,
+                49.3,
+                66.2,
+                69.1,
+                76.0,
+                84.2,
+                100.3
+              ]
+            },
+            "counts": {
+              "receptions": {
+                "0.5": 0.724,
+                "1.5": 0.408,
+                "2.5": 0.186,
+                "3.5": 0.073,
+                "4.5": 0.025,
+                "5.5": 0.008,
+                "6.5": 0.002,
+                "7.5": 0.001,
+                "8.5": 0.0,
+                "9.5": 0.0,
+                "10.5": 0.0,
+                "11.5": 0.0
+              }
+            }
+          }
+        },
+        {
           "player_id": "00-0036876",
           "player_name": "K.Granson",
           "recent_team": "TEN",
@@ -432723,76 +432937,6 @@
                 "4.5": 0.029,
                 "5.5": 0.009,
                 "6.5": 0.003,
-                "7.5": 0.001,
-                "8.5": 0.0,
-                "9.5": 0.0,
-                "10.5": 0.0,
-                "11.5": 0.0
-              }
-            }
-          }
-        },
-        {
-          "player_id": "00-0037086",
-          "player_name": "G.Calcaterra",
-          "recent_team": "PHI",
-          "position": "TE",
-          "is_starter": false,
-          "depth_slot": 1678,
-          "recent_avg": {
-            "games": 3,
-            "passing_yards": 0.0,
-            "rushing_yards": 0.0,
-            "receiving_yards": 2.0,
-            "carries": 0.0,
-            "receptions": 0.3,
-            "qb_rushing_yards": 0.0
-          },
-          "anytime_td_prob": 0.06712166219949722,
-          "receiving_yards": 16.65930938720703,
-          "receptions": 1.3889340430805193,
-          "receptions_line": 1.5,
-          "receptions_line_source": "model_line",
-          "receptions_side": "under",
-          "receptions_mu": 1.3889340430805193,
-          "receptions_p_over": 0.39482220785943595,
-          "receptions_p_under": 0.605177792140564,
-          "receptions_prob": 0.605177792140564,
-          "receptions_distribution": "zero_inflated_negative_binomial",
-          "receptions_mu_flag": null,
-          "line_check": {
-            "yardage": {
-              "receiving_yards": [
-                -1.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                0.0,
-                3.0,
-                3.5,
-                8.9,
-                12.2,
-                17.1,
-                22.4,
-                35.2,
-                51.8,
-                55.8,
-                59.5,
-                70.2,
-                82.9
-              ]
-            },
-            "counts": {
-              "receptions": {
-                "0.5": 0.722,
-                "1.5": 0.395,
-                "2.5": 0.175,
-                "3.5": 0.066,
-                "4.5": 0.022,
-                "5.5": 0.007,
-                "6.5": 0.002,
                 "7.5": 0.001,
                 "8.5": 0.0,
                 "9.5": 0.0,
@@ -454690,7 +454834,7 @@
           "recent_team": "PHI",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 1669,
+          "depth_slot": 1668,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -456134,6 +456278,15 @@
           "source": "ESPN roster: Injured Reserve"
         },
         {
+          "player_id": "00-0037086",
+          "player_name": "Grant Calcaterra",
+          "recent_team": "PHI",
+          "report_status": "Out",
+          "report_season": 2026,
+          "report_week": 17,
+          "source": "ESPN roster: Out"
+        },
+        {
           "player_id": "00-0037231",
           "player_name": "Kevin Austin Jr.",
           "recent_team": "NO",
@@ -456908,36 +457061,9 @@
           "source": "nflverse weekly roster: practice squad"
         },
         {
-          "player_id": "00-0032950",
-          "player_name": "Carson Wentz",
-          "recent_team": "MIN",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 17,
-          "source": "nflverse weekly roster: released"
-        },
-        {
           "player_id": "00-0034854",
           "player_name": "KhaDarel Hodge",
           "recent_team": "SF",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 17,
-          "source": "nflverse weekly roster: practice squad"
-        },
-        {
-          "player_id": "00-0036259",
-          "player_name": "Jauan Jennings",
-          "recent_team": "WAS",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 17,
-          "source": "nflverse weekly roster: practice squad"
-        },
-        {
-          "player_id": "00-0036841",
-          "player_name": "Austin Trammell",
-          "recent_team": "JAX",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 17,
@@ -457872,14 +457998,7 @@
           "spread_line": null,
           "total_line": null,
           "stadium": "M&T Bank Stadium",
-          "market_home_win_probability": null,
-          "conditions": {
-            "kind": "rain",
-            "temp_f": 54,
-            "wind_mph": 9,
-            "precip_pct": 12,
-            "source": "open-meteo"
-          }
+          "market_home_win_probability": null
         },
         {
           "game_id": "2026_18_NYJ_BUF",
@@ -457902,10 +458021,10 @@
           "stadium": "Highmark Stadium",
           "market_home_win_probability": null,
           "conditions": {
-            "kind": "cloudy",
-            "temp_f": 38,
-            "wind_mph": 12,
-            "precip_pct": 19,
+            "kind": "rain",
+            "temp_f": 36,
+            "wind_mph": 4,
+            "precip_pct": 26,
             "source": "open-meteo"
           }
         },
@@ -457931,9 +458050,9 @@
           "market_home_win_probability": null,
           "conditions": {
             "kind": "cloudy",
-            "temp_f": 56,
-            "wind_mph": 3,
-            "precip_pct": 16,
+            "temp_f": 64,
+            "wind_mph": 7,
+            "precip_pct": 31,
             "source": "open-meteo"
           }
         },
@@ -457958,10 +458077,10 @@
           "stadium": "Paycor Stadium",
           "market_home_win_probability": null,
           "conditions": {
-            "kind": "cloudy",
-            "temp_f": 45,
-            "wind_mph": 5,
-            "precip_pct": 17,
+            "kind": "clear",
+            "temp_f": 50,
+            "wind_mph": 1,
+            "precip_pct": 28,
             "source": "open-meteo"
           }
         },
@@ -457986,9 +458105,9 @@
           "stadium": "Empower Field at Mile High",
           "market_home_win_probability": null,
           "conditions": {
-            "kind": "cloudy",
+            "kind": "clear",
             "temp_f": 51,
-            "wind_mph": 4,
+            "wind_mph": 10,
             "precip_pct": 0,
             "source": "open-meteo"
           }
@@ -459716,6 +459835,80 @@
           }
         },
         {
+          "player_id": "00-0032950",
+          "player_name": "C.Wentz",
+          "recent_team": "NYG",
+          "position": "QB",
+          "is_starter": false,
+          "depth_slot": 1544,
+          "recent_avg": {
+            "games": 4,
+            "passing_yards": 96.5,
+            "rushing_yards": 1.2,
+            "receiving_yards": 0.0,
+            "carries": 2.2,
+            "receptions": 0.0,
+            "qb_rushing_yards": 1.2
+          },
+          "anytime_td_prob": 0.05218572914600372,
+          "passing_yards": 138.9467315673828,
+          "qb_rushing_yards": 0.5993688702583313,
+          "passing_td_line": 0.5,
+          "passing_td_line_source": "model_line",
+          "passing_td_side": "under",
+          "passing_td_mu": 0.6915428046530867,
+          "passing_td_over_prob": 0.4991971681967785,
+          "passing_td_under_prob": 0.5008028318032215,
+          "passing_td_prob": 0.5008028318032215,
+          "passing_td_distribution": "poisson",
+          "line_check": {
+            "yardage": {
+              "passing_yards": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                2.3,
+                25.0,
+                70.1,
+                112.1,
+                148.8,
+                178.3,
+                218.3,
+                254.0,
+                294.9,
+                306.3,
+                325.5,
+                341.6,
+                352.4
+              ],
+              "qb_rushing_yards": [
+                -5.0,
+                -4.0,
+                -2.9,
+                -2.9,
+                -2.8,
+                -2.1,
+                -1.0,
+                0.0,
+                0.0,
+                0.6,
+                3.2,
+                5.2,
+                10.8,
+                17.0,
+                23.9,
+                23.9,
+                27.8,
+                33.0,
+                45.3
+              ]
+            }
+          }
+        },
+        {
           "player_id": "00-0034577",
           "player_name": "K.Allen",
           "recent_team": "BUF",
@@ -460206,6 +460399,76 @@
                 "6.5": 0.005,
                 "7.5": 0.001,
                 "8.5": 0.0,
+                "9.5": 0.0,
+                "10.5": 0.0,
+                "11.5": 0.0
+              }
+            }
+          }
+        },
+        {
+          "player_id": "00-0036259",
+          "player_name": "J.Jennings",
+          "recent_team": "WAS",
+          "position": "WR",
+          "is_starter": false,
+          "depth_slot": 2067,
+          "recent_avg": {
+            "games": 5,
+            "passing_yards": 0.0,
+            "rushing_yards": 0.0,
+            "receiving_yards": 15.0,
+            "carries": 0.0,
+            "receptions": 1.6,
+            "qb_rushing_yards": 0.0
+          },
+          "anytime_td_prob": 0.10891655832529068,
+          "receiving_yards": 23.03927230834961,
+          "receptions": 1.8792172050054183,
+          "receptions_line": 1.5,
+          "receptions_line_source": "model_line",
+          "receptions_side": "over",
+          "receptions_mu": 1.8792172050054183,
+          "receptions_p_over": 0.535777032866634,
+          "receptions_p_under": 0.4642229671333661,
+          "receptions_prob": 0.535777032866634,
+          "receptions_distribution": "zero_inflated_negative_binomial",
+          "receptions_mu_flag": null,
+          "line_check": {
+            "yardage": {
+              "receiving_yards": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.5,
+                6.2,
+                9.8,
+                14.2,
+                18.6,
+                24.5,
+                33.4,
+                46.8,
+                61.7,
+                64.6,
+                69.3,
+                80.9,
+                91.7
+              ]
+            },
+            "counts": {
+              "receptions": {
+                "0.5": 0.813,
+                "1.5": 0.536,
+                "2.5": 0.294,
+                "3.5": 0.14,
+                "4.5": 0.06,
+                "5.5": 0.023,
+                "6.5": 0.008,
+                "7.5": 0.003,
+                "8.5": 0.001,
                 "9.5": 0.0,
                 "10.5": 0.0,
                 "11.5": 0.0
@@ -461843,6 +462106,76 @@
                 "2.5": 0.192,
                 "3.5": 0.075,
                 "4.5": 0.026,
+                "5.5": 0.008,
+                "6.5": 0.002,
+                "7.5": 0.001,
+                "8.5": 0.0,
+                "9.5": 0.0,
+                "10.5": 0.0,
+                "11.5": 0.0
+              }
+            }
+          }
+        },
+        {
+          "player_id": "00-0036841",
+          "player_name": "A.Trammell",
+          "recent_team": "JAX",
+          "position": "WR",
+          "is_starter": false,
+          "depth_slot": 946,
+          "recent_avg": {
+            "games": 2,
+            "passing_yards": 0.0,
+            "rushing_yards": 0.0,
+            "receiving_yards": 0.0,
+            "carries": 0.0,
+            "receptions": 0.0,
+            "qb_rushing_yards": 0.0
+          },
+          "anytime_td_prob": 0.0038121426478028297,
+          "receiving_yards": 15.937164306640625,
+          "receptions": 1.4281048046496845,
+          "receptions_line": 1.5,
+          "receptions_line_source": "model_line",
+          "receptions_side": "under",
+          "receptions_mu": 1.4281048046496845,
+          "receptions_p_over": 0.4077703985810893,
+          "receptions_p_under": 0.5922296014189106,
+          "receptions_prob": 0.5922296014189106,
+          "receptions_distribution": "zero_inflated_negative_binomial",
+          "receptions_mu_flag": null,
+          "line_check": {
+            "yardage": {
+              "receiving_yards": [
+                -1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                3.4,
+                7.0,
+                10.4,
+                15.0,
+                22.4,
+                34.0,
+                49.3,
+                66.2,
+                69.1,
+                76.0,
+                84.2,
+                100.3
+              ]
+            },
+            "counts": {
+              "receptions": {
+                "0.5": 0.724,
+                "1.5": 0.408,
+                "2.5": 0.186,
+                "3.5": 0.073,
+                "4.5": 0.025,
                 "5.5": 0.008,
                 "6.5": 0.002,
                 "7.5": 0.001,
@@ -485494,7 +485827,7 @@
           "recent_team": "PHI",
           "position": "TE",
           "is_starter": false,
-          "depth_slot": 1669,
+          "depth_slot": 1668,
           "recent_avg": {
             "games": 5,
             "passing_yards": 0.0,
@@ -488953,36 +489286,9 @@
           "source": "nflverse weekly roster: practice squad"
         },
         {
-          "player_id": "00-0032950",
-          "player_name": "Carson Wentz",
-          "recent_team": "MIN",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 18,
-          "source": "nflverse weekly roster: released"
-        },
-        {
           "player_id": "00-0034854",
           "player_name": "KhaDarel Hodge",
           "recent_team": "SF",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 18,
-          "source": "nflverse weekly roster: practice squad"
-        },
-        {
-          "player_id": "00-0036259",
-          "player_name": "Jauan Jennings",
-          "recent_team": "WAS",
-          "report_status": "Out",
-          "report_season": 2026,
-          "report_week": 18,
-          "source": "nflverse weekly roster: practice squad"
-        },
-        {
-          "player_id": "00-0036841",
-          "player_name": "Austin Trammell",
-          "recent_team": "JAX",
           "report_status": "Out",
           "report_season": 2026,
           "report_week": 18,
@@ -490290,9 +490596,9 @@
       "projected_wins": 13.1,
       "projected_losses": 3.9,
       "projected_point_diff": 92.0,
-      "current_division_rank": 2,
+      "current_division_rank": 1,
       "projected_division_rank": 1,
-      "division_rank_delta": 1
+      "division_rank_delta": 0
     },
     {
       "team": "DET",
@@ -490306,9 +490612,9 @@
       "projected_wins": 13.0,
       "projected_losses": 4.0,
       "projected_point_diff": 88.3,
-      "current_division_rank": 1,
+      "current_division_rank": 2,
       "projected_division_rank": 2,
-      "division_rank_delta": -1
+      "division_rank_delta": 0
     },
     {
       "team": "MIN",
@@ -491439,7 +491745,7 @@
         "market_p_a": null
       }
     ],
-    "generated_at": "2027-01-02T13:58:18.796557+00:00",
+    "generated_at": "2027-01-02T20:05:12.502206+00:00",
     "model_version": "ridge@2026-10-23T19:56:11.641748+00:00"
   },
   "power_rankings": {
