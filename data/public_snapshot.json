@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:46:11.547274+00:00",
+  "generated_at": "2027-01-02T06:26:10.907605+00:00",
   "season": 2026,
   "current_week": 17,
   "weeks": {
@@ -428950,10 +428950,10 @@
           "spread_line": -3.5,
           "total_line": 45.5,
           "stadium": "Bank of America Stadium",
-          "market_home_win_probability": 0.3416,
+          "market_home_win_probability": 0.345,
           "conditions": {
-            "kind": "partly",
-            "temp_f": 47,
+            "kind": "cloudy",
+            "temp_f": 46,
             "wind_mph": 5,
             "precip_pct": 0,
             "source": "open-meteo"
@@ -429024,10 +429024,10 @@
           "surface": "grass",
           "temp": null,
           "wind": null,
-          "spread_line": -16.5,
+          "spread_line": -15.5,
           "total_line": 44.5,
           "stadium": "Hard Rock Stadium",
-          "market_home_win_probability": 0.0941
+          "market_home_win_probability": 0.095
         },
         {
           "game_id": "2026_17_MIN_NYJ",
@@ -429048,7 +429048,7 @@
           "spread_line": -3.5,
           "total_line": 38.5,
           "stadium": "MetLife Stadium",
-          "market_home_win_probability": 0.345
+          "market_home_win_probability": 0.3515
         },
         {
           "game_id": "2026_17_LA_TB",
@@ -429111,7 +429111,7 @@
           "spread_line": -4.5,
           "total_line": 46.5,
           "stadium": "State Farm Stadium",
-          "market_home_win_probability": 0.305
+          "market_home_win_probability": 0.3081
         },
         {
           "game_id": "2026_17_DET_CHI",
@@ -429129,7 +429129,7 @@
           "surface": "grass",
           "temp": null,
           "wind": null,
-          "spread_line": 5.5,
+          "spread_line": 6.0,
           "total_line": 49.5,
           "stadium": "Soldier Field",
           "market_home_win_probability": 0.685
@@ -429174,7 +429174,7 @@
           "spread_line": -2.5,
           "total_line": 38.5,
           "stadium": "Gillette Stadium",
-          "market_home_win_probability": 0.425
+          "market_home_win_probability": 0.4293
         },
         {
           "game_id": "2026_17_HOU_GB",
@@ -429293,8 +429293,8 @@
         "2026_17_BUF_MIA": {
           "home_win_prob": 0.1311861149042085,
           "away_win_prob": 0.8688138850957915,
-          "home_cover_prob": 0.5582632756242905,
-          "away_cover_prob": 0.44173672437570954,
+          "home_cover_prob": 0.5278065390437292,
+          "away_cover_prob": 0.4721934609562708,
           "over_prob": 0.550778117642766,
           "under_prob": 0.44922188235723404,
           "predicted_margin": -14.591824570994584,
@@ -429358,8 +429358,8 @@
         "2026_17_DET_CHI": {
           "home_win_prob": 0.5548418777851059,
           "away_win_prob": 0.44515812221489415,
-          "home_cover_prob": 0.3879935548025628,
-          "away_cover_prob": 0.6120064451974372,
+          "home_cover_prob": 0.37336371625372944,
+          "away_cover_prob": 0.6266362837462706,
           "over_prob": 0.48271206395586674,
           "under_prob": 0.5172879360441333,
           "predicted_margin": 1.795385915825198,
@@ -457896,9 +457896,9 @@
           "market_home_win_probability": null,
           "conditions": {
             "kind": "cloudy",
-            "temp_f": 42,
-            "wind_mph": 13,
-            "precip_pct": 17,
+            "temp_f": 45,
+            "wind_mph": 9,
+            "precip_pct": 16,
             "source": "open-meteo"
           }
         },
@@ -457924,9 +457924,9 @@
           "market_home_win_probability": null,
           "conditions": {
             "kind": "rain",
-            "temp_f": 58,
-            "wind_mph": 2,
-            "precip_pct": 32,
+            "temp_f": 59,
+            "wind_mph": 11,
+            "precip_pct": 20,
             "source": "open-meteo"
           }
         },
@@ -457952,9 +457952,9 @@
           "market_home_win_probability": null,
           "conditions": {
             "kind": "cloudy",
-            "temp_f": 56,
-            "wind_mph": 12,
-            "precip_pct": 31,
+            "temp_f": 59,
+            "wind_mph": 8,
+            "precip_pct": 19,
             "source": "open-meteo"
           }
         },
@@ -457979,10 +457979,10 @@
           "stadium": "Empower Field at Mile High",
           "market_home_win_probability": null,
           "conditions": {
-            "kind": "cloudy",
-            "temp_f": 40,
-            "wind_mph": 5,
-            "precip_pct": 2,
+            "kind": "partly",
+            "temp_f": 43,
+            "wind_mph": 6,
+            "precip_pct": 1,
             "source": "open-meteo"
           }
         },
@@ -490026,7 +490026,7 @@
       "point_diff": 86.0,
       "projected_wins": 11.6,
       "projected_losses": 5.4,
-      "projected_point_diff": 90.8,
+      "projected_point_diff": 91.0,
       "current_division_rank": 1,
       "projected_division_rank": 1,
       "division_rank_delta": 0
@@ -490042,7 +490042,7 @@
       "point_diff": 10.0,
       "projected_wins": 9.1,
       "projected_losses": 7.9,
-      "projected_point_diff": 12.3,
+      "projected_point_diff": 13.0,
       "current_division_rank": 2,
       "projected_division_rank": 2,
       "division_rank_delta": 0
@@ -490058,7 +490058,7 @@
       "point_diff": -15.0,
       "projected_wins": 9.0,
       "projected_losses": 8.0,
-      "projected_point_diff": -14.4,
+      "projected_point_diff": -14.6,
       "current_division_rank": 3,
       "projected_division_rank": 3,
       "division_rank_delta": 0
@@ -490074,7 +490074,7 @@
       "point_diff": -60.0,
       "projected_wins": 5.5,
       "projected_losses": 11.5,
-      "projected_point_diff": -58.6,
+      "projected_point_diff": -59.3,
       "current_division_rank": 4,
       "projected_division_rank": 4,
       "division_rank_delta": 0
@@ -490186,7 +490186,7 @@
       "point_diff": -67.0,
       "projected_wins": 6.8,
       "projected_losses": 10.2,
-      "projected_point_diff": -73.9,
+      "projected_point_diff": -73.8,
       "current_division_rank": 3,
       "projected_division_rank": 3,
       "division_rank_delta": 0
@@ -490283,9 +490283,9 @@
       "projected_wins": 13.1,
       "projected_losses": 3.9,
       "projected_point_diff": 92.0,
-      "current_division_rank": 1,
+      "current_division_rank": 2,
       "projected_division_rank": 1,
-      "division_rank_delta": 0
+      "division_rank_delta": 1
     },
     {
       "team": "DET",
@@ -490299,9 +490299,9 @@
       "projected_wins": 13.0,
       "projected_losses": 4.0,
       "projected_point_diff": 88.3,
-      "current_division_rank": 2,
+      "current_division_rank": 1,
       "projected_division_rank": 2,
-      "division_rank_delta": 0
+      "division_rank_delta": -1
     },
     {
       "team": "MIN",
@@ -490542,7 +490542,7 @@
           "4": 0.30715
         },
         "champion": 0.16015,
-        "market_champion": 0.275
+        "market_champion": 0.285
       },
       {
         "team": "CHI",
@@ -491432,7 +491432,7 @@
         "market_p_a": null
       }
     ],
-    "generated_at": "2027-01-01T23:46:08.794317+00:00",
+    "generated_at": "2027-01-02T06:26:07.620614+00:00",
     "model_version": "ridge@2026-10-23T19:56:11.641748+00:00"
   },
   "power_rankings": {
